@@ -14,8 +14,8 @@
    "bess"
   ]
  },
- "started_at": "2026-12-01T07:20:00+09:00",
- "finished_at": "2026-12-01T07:21:08+09:00",
+ "started_at": "2026-12-01T12:20:00+09:00",
+ "finished_at": "2026-12-01T12:21:05+09:00",
  "params": {
   "D": 10000,
   "date": "2026-12-01",
@@ -25,7 +25,7 @@
   "noise_k": 3
  },
  "code": {
-  "commit": "eac085f7d589ec0b6070d223c9ce315342ce4618",
+  "commit": "d0efbae646869ff66d0144ce363f31edc328863c",
   "dirty": false
  },
  "sections": [
@@ -155,10 +155,6 @@
        100
       ],
       [
-       "서울경제",
-       50
-      ],
-      [
        "The Robot Report",
        15
       ],
@@ -191,12 +187,12 @@
     {
      "type": "value",
      "name": "새로 쌓은 제목",
-     "value": 261
+     "value": 536
     },
     {
      "type": "value",
      "name": "최근 7일 제목",
-     "value": 11599
+     "value": 12135
     },
     {
      "type": "value",
@@ -220,33 +216,33 @@
      "rows": [
       [
        "2026-12-01",
-       "05:50",
-       "서울경제",
-       "스마트안경·中 로봇·절세 신탁…美 규제 전선 넓어진다[글로벌 모닝 브리핑]"
+       "11:11",
+       "조선비즈",
+       "태국서도 中 기업이 최대 경쟁자… 흔들리는 日 기업의 아성"
       ],
       [
        "2026-12-01",
-       "05:41",
-       "서울경제",
-       "젠슨 황 엔비디아 CEO 퇴진론 다시 고개…“내년 3월 말 전 떠날 것” [박시진의 글로벌 픽]"
+       "11:11",
+       "조선비즈",
+       "[사진]장원영 '귀여운 겨울 워뇨'"
       ],
       [
        "2026-12-01",
-       "06:27",
-       "The Robot Report",
-       "MassRobotics, AWS, NVIDIA seeking physical AI startups"
+       "11:48",
+       "Energy-Storage.news",
+       "Australian Energy Market Operator says 10.4GWh of battery energy storage would close Snowy 2.0 reliability gaps"
       ],
       [
        "2026-12-01",
-       "06:04",
-       "The Robot Report",
-       "China imposes export controls on robotics"
+       "09:11",
+       "Energy-Storage.news",
+       "Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia"
       ],
       [
        "2026-12-01",
-       "05:53",
+       "07:20",
        "Electrek",
-       "Kia is overhauling the EV5 with a new style and high-tech interior [Video]"
+       "The Kia EV3 or Chevy Equinox EV — which offers more range for less?"
       ]
      ]
     }
@@ -2251,7 +2247,7 @@
     {
      "type": "value",
      "name": "최근 7일 제목",
-     "value": 17
+     "value": 18
     },
     {
      "type": "value",
@@ -2473,6 +2469,17 @@
         "회복",
         "급등"
        ]
+      ],
+      [
+       "뉴시스",
+       "엔비디아, 이스라엘에 AI 인프라 구축…GPU 20만개 이상 공급",
+       [
+        "엔비디아",
+        "이스라엘",
+        "구축",
+        "gpu",
+        "공급"
+       ]
       ]
      ]
     }
@@ -2529,7 +2536,7 @@
     {
      "type": "value",
      "name": "최근 7일 더한 조합 수",
-     "value": 105
+     "value": 110
     },
     {
      "type": "value",
@@ -2590,7 +2597,7 @@
       [
        "ai",
        4,
-       0.2969,
+       0.2893,
        3,
        0.2722,
        "",
@@ -2599,7 +2606,7 @@
       [
        "동해",
        4,
-       0.2931,
+       0.2846,
        0,
        0.004,
        "새 조합",
@@ -2608,7 +2615,7 @@
       [
        "데이터센터",
        3,
-       0.2149,
+       0.2105,
        0,
        -0.0189,
        "새 조합",
@@ -2617,7 +2624,7 @@
       [
        "메모리",
        3,
-       0.2132,
+       0.207,
        0,
        -0.001,
        "새 조합",
@@ -2626,7 +2633,7 @@
       [
        "대통령",
        3,
-       0.2322,
+       0.2283,
        1,
        0.0966,
        "",
@@ -2635,7 +2642,7 @@
       [
        "최대",
        3,
-       0.2351,
+       0.2311,
        0,
        0.0077,
        "새 조합",
@@ -2644,7 +2651,7 @@
       [
        "선도국",
        3,
-       0.215,
+       0.2111,
        0,
        -0.0,
        "새 조합",
@@ -2653,7 +2660,7 @@
       [
        "확대",
        2,
-       0.1569,
+       0.153,
        1,
        0.0867,
        "",
@@ -2662,7 +2669,7 @@
       [
        "nipa",
        2,
-       0.1652,
+       0.1585,
        0,
        0.0059,
        "새 조합",
@@ -2671,7 +2678,7 @@
       [
        "활용",
        2,
-       0.1566,
+       0.1493,
        0,
        0.0074,
        "새 조합",
@@ -2680,16 +2687,34 @@
       [
        "지원",
        2,
-       0.158,
+       0.1504,
        0,
        -0.0026,
        "새 조합",
        "새 조합"
       ],
       [
+       "gpu",
+       2,
+       0.1312,
+       2,
+       0.1864,
+       "",
+       ""
+      ],
+      [
+       "구축",
+       2,
+       0.1558,
+       0,
+       0.0017,
+       "새 조합",
+       "새 조합"
+      ],
+      [
        "전략",
        2,
-       0.1373,
+       0.135,
        1,
        0.0828,
        "",
@@ -2698,7 +2723,7 @@
       [
        "투자",
        2,
-       0.1605,
+       0.1556,
        0,
        -0.014,
        "새 조합",
@@ -2707,7 +2732,7 @@
       [
        "파네시아",
        2,
-       0.1535,
+       0.147,
        0,
        -0.0074,
        "새 조합",
@@ -2716,7 +2741,7 @@
       [
        "중심",
        2,
-       0.1432,
+       0.1391,
        1,
        0.0986,
        "",
@@ -2725,7 +2750,7 @@
       [
        "한국",
        2,
-       0.1491,
+       0.1443,
        0,
        0.0104,
        "새 조합",
@@ -2734,16 +2759,25 @@
       [
        "제안",
        2,
-       0.1547,
+       0.1512,
        0,
        0.0087,
        "새 조합",
        "새 조합"
       ],
       [
+       "엔비디아",
+       2,
+       0.129,
+       0,
+       0.01,
+       "새 조합",
+       "새 조합"
+      ],
+      [
        "반도체",
        1,
-       0.069,
+       0.0669,
        0,
        -0.0,
        "",
@@ -2752,7 +2786,7 @@
       [
        "공급망",
        1,
-       0.0634,
+       0.0618,
        0,
        -0.006,
        "",
@@ -2761,7 +2795,7 @@
       [
        "미래산업",
        1,
-       0.0789,
+       0.0778,
        0,
        0.0174,
        "",
@@ -2770,7 +2804,7 @@
       [
        "협력",
        1,
-       0.0765,
+       0.0746,
        0,
        -0.0026,
        "",
@@ -2779,7 +2813,7 @@
       [
        "박윤규",
        1,
-       0.0682,
+       0.0668,
        0,
        -0.0185,
        "",
@@ -2788,7 +2822,7 @@
       [
        "원장",
        1,
-       0.0725,
+       0.0724,
        0,
        -0.0035,
        "",
@@ -2797,7 +2831,7 @@
       [
        "확산",
        1,
-       0.0983,
+       0.0948,
        0,
        -0.0075,
        "",
@@ -2806,7 +2840,7 @@
       [
        "해외",
        1,
-       0.0883,
+       0.0865,
        0,
        0.0085,
        "",
@@ -2815,7 +2849,7 @@
       [
        "진출",
        1,
-       0.0702,
+       0.0666,
        0,
        -0.0163,
        "",
@@ -2824,7 +2858,7 @@
       [
        "풀스택",
        1,
-       0.0589,
+       0.0559,
        0,
        -0.0053,
        "",
@@ -2833,7 +2867,7 @@
       [
        "글로벌",
        1,
-       0.0955,
+       0.0941,
        0,
        0.0027,
        "",
@@ -2842,7 +2876,7 @@
       [
        "경쟁",
        1,
-       0.0713,
+       0.0683,
        0,
        -0.0027,
        "",
@@ -2851,7 +2885,7 @@
       [
        "이제",
        1,
-       0.075,
+       0.0731,
        0,
        0.0064,
        "",
@@ -2860,7 +2894,7 @@
       [
        "우주",
        1,
-       0.0797,
+       0.075,
        0,
        0.0069,
        "",
@@ -2869,7 +2903,7 @@
       [
        "스페이스X",
        1,
-       0.0774,
+       0.0719,
        0,
        -0.0147,
        "",
@@ -2878,7 +2912,7 @@
       [
        "위성",
        1,
-       0.0834,
+       0.0807,
        0,
        -0.0067,
        "",
@@ -2887,7 +2921,7 @@
       [
        "배치",
        1,
-       0.0778,
+       0.0768,
        0,
        -0.0073,
        "",
@@ -2896,25 +2930,16 @@
       [
        "승인",
        1,
-       0.0748,
+       0.0696,
        0,
        0.0027,
        "",
        ""
       ],
       [
-       "gpu",
-       1,
-       0.0614,
-       2,
-       0.1864,
-       "",
-       ""
-      ],
-      [
        "개편",
        1,
-       0.0724,
+       0.069,
        0,
        0.0109,
        "",
@@ -2923,7 +2948,7 @@
       [
        "디에스앤지",
        1,
-       0.0766,
+       0.0738,
        1,
        0.1086,
        "",
@@ -2932,7 +2957,7 @@
       [
        "이노베이션",
        1,
-       0.061,
+       0.0614,
        0,
        -0.0005,
        "",
@@ -2941,7 +2966,7 @@
       [
        "데이",
        1,
-       0.0755,
+       0.0724,
        0,
        -0.0004,
        "",
@@ -2950,7 +2975,7 @@
       [
        "성료",
        1,
-       0.0716,
+       0.0684,
        0,
        -0.0034,
        "",
@@ -2959,25 +2984,16 @@
       [
        "차세대",
        1,
-       0.0777,
+       0.0735,
        1,
        0.0816,
        "",
        ""
       ],
       [
-       "구축",
-       1,
-       0.0861,
-       0,
-       0.0017,
-       "",
-       ""
-      ],
-      [
        "제시",
        1,
-       0.0617,
+       0.0625,
        0,
        -0.0135,
        "",
@@ -2986,7 +3002,7 @@
       [
        "도쿄전력",
        1,
-       0.084,
+       0.0812,
        0,
        -0.0182,
        "",
@@ -2995,7 +3011,7 @@
       [
        "sk",
        1,
-       0.0658,
+       0.0635,
        0,
        0.0095,
        "",
@@ -3004,7 +3020,7 @@
       [
        "얼라이언",
        1,
-       0.0808,
+       0.0779,
        0,
        0.0189,
        "",
@@ -3013,7 +3029,7 @@
       [
        "논의",
        1,
-       0.0737,
+       0.0704,
        1,
        0.1006,
        "",
@@ -3022,7 +3038,7 @@
       [
        "설계",
        1,
-       0.0759,
+       0.0705,
        0,
        -0.0129,
        "",
@@ -3031,25 +3047,16 @@
       [
        "수출",
        1,
-       0.0864,
+       0.0843,
        0,
        -0.02,
        "",
        ""
       ],
       [
-       "엔비디아",
-       1,
-       0.0592,
-       0,
-       0.01,
-       "",
-       ""
-      ],
-      [
        "arm",
        1,
-       0.067,
+       0.0674,
        0,
        -0.0172,
        "",
@@ -3058,7 +3065,7 @@
       [
        "포인",
        1,
-       0.068,
+       0.0654,
        0,
        -0.0054,
        "",
@@ -3067,7 +3074,7 @@
       [
        "공동",
        1,
-       0.0713,
+       0.0687,
        0,
        0.0138,
        "",
@@ -3076,7 +3083,7 @@
       [
        "쇼룸",
        1,
-       0.0796,
+       0.0765,
        0,
        -0.0006,
        "",
@@ -3085,7 +3092,7 @@
       [
        "gs",
        1,
-       0.0839,
+       0.0793,
        0,
        0.0084,
        "",
@@ -3094,7 +3101,7 @@
       [
        "성장축",
        1,
-       0.0787,
+       0.0731,
        0,
        0.0134,
        "",
@@ -3103,7 +3110,7 @@
       [
        "뉴시스Pic",
        1,
-       0.0711,
+       0.0659,
        0,
        -0.004,
        "",
@@ -3112,7 +3119,7 @@
       [
        "sponsored",
        1,
-       0.076,
+       0.0742,
        1,
        0.0702,
        "",
@@ -3121,7 +3128,7 @@
       [
        "pilot",
        1,
-       0.0681,
+       0.0642,
        0,
        -0.0063,
        "",
@@ -3130,7 +3137,7 @@
       [
        "production",
        1,
-       0.0866,
+       0.0813,
        0,
        0.0027,
        "",
@@ -3139,7 +3146,7 @@
       [
        "enterprise",
        1,
-       0.0719,
+       0.0709,
        0,
        0.002,
        "",
@@ -3148,7 +3155,7 @@
       [
        "decisions",
        1,
-       0.1018,
+       0.1004,
        0,
        0.0039,
        "",
@@ -3157,7 +3164,7 @@
       [
        "matter",
        1,
-       0.0715,
+       0.0723,
        0,
        -0.0002,
        "",
@@ -3166,7 +3173,7 @@
       [
        "시장",
        1,
-       0.0726,
+       0.0707,
        0,
        0.018,
        "",
@@ -3175,7 +3182,7 @@
       [
        "눈앞",
        1,
-       0.0749,
+       0.0743,
        0,
        0.0037,
        "",
@@ -3184,7 +3191,7 @@
       [
        "포스코",
        1,
-       0.075,
+       0.0726,
        0,
        0.0092,
        "",
@@ -3193,7 +3200,7 @@
       [
        "수요",
        1,
-       0.0752,
+       0.0726,
        0,
        0.0042,
        "",
@@ -3202,7 +3209,7 @@
       [
        "발굴",
        1,
-       0.0734,
+       0.0705,
        0,
        0.0054,
        "",
@@ -3211,7 +3218,7 @@
       [
        "철강",
        1,
-       0.0868,
+       0.0859,
        0,
        -0.0058,
        "",
@@ -3220,7 +3227,7 @@
       [
        "미래소재",
        1,
-       0.0788,
+       0.0811,
        0,
        -0.0147,
        "",
@@ -3229,7 +3236,7 @@
       [
        "공략",
        1,
-       0.0874,
+       0.0859,
        0,
        -0.0004,
        "",
@@ -3238,7 +3245,7 @@
       [
        "속도",
        1,
-       0.081,
+       0.0756,
        0,
        -0.0071,
        "",
@@ -3247,7 +3254,7 @@
       [
        "특징주",
        1,
-       0.0641,
+       0.0623,
        0,
        0.0089,
        "",
@@ -3256,7 +3263,7 @@
       [
        "코히런트",
        1,
-       0.0641,
+       0.0576,
        0,
        0.01,
        "",
@@ -3265,7 +3272,7 @@
       [
        "관련주",
        1,
-       0.0587,
+       0.0548,
        0,
        -0.011,
        "",
@@ -3274,7 +3281,7 @@
       [
        "투자심리",
        1,
-       0.0789,
+       0.0761,
        0,
        -0.0137,
        "",
@@ -3283,7 +3290,7 @@
       [
        "회복",
        1,
-       0.0848,
+       0.0834,
        0,
        0.0016,
        "",
@@ -3292,9 +3299,27 @@
       [
        "급등",
        1,
-       0.0686,
+       0.0672,
        0,
        -0.0037,
+       "",
+       ""
+      ],
+      [
+       "이스라엘",
+       1,
+       0.0752,
+       0,
+       -0.0005,
+       "",
+       ""
+      ],
+      [
+       "공급",
+       1,
+       0.0735,
+       1,
+       0.1069,
        "",
        ""
       ]
@@ -3313,8 +3338,8 @@
    ],
    "check": {
     "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
-    "count_answer": 79,
-    "hdc_answer": 79,
+    "count_answer": 81,
+    "hdc_answer": 81,
     "agree": true
    },
    "source": {
@@ -3343,12 +3368,12 @@
     {
      "type": "value",
      "name": "HDC 코사인",
-     "value": 0.1794
+     "value": 0.1964
     },
     {
      "type": "value",
      "name": "단어 횟수(BoW) 코사인",
-     "value": 0.1805
+     "value": 0.1947
     }
    ],
    "check": null,
@@ -3374,7 +3399,7 @@
     {
      "type": "value",
      "name": "최근 7일 제목",
-     "value": 184
+     "value": 198
     },
     {
      "type": "value",
@@ -3697,26 +3722,26 @@
     },
     {
      "type": "vector",
-     "name": "단어:ai",
+     "name": "단어:휴머노이드",
      "dim": 10000,
-     "ones": 5033,
-     "head": "0010010001010100010111011011000101000000111111001010010110010101",
-     "bits_b64": "JFRdsUD8pZWg6dJfQj4TA3xMhbxJaSodQyNDm5dG3A81ohLyJWGoYBQ6JCRgEY/1gxLONqjLEhpa8rbREKGcqiTIkUXdna1iZ5awwYGU/Xgr/vlBhozwKXJurFE2N12e3wMdg9H+U4kqW3D8M4ZLtASEN6jFoP8qtNKJeVP9yJDZgSJ6jDxN/BjMSflEpta5+fUkLAU2Inr/8fvhPnz9Br1lbodEFm+xeJFDmu/vTS4k6OWA6RUPtdwfhT0OSIDVrYNWeEoOLZgpV/+LaoXtw1QhEPnmJiWwmLpbCmWgBHWebX42Vx0U0mDfl+SfOLkm54BW/Hv7xeBebjX5WQpaYWq1tzPCG5jnEliAo2M4qdDRReMne3X19qsX2HH/ZJP7xb/fa3JY9sceRUu7nlE8MMmUjXP2lFSF53RwaZEZKt4YVT9DVcJPVsPFFDxCgS/pqIBHbmjzfXA9Up/3xG0TDsKU0OWYpc3ct24W+rJycxrQ5J+tq9lBlK7G2V6m4OpoJRS3+xO+azF/rZ0kcVEl1JUzEnXdeRY38P72DmaO6zbwTRj5mBsxZX9t2Tr/d8mxKY4XnkX9zzH7wi662/1YMLKOYQydsvKSIJQ6jHZaP4VbDL6IJ8bOG0RWjrywJnO4mVZLJbpx6dXh5aL3Xx50Q0EBzdOpkF7lOk0XtcfBF8K/3Dx47suTzjsBWTRYZGB56opqoXZ9RuYU0oc8vjOef16Tz1Fcky+zmKGVk5KLnNYoIdT81cA9E+fuO77CQvw+SXcSPKnN6crywKiK2nqSCFQHR1yTskEnlcIQhJ0biSLuPFvUKDG6qKcDGyfPolMaMx7B+ylpZ5K8IiOaaSY4APAP/ZXGtH7WFNfgEEuhhWUlwoYWWc5dd55kZlU8RHJCOmaq7k99Q2C0KqPbelN6JsEIwbMrO67NStUnOzzmGZn9tHVuxp8v+3Hk75sbhrs3aJuZuNawFsXUkj7AVDzPmq0eIzPs5XHP+0XWj+1LlFna+dc3Nx2xSLw5NUj4b3HM9F4SNhViGhjN3+jnAYnAFUxYulfNT9DGWHJS16EXkWZiR24UWXWVtYgFUbLLsPDcm3K2Tv1idGq6qQLNKQMGbNxwui04mI8lexoSVQ9E1JabN2CChoaIxcFXVrOSRHRstM9YQd6Xv6MtMs1urW0KXhAWaPSIQTVG3JCxBu5LCmL0QJgruP+sv4G5s/dBK00pXG+sN5ojDlD5PyBLcomO0QZT6C7WC+l8qHBaWD9HBy/H95Q7AtapKeUW0xVOpW76mnbfIYZJw9Gsd69TILEwOOp/5jCap9qbYVwl0kgXvQnO/WT1ahBqJ+XPj6I9Bzy8q1AJmeSPTaUQ+mEMJ3zctBUwtoa+bZ+0xV0cC8/nCkVF6rn2EHrqLh9jdRutg1fBl1m2d0FTO9fh1FesGZi/P+aA8iuVzm6V9N+C5/1pvp7FLM1uvNQOz1W6DA8Vjfrw2ZnfmurVown2ucar8s6i3jHfEoM426o3HMnsE9RiVLjzhBepzaVudZINoEzYRN2FkGxN9gB5b+ozzlu52JJJFf7nvnSGoMinGTcDXEdKzUbK/ZAQKzbF9WLZXB/QCCYBBjHGSkow3JHv5g6FPFhTsDH+WgtA6sdZTMQrDkQcMfZwyq60kPAEgO+Dw3XTwLfph5I="
+     "ones": 4963,
+     "head": "1010001111101010000011010001001110000101101011011011001111111010",
+     "bits_b64": "o+oNE4Wts/qW2i8yVmRGN15Sy4zz650/jgzmUIo9cuvvV+1ettGMTOvcbcZXGx7DM2QmNQlXr3lSYBYVwgn4tbtCgkj5QHXf7Gox0qznxuZJY9L6FxUbAFcY7uchaWc5KWTRccpvFfURMExk6YCnZ9XqzThzmhHQPVKUsDJ53CpJTQ7YUDIPxF5Isnrdwq4qe5sDil9WC2QvbiNOrEedBfMiZonbHRjwipUbYWfIyz9c5a15E9nwal/MC99jmehlwgyiH9stA08dsqpVgsBETMsbc/kYN5VFbonZRN5BPW7yp+S1xZsIJ0TKGWgYQKcyG3mdWJhsaWcC3Kg5Idvrsi39jBE9eU3NVFA+Myc6UE5SG75dcWpBCTr6rJ7vBalep+FceTAaoOMIhYDLzwMTCUE46CBlwfW9ha1A3Pe4A3iTLrlsFk6PsgpGupOKjG+JzNINYb2s7J7h/tQSo+h9xyJ5YHESPX4Kl5J2ENXo815mOY3G22nNYnRooS2gSr3Vzn34we2izi46E6yoKuJLCIL9OfWgi1RCO8p5MSf5Xwvixv7Kj9D4fNkKsjKiQQft1srKoHLe5mR0RkpzkqpC07ga79Tkez6R6rLx8PrYr9rxsoA5e/UP6h/DZUbzQkPdbZw8ZHqPM9vJzoWcBJ7XOh+8ZJrS6AT2GBCUgeqP9btEHO/4T2ouu/69oObOnLxjizw9wJwetAYTUa1OpdXAJ+Zxl199p5T+nhRlylcxQa9G+tjqcTVrNgVfXzAEWh302Kks5BCXkCmm0RtP3C3skrVo4fKbsPLNRU12+jAhfP9FNVR5NXgdkYsv8SYqn7dEFVaRpLQP8V0UXQ18y5dykh+nn5ECWtMI6LaR9cE75q6YPL7RvgQfVqkj3HEOXdJPy31PCiyUF5W1UcHyVLLeMYvFBYAlGL+jXHUMTyAQpPW5zmJokiaVqBqGGZwA48Ugk8hDLUCsg6IzMU6tgWQsSb9qUAW3yRTMEcgV2BDJpYLAfHFT2acg07WhgVIRagjCecL91m4NEPW8WqJGzoRJLVQOkYuT2YHr3zJ5XQWhNebpvvXUfIIgniiB0/XoqQKlK4IPoa4qCw8egEsbKKt/99kXQDB5+lgR6c2JECYZVVyH4Dxln1VDGb22w19FejkdSgacbKhYC3E2vbiG/3rKFIFjd+hno221vn+5kBMilhyXC8ma8Cx/+vnEzPHGVHOzXcoJjNfWeXw2nqxw0SoEc+DW6K80ZS/lKFCECvQaArfTKngpCqMg4c/QG/MeVZwIWdXwXMVs5HAioULbPlMi1oNvUOO8mMsj9dut+9ZkvhKBOPiRKwN9KrWtG1q0o0TnoNVLGI1DiBWEXFQtairEuPoxDa8Yu0mXjmIkfjl+N0wUo2rsmeOJw06VkgstMXOcybgbDHVbKdwDQPajc+0c7mbPh7lP6bpGpafF/ieYGWoGhabOHaB5yVk/MWuVb9pQDk3u+uFpldDLiLYLboh/56vC+U9u7/tE4Xg3SB+T8oiTzBQOfa8cm2sEXU4te5CjS7fBUsvkJmpXN24mLWoaqjqy7Aju3+jEc3TSMHkoBsWgJ0zfn4HTsEs9J3pOKnl7+gLoSdN5OG+IvIEjKTpRnATH55P1Vnj/NCFWgLHJWORL2R+V2LeJ6h24oAX2Ltpzjog="
     }
    ],
    "outputs": [
     {
      "type": "vector",
-     "name": "키워드:robot ⊕ 단어:ai",
+     "name": "키워드:robot ⊕ 단어:휴머노이드",
      "dim": 10000,
-     "ones": 5017,
-     "head": "0010000010001000111000100110111100010110111000010110001010001100",
-     "bits_b64": "IIjibxbhYoyBgkStm/7/ApSQ6bdnpMmOQQzVGZoHHYzPQaXpiFQjqZNwHqqSCkSfGMt/hZ4pV/f5J+lsO2EW+0Dcoq0PvU1LfZ0lEDOo7UZKe6L8GfO+drpBjVuwucZCMvowV9l++pCjCbzFRItSY8MvEJu2/VUnP4A6gEb5b6sCqenFNX1YZRRvPXYBslBMwiHnh3SOCOoLDXyKZG5mVw5SdL/yhzEqRdG2Ybq8eg5wpcXiYZTTXW5zW/SJpneDAngrXCfaltlrWOgsdCG/FglkMcuDdQ/FViuHha2l7wlDk+2xfLjxEAAAWcHHuInFIQ3hXrp37bupM8PHRE9vM7FJOPGanJNEIV5fOER/PRChakF65tPm4PuHx+Uq8M0ae8i+rP0w7NylJUAKCbTW++9KXQNEBvKlLHhLJypvnr9IBUnGYPZFS8adftUQHLCSEf3qCeP7QJ618C9vXr94/Ilr+JnXhhZUbeowugn/Z/NIv14j3yle/xbi8Gvspbz/uE2dIBm0DO+DRB2TS5eW96V2pwfHztIKys2ihiwnWZysXbx73a5BJDKKjDCAmID64eY/LjT7UmR2sXly1D69XWOgsVaHmWz52BpKVdcfaVe4oLK2W4d9ir0zyNb4PB/vyEgPp8/zQdlDYo1Mfk7cm3A3keJxPJJRjF7abKttxe1fQ6RZHciG8haKkozHnDLvNGtfkkyimUe1Bj5rvi2A+kL4FNCtddX7O30tSZPOesJw3kLzagxSrIJQbyXrNVl1f9UDfqldd54UUq7xFD5HonHchGx+q+2LnA6irbMzJ+/zeY+M1gZQTfZ6h6VETae/XsmauHIJglt+YB8AZZAbWmVDLvd/HEmho3/wxSHiAC3gxQcU81AOGI5R1fZrzBaOtiQ3PLxAUqLdt1cjp318Sb4v8H5Lhx/GRBaY7VAu92WqK6mBnaPKm6NktXsJNedK7DRFCjh76fqTDFO/k3uI+oGF4Atocwm/z+6oX9rNQ+McXJJZKFMSU7orQoEyyTb/3Kye5tm8xKNPHmiEaZTGoXAg1+7Cpj9vvfOZECA63ApiGThHkShA3yPb3kJsu7oE5CGjCUd+I2D35WIuo1HM8q9fAaaGQkRXO5JMbKpA5+fznVGaPjYuV6+Dx077MRhzie9D+l+QUoNDJJeTwgHBq1UrMzv7k3ocbV6xEHISJ9czoMOzKs+pLpCsXRWqhSd5O8clEYvAmAg08x3M9Hts7ZNWOtK7XiIrtuMwbsvVGv1ZDraGtJ/jSCqSrkVfcPR5ePzVaQtwmJn455X8/p76pAq7BLbPr4o+VWETpqNzBFG5taLtmTORHCPtS4ihTrgieUi6+YKlR3RUqd0gKcMJS9OcJpe6ub3eOZVOjwqu6T/BNlH6fgPmCp6PN/zxXy4ZBNqHUK7J3mC3yOatqiQ+iK7M0r40Q8Mcy0ysIBDMDeyeIy1wTz9QTwiuFf4WASMAHh7ATHjnDPWXLf/FeePcpGNTBuEnNC1CS9/v4KSbNG7gYcq+Jp83oIdeRFhC0ktx2QK6ZsZ2Ty4ErJPPDdA+GOdmXrIJwdxmImPCpcSDhFDm6GoBnzCfl+YbIowPUXgFmRgBzaZh3CtZ4gx1UDA3Ykj6gPo0ZsO7foliJkjKcwT2TcVU7/BlZjxKnVQCg4t++lc="
+     "ones": 5027,
+     "head": "1010011100110110101100101100110111010011101100000111010011100011",
+     "bits_b64": "pzayzdOwdOO3sbnAj6SqNraOp4fdJn6sjCNw0od8s2gVtFpFG+QHhWyWV0ilANWpqL2Xhj+16pTxtUmo6cly5N9WsaArYJX29mGkAx7b1tgo5olHiGpVX583z+2n5/zlxJ38pcLvvOyYYoBdno2+sBJB6gsAx7vdtgAnSSd9exGSZcVn6XMaXVLrxvWY1ijfQE/AIS7uIfTbkqQl9lUGVEAVfLFtjEZrt9XumjKb/B8IqI0bm1gsgu2g1Rbkdx8zbfffO7b5uA5fvb3ynGQWmZZeUst9ZL8woBgFyxZE1hIvWXcy7j7t5SQV101AwJfR3fQq+lngQTz1gV4HPJ7e4PYBA9Nl/kZuZ1bhqAB9xI4iNBwA7MxSH2pqswo6kfe/GZY9vr9yuviz5Yt6WOb5wmfmOFDXU1OdTqF7kkzOtxnDfs/pI3qFrw8e0HrYEfDyda+gBjak0XBpXGSKOToWNWmGSA1dHqWCTRZQUG5l57f+YkxIr5nSCcxMiBjqD+tCUyTSGueoqfDG+iwfECT4K7K4jIe6PJB/AfktuW1Q7aG+1lpIymWIPZTt5zjdrk6mHqLiEAPYezH5NR27nWmnvmk0P47+UKD6EjyBKVud+QgSHowHB7S8e+amIyy7WC+KPIJ45g8Nm9drSaonJc5/4i6KOKsKRMhCrgNZWIYjJ5Skg3fZvGk7h9M2a15RZO71Vd0I86bBa6eyhRQZpcveovoaTN6MQW62PcjdEFZ0p7seBU7lzvkEiWDhC6stLbi/7gs9phAHDn1AQx00Emk5OJCzIsJ2qV5hTIHE0x4J0jJYcIAhy0/3dNpWbaShcEPheIHK5+9vFJTWHzHmxyFRyIrrTPO78uR/Xx6BIKt4Y+ZdOz/TFJpMObkWb9JZ1baDRz/S2N+pBlfczDUKiZzYXvTiNE1FpA6oUrazmUzYSgnuUb6HyRpwyMgGQ3wSUJldF2efn65nfJ10ryPSRiNrKZPxkz0zX2y8JWNrCCdPcjgG2TQ9xumDyLOz9pvbzE/xUTBxBqLTzk4+myIlpplPmWh2/DKcMG5COrOymoSMeIrp4KOHtN/19INfXAVPokh9VNEa5hQ2XAVTzCv4ovm1aao4+7vHIJNjqUXXKYMdZi3vSg19J+Xli9NiUqIsD1UCdyaH1ylf5lFYq+J7kBYB4cReLCcUcSLvD7G5ho97u6lQ65ICYhx6a+jRIhMt+hnjOmKAqsY17yT7UpH3V9jmT3XTOlNZMOSyNsPuPACIH2VN01qUvOpqgABUZqMPgAaLu1/6FEhVvzh2MXh04HzoSmOrsmXpkJuGweabjz0AB0r2cD6J2CCGEXOP33Ao6sB5cs34eOtpgsTAD+gBZJURRzydnb4cb2v9cqp2+vw31DaQf4Lg95qF58950Oxx7QpEWjsqK5rBzGtVXEeiwFGdWS6DpyzuZBfPmjTrOco9qhhdikbQ7ksnSQQrKJqW4wOgycrxLHNbOiyqHI9l5aUBnflO7S1xAHwxtm40u29qkl6AKckZlpVFTn5XuVq37QZXAtk2wg3rBq5gVaZQ+ChtpyMzDM5hvvwFSCATyfrhT9OMMrbOK4eJ0s//WemRcyd/ZSsvzj8oONU+uIPTRVI1Tn3DPWKB2nwdBmwfqL0fGhbNXnR1p7foDM5x/iQnbebk800="
     },
     {
      "type": "value",
      "name": "최근 7일 더한 조합 수",
-     "value": 1151
+     "value": 1241
     },
     {
      "type": "value",
@@ -3771,27 +3796,27 @@
      ],
      "rows": [
       [
-       "ai",
-       26,
-       0.3988,
-       60,
-       0.5519,
-       "",
-       ""
-      ],
-      [
        "휴머노이드",
-       25,
-       0.3674,
+       27,
+       0.3715,
        39,
        0.3508,
        "",
        ""
       ],
       [
+       "ai",
+       27,
+       0.3883,
+       60,
+       0.5519,
+       "",
+       ""
+      ],
+      [
        "피지컬 AI",
        20,
-       0.2902,
+       0.2717,
        23,
        0.1976,
        "",
@@ -3799,8 +3824,8 @@
       ],
       [
        "기술",
-       15,
-       0.2107,
+       17,
+       0.2246,
        21,
        0.1885,
        "",
@@ -3808,53 +3833,53 @@
       ],
       [
        "개발",
-       14,
-       0.1971,
+       16,
+       0.2156,
        17,
        0.1432,
        "",
        ""
       ],
       [
-       "공개",
-       10,
-       0.1495,
-       13,
-       0.1103,
-       "",
-       ""
-      ],
-      [
        "삼성전자",
-       9,
-       0.1456,
+       10,
+       0.1531,
        6,
        0.064,
        "",
        ""
       ],
       [
-       "삼성",
-       8,
-       0.1048,
-       2,
-       0.0162,
-       "새 조합",
-       ""
-      ],
-      [
        "산업",
-       8,
-       0.1421,
+       10,
+       0.162,
        5,
        0.0499,
        "",
        ""
       ],
       [
+       "공개",
+       10,
+       0.1409,
+       13,
+       0.1103,
+       "",
+       ""
+      ],
+      [
+       "삼성",
+       8,
+       0.0991,
+       2,
+       0.0162,
+       "새 조합",
+       ""
+      ],
+      [
        "기업",
        8,
-       0.1301,
+       0.1211,
        27,
        0.2509,
        "",
@@ -3863,97 +3888,124 @@
       [
        "반도체",
        8,
-       0.131,
+       0.1238,
        7,
        0.0752,
        "",
        ""
       ],
       [
-       "ces",
-       7,
-       0.1033,
-       4,
-       0.0329,
-       "",
-       ""
-      ],
-      [
-       "바이오",
-       7,
-       0.092,
-       0,
-       -0.0065,
-       "새 조합",
-       "새 조합"
-      ],
-      [
        "현장",
-       6,
-       0.1081,
+       7,
+       0.1165,
        7,
        0.0851,
        "",
        ""
       ],
       [
-       "상용",
-       6,
-       0.0709,
-       3,
-       0.0109,
-       "새 조합",
-       ""
-      ],
-      [
        "사람",
-       6,
-       0.0798,
+       7,
+       0.089,
        9,
        0.0773,
        "",
        ""
       ],
       [
+       "ces",
+       7,
+       0.0935,
+       4,
+       0.0329,
+       "",
+       ""
+      ],
+      [
        "글로벌",
-       6,
-       0.0949,
+       7,
+       0.1019,
        9,
        0.0746,
        "",
        ""
       ],
       [
+       "바이오",
+       7,
+       0.086,
+       0,
+       -0.0065,
+       "새 조합",
+       "새 조합"
+      ],
+      [
        "실증",
-       6,
-       0.1096,
+       7,
+       0.1193,
        6,
        0.0627,
        "",
        ""
       ],
       [
+       "상용",
+       6,
+       0.0643,
+       3,
+       0.0109,
+       "새 조합",
+       ""
+      ],
+      [
+       "사업",
+       6,
+       0.0935,
+       9,
+       0.0815,
+       "",
+       ""
+      ],
+      [
        "공장",
        6,
-       0.0886,
+       0.0806,
        5,
        0.0517,
        "",
        ""
       ],
       [
+       "부품",
+       5,
+       0.0775,
+       4,
+       0.0526,
+       "",
+       ""
+      ],
+      [
        "투자",
        5,
-       0.069,
+       0.067,
        13,
        0.1145,
        "",
        ""
       ],
       [
+       "진출",
+       5,
+       0.0728,
+       3,
+       0.0215,
+       "새 조합",
+       ""
+      ],
+      [
        "확대",
        5,
-       0.0777,
+       0.072,
        14,
        0.1333,
        "",
@@ -3962,7 +4014,7 @@
       [
        "인재",
        5,
-       0.0717,
+       0.0657,
        10,
        0.0873,
        "",
@@ -3971,7 +4023,7 @@
       [
        "중국",
        5,
-       0.0664,
+       0.0634,
        9,
        0.0762,
        "",
@@ -3980,52 +4032,43 @@
       [
        "사족보행 로봇",
        5,
-       0.0869,
+       0.0817,
        1,
        0.0166,
        "새 조합",
        ""
       ],
       [
-       "사업",
+       "제조",
        5,
-       0.0846,
-       9,
-       0.0815,
+       0.072,
+       5,
+       0.0482,
        "",
        ""
       ],
       [
        "속도",
        5,
-       0.0674,
+       0.0653,
        1,
        0.0105,
        "새 조합",
        ""
       ],
       [
-       "부품",
-       4,
-       0.067,
-       4,
-       0.0526,
-       "",
-       ""
-      ],
-      [
-       "진출",
-       4,
-       0.0624,
+       "르포",
+       5,
+       0.05,
        3,
-       0.0215,
+       0.0088,
        "새 조합",
        ""
       ],
       [
        "출시",
        4,
-       0.0523,
+       0.0487,
        2,
        0.0032,
        "새 조합",
@@ -4034,7 +4077,7 @@
       [
        "미래",
        4,
-       0.0581,
+       0.0555,
        6,
        0.0579,
        "",
@@ -4043,7 +4086,7 @@
       [
        "현대차",
        4,
-       0.0723,
+       0.0697,
        3,
        0.0354,
        "",
@@ -4052,7 +4095,7 @@
       [
        "주식",
        4,
-       0.0676,
+       0.0652,
        11,
        0.1036,
        "",
@@ -4061,7 +4104,7 @@
       [
        "시세",
        4,
-       0.0589,
+       0.0553,
        10,
        0.0878,
        "",
@@ -4070,7 +4113,7 @@
       [
        "플랫폼",
        4,
-       0.0481,
+       0.0471,
        4,
        0.029,
        "새 조합",
@@ -4079,25 +4122,34 @@
       [
        "수상",
        4,
-       0.0427,
+       0.0403,
        4,
        0.027,
        "새 조합",
        ""
       ],
       [
-       "제조",
+       "도입",
        4,
-       0.0639,
-       5,
-       0.0482,
+       0.0675,
+       7,
+       0.0763,
+       "",
+       ""
+      ],
+      [
+       "학습",
+       4,
+       0.0608,
+       4,
+       0.0362,
        "",
        ""
       ],
       [
        "데이터",
        4,
-       0.0693,
+       0.0654,
        3,
        0.0385,
        "",
@@ -4106,7 +4158,7 @@
       [
        "코스닥",
        4,
-       0.0576,
+       0.0531,
        2,
        0.0179,
        "새 조합",
@@ -4115,7 +4167,7 @@
       [
        "확장",
        4,
-       0.0825,
+       0.0796,
        2,
        0.0485,
        "",
@@ -4124,7 +4176,7 @@
       [
        "성장",
        4,
-       0.0571,
+       0.053,
        7,
        0.0657,
        "",
@@ -4133,34 +4185,61 @@
       [
        "mower",
        3,
-       0.0538,
+       0.0508,
        0,
        0.013,
        "새 조합",
        "새 조합"
       ],
       [
+       "시장",
+       3,
+       0.0404,
+       10,
+       0.0957,
+       "",
+       ""
+      ],
+      [
        "lg",
        3,
-       0.0369,
+       0.0378,
        5,
        0.0541,
        "",
        ""
       ],
       [
+       "확산",
+       3,
+       0.0529,
+       1,
+       0.0247,
+       "새 조합",
+       ""
+      ],
+      [
        "자동",
        3,
-       0.0506,
+       0.0504,
        2,
        0.0245,
        "새 조합",
        ""
       ],
       [
+       "주목",
+       3,
+       0.031,
+       3,
+       0.0186,
+       "새 조합",
+       ""
+      ],
+      [
        "브릴스",
        3,
-       0.0373,
+       0.0361,
        1,
        0.0089,
        "새 조합",
@@ -4169,7 +4248,7 @@
       [
        "성공",
        3,
-       0.0443,
+       0.0419,
        4,
        0.0366,
        "",
@@ -4178,16 +4257,34 @@
       [
        "현대차그룹",
        3,
-       0.0456,
+       0.0403,
        1,
        0.0173,
        "새 조합",
        ""
       ],
       [
+       "관절",
+       3,
+       0.0327,
+       1,
+       0.0011,
+       "새 조합",
+       ""
+      ],
+      [
+       "전략",
+       3,
+       0.0424,
+       4,
+       0.0362,
+       "",
+       ""
+      ],
+      [
        "투입",
        3,
-       0.0396,
+       0.0382,
        5,
        0.0275,
        "새 조합",
@@ -4196,7 +4293,7 @@
       [
        "작업",
        3,
-       0.0568,
+       0.056,
        4,
        0.054,
        "",
@@ -4205,43 +4302,25 @@
       [
        "착수",
        3,
-       0.0468,
+       0.0445,
        1,
        0.0034,
        "새 조합",
        ""
       ],
       [
-       "도입",
-       3,
-       0.0561,
-       7,
-       0.0763,
-       "",
-       ""
-      ],
-      [
        "생태",
        3,
-       0.0415,
+       0.0384,
        3,
        0.023,
        "새 조합",
        ""
       ],
       [
-       "학습",
-       3,
-       0.0476,
-       4,
-       0.0362,
-       "",
-       ""
-      ],
-      [
        "최대",
        3,
-       0.0533,
+       0.0514,
        7,
        0.0712,
        "",
@@ -4250,7 +4329,7 @@
       [
        "배터리",
        3,
-       0.0416,
+       0.0383,
        2,
        0.0052,
        "새 조합",
@@ -4259,7 +4338,7 @@
       [
        "대표",
        3,
-       0.0331,
+       0.0294,
        0,
        0.0021,
        "새 조합",
@@ -4268,7 +4347,7 @@
       [
        "지원",
        3,
-       0.0546,
+       0.0508,
        3,
        0.0324,
        "",
@@ -4277,25 +4356,16 @@
       [
        "mit",
        3,
-       0.0548,
+       0.0506,
        0,
        -0.0079,
        "새 조합",
        "새 조합"
       ],
       [
-       "르포",
-       3,
-       0.0244,
-       3,
-       0.0088,
-       "새 조합",
-       ""
-      ],
-      [
        "항암제",
        3,
-       0.0699,
+       0.0677,
        0,
        0.0204,
        "새 조합",
@@ -4304,7 +4374,7 @@
       [
        "자율주행",
        3,
-       0.0343,
+       0.0329,
        5,
        0.0313,
        "",
@@ -4313,7 +4383,7 @@
       [
        "서비스",
        3,
-       0.0226,
+       0.0211,
        2,
        -0.004,
        "새 조합",
@@ -4322,25 +4392,61 @@
       [
        "핵심",
        3,
-       0.0316,
+       0.0265,
        1,
        -0.0085,
        "새 조합",
        ""
       ],
       [
+       "수출",
+       3,
+       0.036,
+       1,
+       -0.0001,
+       "새 조합",
+       ""
+      ],
+      [
+       "현대건설",
+       3,
+       0.0533,
+       1,
+       0.0157,
+       "새 조합",
+       ""
+      ],
+      [
+       "GS건설",
+       3,
+       0.0299,
+       1,
+       0.0009,
+       "새 조합",
+       ""
+      ],
+      [
        "강국",
        2,
-       0.0363,
+       0.0362,
        0,
        0.0068,
        "새 조합",
        "새 조합"
       ],
       [
+       "일본",
+       2,
+       0.0107,
+       2,
+       0.0138,
+       "새 조합",
+       ""
+      ],
+      [
        "패권",
        2,
-       0.0245,
+       0.0193,
        0,
        -0.0152,
        "새 조합",
@@ -4349,7 +4455,7 @@
       [
        "pro",
        2,
-       0.0304,
+       0.029,
        0,
        -0.0001,
        "새 조합",
@@ -4358,7 +4464,7 @@
       [
        "lows",
        2,
-       0.0308,
+       0.0272,
        0,
        0.0032,
        "새 조합",
@@ -4367,7 +4473,7 @@
       [
        "snow",
        2,
-       0.0244,
+       0.0219,
        0,
        0.0044,
        "새 조합",
@@ -4376,7 +4482,7 @@
       [
        "blower",
        2,
-       0.026,
+       0.0238,
        0,
        0.0026,
        "새 조합",
@@ -4385,7 +4491,7 @@
       [
        "worx",
        2,
-       0.0214,
+       0.0208,
        0,
        -0.0165,
        "새 조합",
@@ -4394,25 +4500,16 @@
       [
        "바퀴",
        2,
-       0.0234,
+       0.0218,
        0,
        -0.0111,
        "새 조합",
        "새 조합"
       ],
       [
-       "시장",
-       2,
-       0.0292,
-       10,
-       0.0957,
-       "",
-       ""
-      ],
-      [
        "순찰",
        2,
-       0.034,
+       0.0318,
        0,
        0.0043,
        "새 조합",
@@ -4421,7 +4518,7 @@
       [
        "정리",
        2,
-       0.0392,
+       0.0383,
        0,
        0.0134,
        "새 조합",
@@ -4430,7 +4527,7 @@
       [
        "경쟁",
        2,
-       0.0108,
+       0.0099,
        5,
        0.0351,
        "",
@@ -4439,7 +4536,7 @@
       [
        "성과",
        2,
-       0.0322,
+       0.0314,
        1,
        0.0015,
        "새 조합",
@@ -4448,7 +4545,7 @@
       [
        "선정",
        2,
-       0.0363,
+       0.0332,
        0,
        0.0048,
        "새 조합",
@@ -4457,7 +4554,7 @@
       [
        "인사",
        2,
-       0.0308,
+       0.029,
        1,
        0.0073,
        "새 조합",
@@ -4466,7 +4563,7 @@
       [
        "관리",
        2,
-       0.0267,
+       0.0249,
        1,
        0.0106,
        "새 조합",
@@ -4475,7 +4572,7 @@
       [
        "방산",
        2,
-       0.0308,
+       0.0296,
        0,
        0.0141,
        "새 조합",
@@ -4484,7 +4581,7 @@
       [
        "혁신",
        2,
-       0.0078,
+       0.0057,
        0,
        -0.0244,
        "새 조합",
@@ -4493,7 +4590,7 @@
       [
        "모빌리티",
        2,
-       0.0455,
+       0.045,
        0,
        0.0141,
        "새 조합",
@@ -4502,7 +4599,7 @@
       [
        "유치",
        2,
-       0.0305,
+       0.0315,
        5,
        0.0515,
        "",
@@ -4511,7 +4608,7 @@
       [
        "다음",
        2,
-       0.0341,
+       0.0312,
        2,
        0.0358,
        "",
@@ -4520,7 +4617,7 @@
       [
        "건설현장",
        2,
-       0.039,
+       0.037,
        1,
        0.0175,
        "새 조합",
@@ -4529,7 +4626,7 @@
       [
        "공정",
        2,
-       0.0451,
+       0.0422,
        1,
        0.0205,
        "새 조합",
@@ -4538,7 +4635,7 @@
       [
        "공급",
        2,
-       0.0361,
+       0.0379,
        11,
        0.0995,
        "",
@@ -4547,25 +4644,16 @@
       [
        "출격",
        2,
-       0.0107,
+       0.0106,
        0,
        -0.0084,
        "새 조합",
        "새 조합"
       ],
       [
-       "주목",
-       2,
-       0.0195,
-       3,
-       0.0186,
-       "새 조합",
-       ""
-      ],
-      [
        "동작",
        2,
-       0.0136,
+       0.0126,
        0,
        -0.0112,
        "새 조합",
@@ -4574,7 +4662,7 @@
       [
        "아파트",
        2,
-       0.041,
+       0.0399,
        2,
        0.018,
        "새 조합",
@@ -4583,7 +4671,7 @@
       [
        "솔루션",
        2,
-       0.019,
+       0.0183,
        0,
        -0.0085,
        "새 조합",
@@ -4592,7 +4680,7 @@
       [
        "자체",
        2,
-       0.0268,
+       0.0277,
        1,
        0.0117,
        "새 조합",
@@ -4601,7 +4689,7 @@
       [
        "기반",
        2,
-       0.0263,
+       0.0232,
        3,
        0.0338,
        "",
@@ -4610,7 +4698,7 @@
       [
        "분야",
        2,
-       0.0538,
+       0.0496,
        2,
        0.039,
        "",
@@ -4619,7 +4707,7 @@
       [
        "인수",
        2,
-       0.0281,
+       0.0265,
        2,
        0.0093,
        "새 조합",
@@ -4628,7 +4716,7 @@
       [
        "연구",
        2,
-       0.0364,
+       0.034,
        1,
        0.0152,
        "새 조합",
@@ -4637,7 +4725,7 @@
       [
        "확보",
        2,
-       0.0288,
+       0.0262,
        3,
        0.0246,
        "새 조합",
@@ -4653,9 +4741,18 @@
        ""
       ],
       [
+       "차이나",
+       2,
+       0.0338,
+       3,
+       0.0348,
+       "",
+       ""
+      ],
+      [
        "조직",
        2,
-       0.039,
+       0.0363,
        1,
        0.0123,
        "새 조합",
@@ -4664,7 +4761,7 @@
       [
        "설계",
        2,
-       0.0265,
+       0.0263,
        2,
        0.0019,
        "새 조합",
@@ -4673,7 +4770,7 @@
       [
        "통과",
        2,
-       0.0246,
+       0.0244,
        0,
        0.0012,
        "새 조합",
@@ -4682,25 +4779,34 @@
       [
        "amd",
        2,
-       0.0289,
+       0.028,
        0,
        0.0064,
        "새 조합",
        "새 조합"
       ],
       [
-       "관절",
+       "협력",
        2,
-       0.0195,
-       1,
-       0.0011,
-       "새 조합",
+       0.0217,
+       7,
+       0.0487,
+       "",
        ""
+      ],
+      [
+       "구현",
+       2,
+       0.0287,
+       0,
+       -0.0062,
+       "새 조합",
+       "새 조합"
       ],
       [
        "강화",
        2,
-       0.0241,
+       0.0248,
        7,
        0.0597,
        "",
@@ -4709,25 +4815,16 @@
       [
        "경쟁력",
        2,
-       0.0304,
+       0.0311,
        2,
        0.023,
        "새 조합",
        ""
       ],
       [
-       "전략",
-       2,
-       0.0298,
-       4,
-       0.0362,
-       "",
-       ""
-      ],
-      [
        "한국",
        2,
-       0.0386,
+       0.0368,
        2,
        0.0197,
        "새 조합",
@@ -4736,16 +4833,25 @@
       [
        "활용",
        2,
-       0.0356,
+       0.0334,
        2,
        0.021,
        "새 조합",
        ""
       ],
       [
+       "운영",
+       2,
+       0.0251,
+       2,
+       0.0107,
+       "새 조합",
+       ""
+      ],
+      [
        "치료",
        2,
-       0.0274,
+       0.0261,
        0,
        -0.0174,
        "새 조합",
@@ -4754,7 +4860,7 @@
       [
        "light",
        2,
-       0.0213,
+       0.0188,
        0,
        -0.0113,
        "새 조합",
@@ -4763,7 +4869,7 @@
       [
        "나동욱",
        2,
-       0.0337,
+       0.0313,
        0,
        0.0053,
        "새 조합",
@@ -4772,7 +4878,7 @@
       [
        "이사",
        2,
-       0.0261,
+       0.0249,
        0,
        0.0014,
        "새 조합",
@@ -4781,7 +4887,7 @@
       [
        "장관표창",
        2,
-       0.0288,
+       0.027,
        0,
        -0.0086,
        "새 조합",
@@ -4790,7 +4896,7 @@
       [
        "참가",
        2,
-       0.0239,
+       0.02,
        1,
        0.0036,
        "새 조합",
@@ -4799,7 +4905,7 @@
       [
        "미국",
        2,
-       0.0344,
+       0.0353,
        2,
        0.0238,
        "새 조합",
@@ -4808,7 +4914,7 @@
       [
        "탐사",
        2,
-       0.041,
+       0.04,
        1,
        0.0171,
        "새 조합",
@@ -4817,7 +4923,7 @@
       [
        "이동",
        2,
-       0.0554,
+       0.0546,
        0,
        0.0059,
        "새 조합",
@@ -4826,7 +4932,7 @@
       [
        "대신",
        2,
-       0.0248,
+       0.0218,
        1,
        -0.0028,
        "새 조합",
@@ -4835,7 +4941,7 @@
       [
        "승부",
        2,
-       0.0442,
+       0.0418,
        1,
        0.0117,
        "새 조합",
@@ -4844,7 +4950,7 @@
       [
        "테이블",
        2,
-       0.0225,
+       0.0229,
        0,
        -0.013,
        "새 조합",
@@ -4853,7 +4959,7 @@
       [
        "LG전자",
        2,
-       0.0188,
+       0.0174,
        6,
        0.0504,
        "",
@@ -4862,7 +4968,7 @@
       [
        "무인",
        2,
-       0.0375,
+       0.035,
        1,
        0.0144,
        "새 조합",
@@ -4871,7 +4977,7 @@
       [
        "본격",
        2,
-       0.0546,
+       0.0522,
        3,
        0.0563,
        "",
@@ -4880,7 +4986,7 @@
       [
        "모닝",
        2,
-       0.0375,
+       0.0352,
        0,
        0.005,
        "새 조합",
@@ -4889,7 +4995,7 @@
       [
        "SK하이닉스",
        2,
-       0.0244,
+       0.0205,
        0,
        0.006,
        "새 조합",
@@ -4898,7 +5004,7 @@
       [
        "매수",
        2,
-       0.0236,
+       0.022,
        0,
        -0.0118,
        "새 조합",
@@ -4907,7 +5013,7 @@
       [
        "고수",
        2,
-       0.0337,
+       0.0322,
        1,
        0.0056,
        "새 조합",
@@ -4916,7 +5022,7 @@
       [
        "현대오토에버",
        2,
-       0.0365,
+       0.0338,
        1,
        0.0084,
        "새 조합",
@@ -4925,7 +5031,7 @@
       [
        "급등",
        2,
-       0.0243,
+       0.0234,
        1,
        0.0042,
        "새 조합",
@@ -4934,7 +5040,7 @@
       [
        "sa",
        2,
-       0.0517,
+       0.0507,
        0,
        0.0261,
        "새 조합",
@@ -4943,7 +5049,7 @@
       [
        "예측",
        2,
-       0.0396,
+       0.0353,
        1,
        0.0158,
        "새 조합",
@@ -4952,7 +5058,7 @@
       [
        "집중",
        2,
-       0.0369,
+       0.0345,
        2,
        0.0324,
        "",
@@ -4961,7 +5067,7 @@
       [
        "현대차기아",
        2,
-       0.0216,
+       0.0193,
        0,
        -0.0061,
        "새 조합",
@@ -4970,7 +5076,7 @@
       [
        "기대",
        2,
-       0.0442,
+       0.0416,
        3,
        0.0431,
        "",
@@ -4979,7 +5085,7 @@
       [
        "물류",
        2,
-       0.0221,
+       0.0212,
        3,
        0.0232,
        "새 조합",
@@ -4988,7 +5094,7 @@
       [
        "영역",
        2,
-       0.041,
+       0.0365,
        0,
        0.0164,
        "새 조합",
@@ -4997,7 +5103,7 @@
       [
        "연구진",
        2,
-       0.046,
+       0.044,
        0,
        0.0088,
        "새 조합",
@@ -5006,7 +5112,7 @@
       [
        "발전",
        2,
-       0.0121,
+       0.0091,
        0,
        -0.0204,
        "새 조합",
@@ -5015,7 +5121,7 @@
       [
        "방화복",
        2,
-       0.0124,
+       0.0118,
        0,
        -0.0137,
        "새 조합",
@@ -5024,7 +5130,7 @@
       [
        "갈비탕",
        2,
-       0.021,
+       0.02,
        0,
        -0.0066,
        "새 조합",
@@ -5033,7 +5139,7 @@
       [
        "화상",
        2,
-       0.0421,
+       0.0402,
        0,
        -0.0005,
        "새 조합",
@@ -5042,7 +5148,7 @@
       [
        "개선",
        2,
-       0.0413,
+       0.0376,
        0,
        0.0037,
        "새 조합",
@@ -5051,7 +5157,7 @@
       [
        "etf",
        2,
-       0.0486,
+       0.0475,
        0,
        0.0045,
        "새 조합",
@@ -5060,7 +5166,7 @@
       [
        "증시",
        2,
-       0.0369,
+       0.0342,
        0,
        0.0014,
        "새 조합",
@@ -5069,16 +5175,25 @@
       [
        "진화",
        2,
-       0.038,
+       0.0361,
        0,
        0.0109,
        "새 조합",
        "새 조합"
       ],
       [
+       "다리",
+       2,
+       0.0289,
+       0,
+       0.0018,
+       "새 조합",
+       "새 조합"
+      ],
+      [
        "유유제약",
        2,
-       0.0171,
+       0.0145,
        0,
        -0.0099,
        "새 조합",
@@ -5087,7 +5202,7 @@
       [
        "원가",
        2,
-       0.038,
+       0.0362,
        0,
        0.0014,
        "새 조합",
@@ -5096,7 +5211,7 @@
       [
        "승부수",
        2,
-       0.0256,
+       0.0259,
        0,
        0.0012,
        "새 조합",
@@ -5105,7 +5220,7 @@
       [
        "전달",
        2,
-       0.0205,
+       0.0198,
        0,
        -0.0007,
        "새 조합",
@@ -5114,7 +5229,7 @@
       [
        "구축",
        2,
-       0.0435,
+       0.0407,
        5,
        0.0549,
        "",
@@ -5123,16 +5238,25 @@
       [
        "베일",
        2,
-       0.0371,
+       0.0344,
        0,
        0.0084,
        "새 조합",
        "새 조합"
       ],
       [
+       "공략",
+       2,
+       0.0242,
+       3,
+       0.03,
+       "새 조합",
+       ""
+      ],
+      [
        "ID테크엑스",
        2,
-       0.0397,
+       0.0357,
        0,
        0.0009,
        "새 조합",
@@ -5141,34 +5265,43 @@
       [
        "오픈소스",
        2,
-       0.034,
+       0.033,
        1,
        0.0068,
        "새 조합",
        ""
       ],
       [
+       "설치",
+       2,
+       0.0315,
+       1,
+       0.0144,
+       "새 조합",
+       ""
+      ],
+      [
+       "소형",
+       2,
+       0.035,
+       0,
+       0.0094,
+       "새 조합",
+       "새 조합"
+      ],
+      [
        "모델",
        2,
-       0.0232,
+       0.0224,
        3,
        0.0229,
        "새 조합",
        ""
       ],
       [
-       "수출",
-       2,
-       0.0233,
-       1,
-       -0.0001,
-       "새 조합",
-       ""
-      ],
-      [
        "배달",
        2,
-       0.0226,
+       0.0217,
        0,
        0.0026,
        "새 조합",
@@ -5177,16 +5310,25 @@
       [
        "수익",
        2,
-       0.0224,
+       0.0215,
        1,
        0.0116,
        "새 조합",
        ""
       ],
       [
+       "영토",
+       2,
+       0.0387,
+       1,
+       0.0228,
+       "새 조합",
+       ""
+      ],
+      [
        "무대",
        2,
-       0.0471,
+       0.0444,
        0,
        0.011,
        "새 조합",
@@ -5195,16 +5337,70 @@
       [
        "선두",
        2,
-       0.0155,
+       0.0156,
        1,
        -0.0061,
        "새 조합",
        ""
       ],
       [
+       "통제",
+       2,
+       0.028,
+       0,
+       -0.0027,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "현대엔지니어링",
+       2,
+       0.0379,
+       0,
+       0.0125,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "맞손",
+       2,
+       0.0317,
+       4,
+       0.0372,
+       "",
+       ""
+      ],
+      [
+       "쇳물",
+       2,
+       0.0288,
+       0,
+       -0.0095,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "특수강",
+       2,
+       0.0101,
+       0,
+       -0.011,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "세아베스틸",
+       2,
+       0.0379,
+       0,
+       0.0074,
+       "새 조합",
+       "새 조합"
+      ],
+      [
        "타이틀",
        1,
-       0.0141,
+       0.0139,
        0,
        0.0016,
        "",
@@ -5213,25 +5409,16 @@
       [
        "탈환",
        1,
-       0.0335,
+       0.0305,
        0,
        0.0188,
        "",
        ""
       ],
       [
-       "일본",
-       1,
-       -0.0031,
-       2,
-       0.0138,
-       "",
-       ""
-      ],
-      [
        "역습",
        1,
-       0.0237,
+       0.0207,
        1,
        0.0199,
        "",
@@ -5240,7 +5427,7 @@
       [
        "맥킨지",
        1,
-       0.0135,
+       0.0127,
        0,
        0.0048,
        "",
@@ -5249,7 +5436,7 @@
       [
        "매경",
        1,
-       0.017,
+       0.0198,
        0,
        0.0048,
        "",
@@ -5258,7 +5445,7 @@
       [
        "산업분석",
        1,
-       0.0124,
+       0.0078,
        0,
        -0.0037,
        "",
@@ -5267,7 +5454,7 @@
       [
        "몸값",
        1,
-       0.0143,
+       0.0134,
        0,
        0.002,
        "",
@@ -5276,7 +5463,7 @@
       [
        "이견",
        1,
-       0.0124,
+       0.0103,
        1,
        0.0144,
        "",
@@ -5285,7 +5472,7 @@
       [
        "한화",
        1,
-       0.0267,
+       0.025,
        0,
        0.0126,
        "",
@@ -5294,7 +5481,7 @@
       [
        "철회",
        1,
-       0.0095,
+       0.008,
        3,
        0.0242,
        "",
@@ -5312,7 +5499,7 @@
       [
        "call",
        1,
-       0.0033,
+       0.0048,
        0,
        -0.0048,
        "",
@@ -5321,7 +5508,7 @@
       [
        "speakers",
        1,
-       0.0102,
+       0.0127,
        0,
        -0.0107,
        "",
@@ -5330,7 +5517,7 @@
       [
        "bluetti",
        1,
-       0.02,
+       0.0177,
        0,
        -0.0035,
        "",
@@ -5339,7 +5526,7 @@
       [
        "elite",
        1,
-       0.019,
+       0.0182,
        0,
        0.0095,
        "",
@@ -5348,7 +5535,7 @@
       [
        "power",
        1,
-       0.0212,
+       0.0213,
        0,
        0.0126,
        "",
@@ -5357,7 +5544,7 @@
       [
        "station",
        1,
-       -0.0043,
+       -0.0044,
        0,
        -0.0195,
        "",
@@ -5366,7 +5553,7 @@
       [
        "exclusively",
        1,
-       0.0045,
+       0.0019,
        0,
        -0.0136,
        "",
@@ -5375,7 +5562,7 @@
       [
        "ecovacs",
        1,
-       0.0159,
+       0.0128,
        0,
        0.0017,
        "",
@@ -5384,7 +5571,7 @@
       [
        "lidar",
        1,
-       0.0114,
+       0.0099,
        0,
        0.0011,
        "",
@@ -5393,7 +5580,7 @@
       [
        "gotrax",
        1,
-       0.0106,
+       0.0124,
        0,
        -0.0026,
        "",
@@ -5402,7 +5589,7 @@
       [
        "kids",
        1,
-       0.0202,
+       0.0179,
        0,
        -0.0049,
        "",
@@ -5411,7 +5598,7 @@
       [
        "kart",
        1,
-       0.0132,
+       0.0095,
        0,
        -0.0138,
        "",
@@ -5420,7 +5607,7 @@
       [
        "greenworks",
        1,
-       0.0146,
+       0.0148,
        0,
        -0.0049,
        "",
@@ -5429,7 +5616,7 @@
       [
        "shovel",
        1,
-       0.0084,
+       0.0104,
        0,
        -0.0088,
        "",
@@ -5438,7 +5625,7 @@
       [
        "kits",
        1,
-       0.0126,
+       0.0134,
        0,
        0.0078,
        "",
@@ -5447,7 +5634,7 @@
       [
        "tools",
        1,
-       0.0188,
+       0.02,
        0,
        0.003,
        "",
@@ -5456,7 +5643,7 @@
       [
        "segway",
        1,
-       0.0175,
+       0.0159,
        1,
        0.0097,
        "",
@@ -5465,7 +5652,7 @@
       [
        "navimow",
        1,
-       0.0152,
+       0.0135,
        1,
        0.0092,
        "",
@@ -5474,7 +5661,7 @@
       [
        "스타트UP",
        1,
-       0.0104,
+       0.0103,
        0,
        0.0112,
        "",
@@ -5483,7 +5670,7 @@
       [
        "휠체어",
        1,
-       0.0047,
+       0.0037,
        0,
        -0.0076,
        "",
@@ -5492,7 +5679,7 @@
       [
        "코봇시스템",
        1,
-       0.006,
+       0.0059,
        0,
        -0.0037,
        "",
@@ -5501,7 +5688,7 @@
       [
        "낙상",
        1,
-       0.0081,
+       0.0073,
        0,
        0.0025,
        "",
@@ -5510,7 +5697,7 @@
       [
        "감지",
        1,
-       -0.0023,
+       -0.0019,
        1,
        -0.0135,
        "",
@@ -5519,7 +5706,7 @@
       [
        "lh",
        1,
-       0.0273,
+       0.0271,
        0,
        0.0164,
        "",
@@ -5528,7 +5715,7 @@
       [
        "스마트기술",
        1,
-       0.0137,
+       0.0132,
        0,
        0.003,
        "",
@@ -5537,7 +5724,7 @@
       [
        "큐렉소",
        1,
-       -0.0062,
+       -0.0041,
        4,
        0.0231,
        "",
@@ -5546,7 +5733,7 @@
       [
        "인공관절",
        1,
-       0.0197,
+       0.019,
        1,
        0.0144,
        "",
@@ -5555,7 +5742,7 @@
       [
        "이탈리아",
        1,
-       0.0165,
+       0.0137,
        0,
        0.0076,
        "",
@@ -5564,7 +5751,7 @@
       [
        "유럽",
        1,
-       0.0097,
+       0.0084,
        2,
        0.005,
        "",
@@ -5573,7 +5760,7 @@
       [
        "물건",
        1,
-       0.0206,
+       0.0242,
        0,
        0.0026,
        "",
@@ -5582,7 +5769,7 @@
       [
        "해양환경공단",
        1,
-       0.0286,
+       0.0259,
        0,
        0.0099,
        "",
@@ -5591,7 +5778,7 @@
       [
        "쉐코",
        1,
-       0.0014,
+       0.0023,
        0,
        -0.0058,
        "",
@@ -5600,7 +5787,7 @@
       [
        "윈윈아너스",
        1,
-       -0.0026,
+       -0.0028,
        0,
        -0.0076,
        "",
@@ -5609,7 +5796,7 @@
       [
        "칼바람",
        1,
-       0.0096,
+       0.0085,
        0,
        -0.0083,
        "",
@@ -5618,7 +5805,7 @@
       [
        "dx",
        1,
-       0.0035,
+       0.0032,
        0,
        -0.006,
        "",
@@ -5627,7 +5814,7 @@
       [
        "승진",
        1,
-       0.0092,
+       0.0074,
        4,
        0.0266,
        "",
@@ -5636,7 +5823,7 @@
       [
        "hbm",
        1,
-       0.0139,
+       0.0124,
        0,
        -0.0071,
        "",
@@ -5645,7 +5832,7 @@
       [
        "중용",
        1,
-       0.015,
+       0.0149,
        1,
        0.0042,
        "",
@@ -5654,7 +5841,7 @@
       [
        "SK인텔릭스",
        1,
-       0.018,
+       0.0175,
        2,
        0.0289,
        "",
@@ -5663,7 +5850,7 @@
       [
        "공기청정",
        1,
-       0.0341,
+       0.0337,
        0,
        0.0085,
        "",
@@ -5672,7 +5859,7 @@
       [
        "건강",
        1,
-       0.0077,
+       0.0061,
        0,
        -0.0099,
        "",
@@ -5681,7 +5868,7 @@
       [
        "웰니스",
        1,
-       0.0194,
+       0.0171,
        2,
        0.0222,
        "",
@@ -5690,7 +5877,7 @@
       [
        "나무엑스",
        1,
-       0.0235,
+       0.0213,
        1,
        0.0223,
        "",
@@ -5699,7 +5886,7 @@
       [
        "생활",
        1,
-       0.014,
+       0.0141,
        1,
        0.0048,
        "",
@@ -5708,7 +5895,7 @@
       [
        "동반자",
        1,
-       0.0107,
+       0.0083,
        0,
        -0.0003,
        "",
@@ -5717,7 +5904,7 @@
       [
        "리더",
        1,
-       0.0185,
+       0.018,
        0,
        0.0053,
        "",
@@ -5726,7 +5913,7 @@
       [
        "대구",
        1,
-       0.0146,
+       0.0126,
        2,
        0.02,
        "",
@@ -5735,7 +5922,7 @@
       [
        "경북",
        1,
-       0.0372,
+       0.0354,
        1,
        0.0305,
        "",
@@ -5744,7 +5931,7 @@
       [
        "대학",
        1,
-       0.0227,
+       0.0241,
        0,
        0.0087,
        "",
@@ -5753,7 +5940,7 @@
       [
        "금오공대",
        1,
-       -0.0009,
+       -0.0017,
        0,
        -0.0096,
        "",
@@ -5762,7 +5949,7 @@
       [
        "심장",
        1,
-       0.0067,
+       0.0056,
        0,
        -0.0061,
        "",
@@ -5771,7 +5958,7 @@
       [
        "구미",
        1,
-       -0.0026,
+       -0.0027,
        0,
        -0.0056,
        "",
@@ -5780,7 +5967,7 @@
       [
        "엔진",
        1,
-       0.0045,
+       0.0006,
        0,
        -0.0155,
        "",
@@ -5789,7 +5976,7 @@
       [
        "영남대학교",
        1,
-       0.0247,
+       0.0276,
        0,
        0.0088,
        "",
@@ -5798,7 +5985,7 @@
       [
        "육성",
        1,
-       0.014,
+       0.011,
        1,
        0.0184,
        "",
@@ -5807,7 +5994,7 @@
       [
        "tk",
        1,
-       0.0081,
+       0.0035,
        0,
        -0.0082,
        "",
@@ -5816,7 +6003,7 @@
       [
        "제조업",
        1,
-       -0.0067,
+       -0.006,
        4,
        0.0102,
        "",
@@ -5825,7 +6012,7 @@
       [
        "증권가",
        1,
-       0.0133,
+       0.0132,
        0,
        -0.0046,
        "",
@@ -5834,7 +6021,7 @@
       [
        "여부",
        1,
-       0.0088,
+       0.0071,
        0,
        -0.0118,
        "",
@@ -5843,7 +6030,7 @@
       [
        "구영권",
        1,
-       0.0068,
+       0.006,
        0,
        -0.0005,
        "",
@@ -5852,7 +6039,7 @@
       [
        "코너스톤",
        1,
-       -0.0048,
+       -0.0017,
        0,
        -0.0031,
        "",
@@ -5861,7 +6048,7 @@
       [
        "제약",
        1,
-       0.0101,
+       0.0074,
        0,
        -0.0031,
        "",
@@ -5870,7 +6057,7 @@
       [
        "헬스테크",
        1,
-       0.0122,
+       0.0111,
        0,
        -0.0003,
        "",
@@ -5879,7 +6066,7 @@
       [
        "의료기기",
        1,
-       0.0147,
+       0.0134,
        0,
        0.0133,
        "",
@@ -5888,7 +6075,7 @@
       [
        "포함",
        1,
-       0.0067,
+       0.0065,
        0,
        -0.0012,
        "",
@@ -5897,7 +6084,7 @@
       [
        "상품",
        1,
-       0.0189,
+       0.0186,
        0,
        -0.0144,
        "",
@@ -5906,7 +6093,7 @@
       [
        "눈길",
        1,
-       0.0146,
+       0.0124,
        0,
        0.002,
        "",
@@ -5915,7 +6102,7 @@
       [
        "다올자산운용",
        1,
-       0.0266,
+       0.0251,
        0,
        0.01,
        "",
@@ -5924,7 +6111,7 @@
       [
        "채권",
        1,
-       0.0295,
+       0.0307,
        0,
        0.0044,
        "",
@@ -5933,7 +6120,7 @@
       [
        "결합",
        1,
-       0.0086,
+       0.006,
        0,
        -0.006,
        "",
@@ -5942,7 +6129,7 @@
       [
        "밸류체인",
        1,
-       0.0244,
+       0.0225,
        0,
        0.0134,
        "",
@@ -5951,25 +6138,16 @@
       [
        "펀드",
        1,
-       0.0173,
+       0.0182,
        1,
        0.008,
        "",
        ""
       ],
       [
-       "확산",
-       1,
-       0.0241,
-       1,
-       0.0247,
-       "",
-       ""
-      ],
-      [
        "공모자금",
        1,
-       0.0092,
+       0.0058,
        1,
        -0.001,
        "",
@@ -5978,7 +6156,7 @@
       [
        "예적금",
        1,
-       0.0208,
+       0.0231,
        0,
        0.0165,
        "",
@@ -5987,7 +6165,7 @@
       [
        "예치",
        1,
-       0.0192,
+       0.0204,
        0,
        -0.009,
        "",
@@ -5996,7 +6174,7 @@
       [
        "적자",
        1,
-       0.0295,
+       0.0281,
        5,
        0.0598,
        "",
@@ -6005,7 +6183,7 @@
       [
        "금융수익",
        1,
-       0.001,
+       0.002,
        0,
        -0.0081,
        "",
@@ -6014,7 +6192,7 @@
       [
        "베크호프",
        1,
-       0.0264,
+       0.0277,
        0,
        0.008,
        "",
@@ -6023,7 +6201,7 @@
       [
        "포그로워스",
        1,
-       0.0183,
+       0.0138,
        0,
        0.0091,
        "",
@@ -6032,7 +6210,7 @@
       [
        "온실",
        1,
-       0.021,
+       0.0224,
        0,
        0.007,
        "",
@@ -6041,7 +6219,7 @@
       [
        "수확",
        1,
-       0.0199,
+       0.0207,
        1,
        0.0177,
        "",
@@ -6050,7 +6228,7 @@
       [
        "전문",
        1,
-       0.0022,
+       0.0006,
        0,
        0.0007,
        "",
@@ -6059,7 +6237,7 @@
       [
        "화낙",
        1,
-       0.0264,
+       0.0238,
        0,
        0.0067,
        "",
@@ -6068,7 +6246,7 @@
       [
        "사상",
        1,
-       0.007,
+       0.0058,
        0,
        -0.0131,
        "",
@@ -6077,7 +6255,7 @@
       [
        "연매출",
        1,
-       -0.0046,
+       -0.0042,
        0,
        -0.0112,
        "",
@@ -6086,7 +6264,7 @@
       [
        "돌파",
        1,
-       0.0086,
+       0.0085,
        2,
        0.0175,
        "",
@@ -6095,7 +6273,7 @@
       [
        "전망",
        1,
-       0.0277,
+       0.0263,
        4,
        0.0395,
        "",
@@ -6104,7 +6282,7 @@
       [
        "전쟁",
        1,
-       0.0306,
+       0.0285,
        0,
        0.0077,
        "",
@@ -6113,7 +6291,7 @@
       [
        "피규어",
        1,
-       0.0174,
+       0.0171,
        0,
        -0.0022,
        "",
@@ -6122,7 +6300,7 @@
       [
        "수집",
        1,
-       0.0241,
+       0.0215,
        0,
        0.0124,
        "",
@@ -6131,7 +6309,7 @@
       [
        "웨어러블",
        1,
-       0.0122,
+       0.0117,
        2,
        0.0086,
        "",
@@ -6140,7 +6318,7 @@
       [
        "특허",
        1,
-       0.0069,
+       0.008,
        2,
        0.0238,
        "",
@@ -6149,7 +6327,7 @@
       [
        "출원",
        1,
-       0.017,
+       0.0167,
        0,
        0.0011,
        "",
@@ -6158,7 +6336,7 @@
       [
        "딜리",
        1,
-       0.0106,
+       0.0083,
        0,
        -0.0077,
        "",
@@ -6167,7 +6345,7 @@
       [
        "엘리베이터",
        1,
-       0.0008,
+       0.0035,
        1,
        0.0069,
        "",
@@ -6176,7 +6354,7 @@
       [
        "현대",
        1,
-       0.0285,
+       0.0293,
        1,
        0.0152,
        "",
@@ -6185,7 +6363,7 @@
       [
        "기아",
        1,
-       0.0052,
+       0.0046,
        0,
        -0.0079,
        "",
@@ -6194,7 +6372,7 @@
       [
        "협력사",
        1,
-       0.0206,
+       0.0181,
        1,
        0.0057,
        "",
@@ -6203,7 +6381,7 @@
       [
        "디와이에이",
        1,
-       0.0222,
+       0.0246,
        0,
        0.0115,
        "",
@@ -6212,7 +6390,7 @@
       [
        "뉴로메카",
        1,
-       0.0149,
+       0.0153,
        0,
        0.0088,
        "",
@@ -6221,7 +6399,7 @@
       [
        "에이르",
        1,
-       0.0271,
+       0.026,
        0,
        0.009,
        "",
@@ -6239,7 +6417,7 @@
       [
        "입증",
        1,
-       0.0217,
+       0.0236,
        0,
        0.0157,
        "",
@@ -6248,7 +6426,7 @@
       [
        "안종배",
        1,
-       0.0268,
+       0.0259,
        0,
        0.0085,
        "",
@@ -6266,7 +6444,7 @@
       [
        "신간",
        1,
-       0.0196,
+       0.0189,
        0,
        0.0079,
        "",
@@ -6275,7 +6453,7 @@
       [
        "저술",
        1,
-       -0.0048,
+       -0.0047,
        0,
        -0.0057,
        "",
@@ -6284,7 +6462,7 @@
       [
        "부문",
        1,
-       0.018,
+       0.0167,
        0,
        0.0021,
        "",
@@ -6293,7 +6471,7 @@
       [
        "국회",
        1,
-       -0.0011,
+       -0.0019,
        0,
        -0.0085,
        "",
@@ -6302,7 +6480,7 @@
       [
        "문화체육관광위원장상",
        1,
-       0.02,
+       0.0206,
        0,
        -0.0006,
        "",
@@ -6311,7 +6489,7 @@
       [
        "소프트뱅크",
        1,
-       0.0127,
+       0.0129,
        1,
        0.0007,
        "",
@@ -6320,7 +6498,7 @@
       [
        "산하",
        1,
-       0.0159,
+       0.0121,
        0,
        -0.0007,
        "",
@@ -6338,7 +6516,7 @@
       [
        "완료",
        1,
-       0.0159,
+       0.0126,
        0,
        -0.0006,
        "",
@@ -6347,7 +6525,7 @@
       [
        "역량",
        1,
-       0.0028,
+       -0.0015,
        0,
        -0.0105,
        "",
@@ -6356,7 +6534,7 @@
       [
        "AMR",
        1,
-       0.0099,
+       0.0067,
        1,
        0.0003,
        "",
@@ -6365,7 +6543,7 @@
       [
        "한국SMC",
        1,
-       0.0077,
+       0.007,
        0,
        -0.0141,
        "",
@@ -6374,7 +6552,7 @@
       [
        "대전공장",
        1,
-       0.0216,
+       0.0199,
        0,
        0.0081,
        "",
@@ -6383,7 +6561,7 @@
       [
        "산이",
        1,
-       0.0164,
+       0.0136,
        1,
        0.0156,
        "",
@@ -6399,18 +6577,9 @@
        ""
       ],
       [
-       "차이나",
-       1,
-       0.0208,
-       3,
-       0.0348,
-       "",
-       ""
-      ],
-      [
        "네이티브",
        1,
-       0.0236,
+       0.0239,
        0,
        0.0018,
        "",
@@ -6419,7 +6588,7 @@
       [
        "도약",
        1,
-       0.0243,
+       0.0244,
        0,
        0.0087,
        "",
@@ -6428,7 +6597,7 @@
       [
        "학술대회",
        1,
-       0.0116,
+       0.0102,
        0,
        -0.0008,
        "",
@@ -6437,7 +6606,7 @@
       [
        "성료",
        1,
-       0.0089,
+       0.0072,
        6,
        0.0401,
        "",
@@ -6446,7 +6615,7 @@
       [
        "임상",
        1,
-       0.018,
+       0.0168,
        0,
        0.0053,
        "",
@@ -6455,7 +6624,7 @@
       [
        "공학",
        1,
-       0.0158,
+       0.0185,
        0,
        -0.0093,
        "",
@@ -6464,7 +6633,7 @@
       [
        "교류",
        1,
-       0.0162,
+       0.0164,
        0,
        0.0018,
        "",
@@ -6473,7 +6642,7 @@
       [
        "맞춤",
        1,
-       0.0326,
+       0.0307,
        0,
        0.0078,
        "",
@@ -6482,7 +6651,7 @@
       [
        "고용노동부",
        1,
-       0.0092,
+       0.0076,
        0,
        -0.0043,
        "",
@@ -6491,7 +6660,7 @@
       [
        "장관상",
        1,
-       -0.008,
+       -0.0088,
        0,
        -0.0162,
        "",
@@ -6500,7 +6669,7 @@
       [
        "딥엑스",
        1,
-       0.0192,
+       0.0184,
        0,
        0.0034,
        "",
@@ -6509,7 +6678,7 @@
       [
        "엔비디아",
        1,
-       0.0215,
+       0.019,
        2,
        0.0266,
        "",
@@ -6518,7 +6687,7 @@
       [
        "sw",
        1,
-       0.0092,
+       0.0091,
        0,
        -0.008,
        "",
@@ -6527,7 +6696,7 @@
       [
        "호환",
        1,
-       0.0174,
+       0.0162,
        0,
        0.0063,
        "",
@@ -6536,7 +6705,7 @@
       [
        "시험",
        1,
-       -0.0014,
+       -0.001,
        0,
        -0.0102,
        "",
@@ -6545,25 +6714,16 @@
       [
        "인텔",
        1,
-       0.0308,
+       0.0292,
        0,
        0.0032,
        "",
        ""
       ],
       [
-       "협력",
-       1,
-       0.0091,
-       7,
-       0.0487,
-       "",
-       ""
-      ],
-      [
        "손가락",
        1,
-       0.0308,
+       0.0301,
        0,
        -0.0032,
        "",
@@ -6572,7 +6732,7 @@
       [
        "마디",
        1,
-       0.0154,
+       0.014,
        0,
        -0.0034,
        "",
@@ -6581,7 +6741,7 @@
       [
        "모듈",
        1,
-       -0.0014,
+       -0.0008,
        0,
        -0.0209,
        "",
@@ -6590,25 +6750,16 @@
       [
        "난도",
        1,
-       0.0132,
+       0.0098,
        0,
        0.0035,
        "",
        ""
       ],
       [
-       "구현",
-       1,
-       0.0145,
-       0,
-       -0.0062,
-       "",
-       ""
-      ],
-      [
        "테솔로",
        1,
-       0.0191,
+       0.0182,
        0,
        0.0035,
        "",
@@ -6617,7 +6768,7 @@
       [
        "스케일업",
        1,
-       0.0165,
+       0.0128,
        0,
        -0.0018,
        "",
@@ -6626,7 +6777,7 @@
       [
        "수평",
        1,
-       0.0174,
+       0.0164,
        0,
        0.005,
        "",
@@ -6635,7 +6786,7 @@
       [
        "유지",
        1,
-       0.022,
+       0.0217,
        2,
        0.0218,
        "",
@@ -6644,7 +6795,7 @@
       [
        "디자인",
        1,
-       0.0173,
+       0.0159,
        0,
        0.0052,
        "",
@@ -6653,7 +6804,7 @@
       [
        "옹알이",
        1,
-       0.0097,
+       0.0093,
        0,
        0.0108,
        "",
@@ -6662,7 +6813,7 @@
       [
        "기획특집",
        1,
-       0.015,
+       0.0137,
        1,
        0.0045,
        "",
@@ -6671,7 +6822,7 @@
       [
        "과제",
        1,
-       0.0221,
+       0.0224,
        2,
        0.0216,
        "",
@@ -6680,7 +6831,7 @@
       [
        "지능",
        1,
-       0.009,
+       0.0084,
        1,
        0.0042,
        "",
@@ -6689,7 +6840,7 @@
       [
        "세계",
        1,
-       0.0056,
+       0.0045,
        3,
        0.0135,
        "",
@@ -6698,25 +6849,16 @@
       [
        "상시",
        1,
-       0.0204,
+       0.0189,
        0,
        -0.0019,
        "",
        ""
       ],
       [
-       "운영",
-       1,
-       0.0125,
-       2,
-       0.0107,
-       "",
-       ""
-      ],
-      [
        "테마파크",
        1,
-       0.0127,
+       0.0118,
        0,
        -0.0092,
        "",
@@ -6725,7 +6867,7 @@
       [
        "뉴테크",
        1,
-       0.0116,
+       0.0074,
        0,
        -0.0036,
        "",
@@ -6734,7 +6876,7 @@
       [
        "미세",
        1,
-       0.0314,
+       0.0301,
        0,
        0.0221,
        "",
@@ -6743,7 +6885,7 @@
       [
        "장벽",
        1,
-       0.0057,
+       0.0035,
        1,
        -0.0054,
        "",
@@ -6752,7 +6894,7 @@
       [
        "악성종양",
        1,
-       0.0275,
+       0.0234,
        0,
        0.0076,
        "",
@@ -6761,7 +6903,7 @@
       [
        "fcc",
        1,
-       0.0044,
+       0.0022,
        0,
        -0.0116,
        "",
@@ -6770,7 +6912,7 @@
       [
        "focus",
        1,
-       0.0159,
+       0.0118,
        0,
        -0.0007,
        "",
@@ -6779,7 +6921,7 @@
       [
        "security",
        1,
-       -0.0005,
+       -0.0019,
        2,
        0.0093,
        "",
@@ -6788,7 +6930,7 @@
       [
        "country",
        1,
-       0.0236,
+       0.0226,
        0,
        0.0025,
        "",
@@ -6797,7 +6939,7 @@
       [
        "origin",
        1,
-       0.0058,
+       0.0034,
        0,
        -0.007,
        "",
@@ -6806,7 +6948,7 @@
       [
        "darpa",
        1,
-       0.0265,
+       0.0205,
        0,
        0.0079,
        "",
@@ -6815,7 +6957,7 @@
       [
        "challenged",
        1,
-       0.0129,
+       0.0102,
        0,
        0.0023,
        "",
@@ -6824,7 +6966,7 @@
       [
        "teams",
        1,
-       0.0317,
+       0.0315,
        0,
        0.0171,
        "",
@@ -6833,7 +6975,7 @@
       [
        "disaster",
        1,
-       0.0067,
+       0.0085,
        0,
        0.0019,
        "",
@@ -6842,7 +6984,7 @@
       [
        "triage",
        1,
-       0.0124,
+       0.0121,
        0,
        -0.0073,
        "",
@@ -6851,7 +6993,7 @@
       [
        "mammotion",
        1,
-       0.0223,
+       0.0203,
        0,
        0.007,
        "",
@@ -6860,7 +7002,7 @@
       [
        "luba",
        1,
-       0.0266,
+       0.0245,
        0,
        -0.0016,
        "",
@@ -6869,7 +7011,7 @@
       [
        "mini",
        1,
-       0.0132,
+       0.0121,
        0,
        -0.0045,
        "",
@@ -6878,7 +7020,7 @@
       [
        "awd",
        1,
-       0.0128,
+       0.0151,
        0,
        -0.0059,
        "",
@@ -6887,7 +7029,7 @@
       [
        "ego",
        1,
-       0.0194,
+       0.0196,
        0,
        0.0125,
        "",
@@ -6896,7 +7038,7 @@
       [
        "multi",
        1,
-       0.0089,
+       0.0093,
        0,
        0.0071,
        "",
@@ -6905,7 +7047,7 @@
       [
        "head",
        1,
-       0.0102,
+       0.0111,
        0,
        -0.0018,
        "",
@@ -6914,7 +7056,7 @@
       [
        "string",
        1,
-       0.0139,
+       0.0155,
        0,
        0.0003,
        "",
@@ -6923,7 +7065,7 @@
       [
        "trimmer",
        1,
-       0.0174,
+       0.0169,
        0,
        0.0021,
        "",
@@ -6932,7 +7074,7 @@
       [
        "portable",
        1,
-       0.0047,
+       0.0043,
        0,
        -0.0116,
        "",
@@ -6941,7 +7083,7 @@
       [
        "area",
        1,
-       0.0128,
+       0.012,
        0,
        -0.0095,
        "",
@@ -6950,7 +7092,7 @@
       [
        "또래",
        1,
-       0.0158,
+       0.0139,
        0,
        -0.0072,
        "",
@@ -6959,7 +7101,7 @@
       [
        "고민",
        1,
-       0.0101,
+       0.0086,
        0,
        -0.011,
        "",
@@ -6968,7 +7110,7 @@
       [
        "해결",
        1,
-       0.0245,
+       0.0231,
        1,
        0.016,
        "",
@@ -6977,7 +7119,7 @@
       [
        "청소년활동",
        1,
-       0.0298,
+       0.0296,
        0,
        0.019,
        "",
@@ -6986,7 +7128,7 @@
       [
        "우수사례",
        1,
-       0.0013,
+       -0.0001,
        0,
        -0.0102,
        "",
@@ -6995,7 +7137,7 @@
       [
        "한자리",
        1,
-       0.035,
+       0.0329,
        3,
        0.0356,
        "",
@@ -7004,7 +7146,7 @@
       [
        "보스턴다이나믹스",
        1,
-       0.0102,
+       0.0072,
        0,
        -0.0057,
        "",
@@ -7013,7 +7155,7 @@
       [
        "스팟",
        1,
-       0.0086,
+       0.0073,
        0,
        -0.0154,
        "",
@@ -7022,7 +7164,7 @@
       [
        "라이브",
        1,
-       0.0241,
+       0.023,
        1,
        0.0057,
        "",
@@ -7031,7 +7173,7 @@
       [
        "데모룸",
        1,
-       0.001,
+       0.0025,
        0,
        -0.001,
        "",
@@ -7040,7 +7182,7 @@
       [
        "보건의료기술진흥",
        1,
-       0.0011,
+       -0.0018,
        0,
        -0.0204,
        "",
@@ -7049,7 +7191,7 @@
       [
        "유공자",
        1,
-       0.0268,
+       0.0288,
        0,
        0.0104,
        "",
@@ -7058,7 +7200,7 @@
       [
        "보건복지부",
        1,
-       0.0184,
+       0.0172,
        0,
        0.014,
        "",
@@ -7067,7 +7209,7 @@
       [
        "제조현장",
        1,
-       0.0139,
+       0.0125,
        0,
        -0.0034,
        "",
@@ -7076,7 +7218,7 @@
       [
        "특화",
        1,
-       0.0219,
+       0.0204,
        1,
        0.0063,
        "",
@@ -7094,7 +7236,7 @@
       [
        "works",
        1,
-       0.0079,
+       0.0057,
        0,
        -0.0066,
        "",
@@ -7103,7 +7245,7 @@
       [
        "연속",
        1,
-       0.0149,
+       0.0146,
        1,
        0.0128,
        "",
@@ -7112,7 +7254,7 @@
       [
        "플로리다",
        1,
-       0.0292,
+       0.0284,
        0,
        0.0198,
        "",
@@ -7121,7 +7263,7 @@
       [
        "내시경",
        1,
-       0.0035,
+       0.0015,
        0,
        -0.0041,
        "",
@@ -7139,7 +7281,7 @@
       [
        "esd",
        1,
-       0.0187,
+       0.0175,
        0,
        0.0063,
        "",
@@ -7148,7 +7290,7 @@
       [
        "소개",
        1,
-       0.0009,
+       0.0004,
        1,
        -0.0116,
        "",
@@ -7157,7 +7299,7 @@
       [
        "극한지",
        1,
-       0.0097,
+       0.0126,
        0,
        0.0056,
        "",
@@ -7166,7 +7308,7 @@
       [
        "뉴저지공대",
        1,
-       0.0218,
+       0.0204,
        0,
        -0.0016,
        "",
@@ -7175,7 +7317,7 @@
       [
        "프린터",
        1,
-       0.0274,
+       0.0259,
        0,
        0.0165,
        "",
@@ -7184,7 +7326,7 @@
       [
        "제작",
        1,
-       0.0187,
+       0.0174,
        2,
        0.0231,
        "",
@@ -7193,7 +7335,7 @@
       [
        "비용",
        1,
-       0.0145,
+       0.0147,
        0,
        -0.0011,
        "",
@@ -7202,7 +7344,7 @@
       [
        "clobot",
        1,
-       0.0201,
+       0.0198,
        0,
        0.0011,
        "",
@@ -7211,7 +7353,7 @@
       [
        "boston",
        1,
-       0.0088,
+       0.0107,
        1,
        0.0089,
        "",
@@ -7220,7 +7362,7 @@
       [
        "dynamics",
        1,
-       0.0197,
+       0.0185,
        0,
        0.0107,
        "",
@@ -7229,7 +7371,7 @@
       [
        "spot",
        1,
-       0.0203,
+       0.0208,
        0,
        0.0123,
        "",
@@ -7238,7 +7380,7 @@
       [
        "live",
        1,
-       0.0092,
+       0.0069,
        0,
        -0.0038,
        "",
@@ -7247,7 +7389,7 @@
       [
        "demo",
        1,
-       0.0196,
+       0.0184,
        0,
        0.0054,
        "",
@@ -7256,7 +7398,7 @@
       [
        "room",
        1,
-       0.018,
+       0.0203,
        1,
        0.0036,
        "",
@@ -7265,7 +7407,7 @@
       [
        "south",
        1,
-       0.0182,
+       0.0156,
        0,
        0.0051,
        "",
@@ -7274,7 +7416,7 @@
       [
        "korea",
        1,
-       0.0149,
+       0.0124,
        0,
        -0.0129,
        "",
@@ -7283,7 +7425,7 @@
       [
        "industrial",
        1,
-       0.0046,
+       0.0027,
        1,
        0.002,
        "",
@@ -7292,7 +7434,7 @@
       [
        "business",
        1,
-       0.0116,
+       0.0108,
        2,
        0.0115,
        "",
@@ -7301,7 +7443,7 @@
       [
        "인텔리빅스",
        1,
-       0.0204,
+       0.0192,
        0,
        0.01,
        "",
@@ -7310,7 +7452,7 @@
       [
        "아르고스",
        1,
-       0.0103,
+       0.0115,
        0,
        -0.0013,
        "",
@@ -7319,7 +7461,7 @@
       [
        "거대",
        1,
-       -0.0057,
+       -0.0058,
        1,
        -0.0075,
        "",
@@ -7328,7 +7470,7 @@
       [
        "부산",
        1,
-       0.0332,
+       0.0323,
        0,
        0.0135,
        "",
@@ -7337,7 +7479,7 @@
       [
        "머스크",
        1,
-       0.0235,
+       0.0239,
        0,
        0.0069,
        "",
@@ -7355,7 +7497,7 @@
       [
        "사과",
        1,
-       0.0198,
+       0.0178,
        3,
        0.0338,
        "",
@@ -7364,7 +7506,7 @@
       [
        "업무",
        1,
-       0.0111,
+       0.0118,
        2,
        0.0106,
        "",
@@ -7373,7 +7515,7 @@
       [
        "삼성SDS",
        1,
-       0.0092,
+       0.0089,
        1,
        0.016,
        "",
@@ -7382,7 +7524,7 @@
       [
        "rx",
        1,
-       0.0077,
+       0.0039,
        2,
        0.0083,
        "",
@@ -7391,7 +7533,7 @@
       [
        "생산능력",
        1,
-       0.0114,
+       0.0118,
        0,
        -0.0041,
        "",
@@ -7400,7 +7542,7 @@
       [
        "가동",
        1,
-       0.017,
+       0.0188,
        0,
        0.0041,
        "",
@@ -7409,7 +7551,7 @@
       [
        "재고",
        1,
-       0.0024,
+       0.0029,
        1,
        0.0034,
        "",
@@ -7418,7 +7560,7 @@
       [
        "적체",
        1,
-       0.0057,
+       0.004,
        0,
        0.0021,
        "",
@@ -7427,7 +7569,7 @@
       [
        "부메랑",
        1,
-       0.001,
+       0.0002,
        1,
        0.0016,
        "",
@@ -7436,7 +7578,7 @@
       [
        "악시움",
        1,
-       0.0045,
+       0.003,
        0,
        -0.0102,
        "",
@@ -7445,7 +7587,7 @@
       [
        "핵심부품",
        1,
-       0.0112,
+       0.0083,
        1,
        0.0007,
        "",
@@ -7454,7 +7596,7 @@
       [
        "주도",
        1,
-       0.0163,
+       0.0156,
        0,
        -0.0028,
        "",
@@ -7463,7 +7605,7 @@
       [
        "남극",
        1,
-       0.0055,
+       0.0057,
        1,
        0.0028,
        "",
@@ -7481,7 +7623,7 @@
       [
        "블랙AI",
        1,
-       0.0211,
+       0.0205,
        0,
        0.0002,
        "",
@@ -7490,7 +7632,7 @@
       [
        "풀스택",
        1,
-       0.0068,
+       0.0084,
        0,
        -0.0139,
        "",
@@ -7499,7 +7641,7 @@
       [
        "시드",
        1,
-       0.0148,
+       0.0118,
        0,
        -0.0029,
        "",
@@ -7508,7 +7650,7 @@
       [
        "샤오펑",
        1,
-       -0.0064,
+       -0.0096,
        0,
        -0.0216,
        "",
@@ -7517,7 +7659,7 @@
       [
        "촉각",
        1,
-       0.0232,
+       0.0229,
        2,
        0.0367,
        "",
@@ -7526,7 +7668,7 @@
       [
        "감지점",
        1,
-       0.012,
+       0.0101,
        0,
        -0.0037,
        "",
@@ -7535,7 +7677,7 @@
       [
        "아이언",
        1,
-       0.0113,
+       0.0098,
        0,
        0.0016,
        "",
@@ -7544,7 +7686,7 @@
       [
        "태국",
        1,
-       0.0231,
+       0.0211,
        0,
        0.0,
        "",
@@ -7553,7 +7695,7 @@
       [
        "동남아",
        1,
-       -0.0087,
+       -0.0082,
        0,
        -0.0218,
        "",
@@ -7562,7 +7704,7 @@
       [
        "입지",
        1,
-       0.0204,
+       0.0202,
        0,
        -0.0025,
        "",
@@ -7571,7 +7713,7 @@
       [
        "어드밴텍",
        1,
-       0.0126,
+       0.011,
        0,
        -0.0039,
        "",
@@ -7580,7 +7722,7 @@
       [
        "통합",
        1,
-       0.0119,
+       0.0111,
        2,
        0.0238,
        "",
@@ -7598,7 +7740,7 @@
       [
        "유니캠",
        1,
-       0.0186,
+       0.0171,
        0,
        0.0031,
        "",
@@ -7607,7 +7749,7 @@
       [
        "국가표준",
        1,
-       0.0297,
+       0.0268,
        0,
        0.0087,
        "",
@@ -7616,7 +7758,7 @@
       [
        "제정",
        1,
-       -0.0019,
+       -0.0034,
        0,
        -0.016,
        "",
@@ -7625,7 +7767,7 @@
       [
        "영입전",
        1,
-       0.0003,
+       -0.0001,
        0,
        -0.0066,
        "",
@@ -7634,7 +7776,7 @@
       [
        "개발자",
        1,
-       0.0075,
+       0.0082,
        1,
        -0.0078,
        "",
@@ -7643,7 +7785,7 @@
       [
        "영업맨",
        1,
-       0.0194,
+       0.018,
        0,
        0.0193,
        "",
@@ -7652,7 +7794,7 @@
       [
        "완성차",
        1,
-       0.0116,
+       0.01,
        0,
        0.0084,
        "",
@@ -7661,7 +7803,7 @@
       [
        "경쟁자",
        1,
-       0.0097,
+       0.0062,
        0,
        -0.0013,
        "",
@@ -7670,7 +7812,7 @@
       [
        "테슬라",
        1,
-       0.0161,
+       0.0156,
        1,
        0.0016,
        "",
@@ -7679,7 +7821,7 @@
       [
        "roborock",
        1,
-       0.0229,
+       0.0212,
        0,
        0.0026,
        "",
@@ -7688,7 +7830,7 @@
       [
        "rockmow",
        1,
-       0.0325,
+       0.0309,
        0,
        0.0077,
        "",
@@ -7697,7 +7839,7 @@
       [
        "mowers",
        1,
-       0.0318,
+       0.0283,
        0,
        0.0032,
        "",
@@ -7706,7 +7848,7 @@
       [
        "prices",
        1,
-       0.0036,
+       0.0019,
        0,
        -0.0076,
        "",
@@ -7715,7 +7857,7 @@
       [
        "yozma",
        1,
-       0.0189,
+       0.0164,
        0,
        -0.0009,
        "",
@@ -7724,7 +7866,7 @@
       [
        "dirt",
        1,
-       0.0197,
+       0.0188,
        0,
        0.0112,
        "",
@@ -7733,7 +7875,7 @@
       [
        "bike",
        1,
-       0.0102,
+       0.0091,
        1,
        0.0024,
        "",
@@ -7742,7 +7884,7 @@
       [
        "exclusive",
        1,
-       0.0093,
+       0.0081,
        0,
        -0.0009,
        "",
@@ -7751,7 +7893,7 @@
       [
        "하루",
        1,
-       0.0147,
+       0.0134,
        0,
        -0.0036,
        "",
@@ -7760,7 +7902,7 @@
       [
        "팔자",
        1,
-       0.0163,
+       0.0156,
        0,
        -0.0044,
        "",
@@ -7769,7 +7911,7 @@
       [
        "쌍끌이",
        1,
-       0.0127,
+       0.0111,
        0,
        -0.0122,
        "",
@@ -7778,7 +7920,7 @@
       [
        "LG유플러스",
        1,
-       0.0036,
+       0.0047,
        0,
        -0.0099,
        "",
@@ -7787,7 +7929,7 @@
       [
        "통신",
        1,
-       0.0056,
+       0.0037,
        0,
        -0.003,
        "",
@@ -7796,7 +7938,7 @@
       [
        "조절",
        1,
-       0.0003,
+       -0.0006,
        2,
        -0.0002,
        "",
@@ -7805,7 +7947,7 @@
       [
        "결과",
        1,
-       0.0094,
+       0.0096,
        0,
        0.0069,
        "",
@@ -7814,7 +7956,7 @@
       [
        "리얼월드",
        1,
-       0.0377,
+       0.0343,
        0,
        0.0201,
        "",
@@ -7823,7 +7965,7 @@
       [
        "현대위아",
        1,
-       0.0199,
+       0.0205,
        0,
        0.0011,
        "",
@@ -7832,7 +7974,7 @@
       [
        "매각",
        1,
-       -0.0024,
+       -0.0035,
        1,
        -0.0092,
        "",
@@ -7841,7 +7983,7 @@
       [
        "임시",
        1,
-       0.0154,
+       0.0165,
        0,
        -0.005,
        "",
@@ -7850,7 +7992,7 @@
       [
        "주총",
        1,
-       0.0302,
+       0.0273,
        0,
        0.0107,
        "",
@@ -7868,7 +8010,7 @@
       [
        "신설",
        1,
-       0.0119,
+       0.0093,
        0,
        -0.0043,
        "",
@@ -7877,7 +8019,7 @@
       [
        "빅딜",
        1,
-       0.0086,
+       0.007,
        0,
        -0.0095,
        "",
@@ -7886,7 +8028,7 @@
       [
        "기대감",
        1,
-       0.0309,
+       0.0277,
        1,
        0.0267,
        "",
@@ -7895,7 +8037,7 @@
       [
        "단독모드",
        1,
-       0.0127,
+       0.0116,
        0,
        -0.0071,
        "",
@@ -7904,7 +8046,7 @@
       [
        "상장기업",
        1,
-       0.0148,
+       0.0129,
        0,
        0.0099,
        "",
@@ -7913,7 +8055,7 @@
       [
        "브랜드평판",
        1,
-       0.0068,
+       0.0074,
        0,
        -0.0032,
        "",
@@ -7922,7 +8064,7 @@
       [
        "두산",
        1,
-       0.0094,
+       0.0101,
        0,
        -0.0011,
        "",
@@ -7931,7 +8073,7 @@
       [
        "lig",
        1,
-       0.0083,
+       0.005,
        0,
        -0.0121,
        "",
@@ -7940,7 +8082,7 @@
       [
        "lgu",
        1,
-       0.0326,
+       0.0304,
        0,
        0.0111,
        "",
@@ -7949,7 +8091,7 @@
       [
        "증안펀드",
        1,
-       0.0204,
+       0.0176,
        0,
        0.002,
        "",
@@ -7958,7 +8100,7 @@
       [
        "노가다",
        1,
-       0.0108,
+       0.0095,
        0,
        0.0004,
        "",
@@ -7967,7 +8109,7 @@
       [
        "위험",
        1,
-       0.0104,
+       0.009,
        2,
        0.0105,
        "",
@@ -7976,7 +8118,7 @@
       [
        "예지",
        1,
-       0.0175,
+       0.0186,
        0,
        0.0111,
        "",
@@ -7985,7 +8127,7 @@
       [
        "교량",
        1,
-       0.0093,
+       0.0067,
        0,
        -0.0061,
        "",
@@ -7994,7 +8136,7 @@
       [
        "점검",
        1,
-       0.0245,
+       0.0235,
        0,
        0.0079,
        "",
@@ -8003,7 +8145,7 @@
       [
        "오준호",
        1,
-       -0.0026,
+       -0.0039,
        0,
        -0.0199,
        "",
@@ -8012,7 +8154,7 @@
       [
        "안전기준",
        1,
-       0.0078,
+       0.0069,
        0,
        -0.0026,
        "",
@@ -8021,7 +8163,7 @@
       [
        "부재",
        1,
-       0.0143,
+       0.0137,
        0,
        -0.0046,
        "",
@@ -8030,7 +8172,7 @@
       [
        "걸림돌",
        1,
-       0.0024,
+       -0.0006,
        0,
        -0.0044,
        "",
@@ -8039,7 +8181,7 @@
       [
        "입법",
        1,
-       0.0064,
+       0.0078,
        0,
        0.0011,
        "",
@@ -8048,7 +8190,7 @@
       [
        "안전",
        1,
-       0.0181,
+       0.0174,
        3,
        0.0316,
        "",
@@ -8057,7 +8199,7 @@
       [
        "책임",
        1,
-       0.0081,
+       0.0057,
        0,
        0.0031,
        "",
@@ -8066,7 +8208,7 @@
       [
        "제각각",
        1,
-       0.0127,
+       0.0136,
        0,
        -0.0027,
        "",
@@ -8075,7 +8217,7 @@
       [
        "KB라이프",
        1,
-       0.024,
+       0.0219,
        0,
        0.0075,
        "",
@@ -8084,7 +8226,7 @@
       [
        "시니어",
        1,
-       0.0155,
+       0.015,
        0,
        -0.005,
        "",
@@ -8093,7 +8235,7 @@
       [
        "포용금융",
        1,
-       0.0071,
+       0.0047,
        0,
        -0.0001,
        "",
@@ -8102,7 +8244,7 @@
       [
        "주역",
        1,
-       0.021,
+       0.0178,
        0,
        0.004,
        "",
@@ -8111,7 +8253,7 @@
       [
        "이재용",
        1,
-       0.0172,
+       0.016,
        0,
        -0.0036,
        "",
@@ -8120,7 +8262,7 @@
       [
        "cfo",
        1,
-       0.028,
+       0.0254,
        0,
        0.0115,
        "",
@@ -8129,7 +8271,7 @@
       [
        "합류",
        1,
-       0.0067,
+       0.0045,
        0,
        -0.0072,
        "",
@@ -8138,7 +8280,7 @@
       [
        "주주가치",
        1,
-       0.0219,
+       0.0222,
        1,
        0.015,
        "",
@@ -8147,7 +8289,7 @@
       [
        "회복",
        1,
-       0.0194,
+       0.0173,
        1,
        0.0063,
        "",
@@ -8156,7 +8298,7 @@
       [
        "주간",
        1,
-       0.0165,
+       0.0144,
        2,
        0.015,
        "",
@@ -8165,7 +8307,7 @@
       [
        "주가",
        1,
-       0.016,
+       0.0146,
        2,
        0.0169,
        "",
@@ -8174,7 +8316,7 @@
       [
        "동향",
        1,
-       0.0264,
+       0.0236,
        2,
        0.0301,
        "",
@@ -8183,7 +8325,7 @@
       [
        "사명",
        1,
-       0.0279,
+       0.0286,
        0,
        0.0262,
        "",
@@ -8192,7 +8334,7 @@
       [
        "오아투엑스",
        1,
-       0.0099,
+       0.0095,
        0,
        -0.0033,
        "",
@@ -8201,7 +8343,7 @@
       [
        "변경",
        1,
-       0.0102,
+       0.0082,
        1,
        0.0095,
        "",
@@ -8210,7 +8352,7 @@
       [
        "이종주",
        1,
-       0.0127,
+       0.0107,
        0,
        -0.0003,
        "",
@@ -8219,7 +8361,7 @@
       [
        "중기부",
        1,
-       0.0117,
+       0.0123,
        0,
        -0.0077,
        "",
@@ -8228,7 +8370,7 @@
       [
        "장관",
        1,
-       0.0121,
+       0.0102,
        0,
        0.0016,
        "",
@@ -8237,7 +8379,7 @@
       [
        "표창",
        1,
-       0.0052,
+       0.0046,
        1,
        0.0072,
        "",
@@ -8246,7 +8388,7 @@
       [
        "인정",
        1,
-       0.0124,
+       0.0115,
        1,
        0.0084,
        "",
@@ -8255,7 +8397,7 @@
       [
        "마을",
        1,
-       0.0085,
+       0.0084,
        0,
        0.0016,
        "",
@@ -8264,7 +8406,7 @@
       [
        "주방",
        1,
-       0.0122,
+       0.0129,
        1,
        0.01,
        "",
@@ -8273,7 +8415,7 @@
       [
        "감귤",
        1,
-       0.0241,
+       0.0253,
        0,
        -0.0019,
        "",
@@ -8282,7 +8424,7 @@
       [
        "가공",
        1,
-       0.0133,
+       0.0128,
        0,
        -0.0074,
        "",
@@ -8291,7 +8433,7 @@
       [
        "제주테크노파크",
        1,
-       0.0105,
+       0.0075,
        0,
        -0.0098,
        "",
@@ -8300,7 +8442,7 @@
       [
        "지역",
        1,
-       -0.0007,
+       -0.0024,
        1,
        -0.0013,
        "",
@@ -8309,7 +8451,7 @@
       [
        "공동개발",
        1,
-       0.0207,
+       0.0171,
        0,
        0.005,
        "",
@@ -8318,7 +8460,7 @@
       [
        "도전",
        1,
-       0.0113,
+       0.0119,
        2,
        0.0245,
        "",
@@ -8327,7 +8469,7 @@
       [
        "카스봇",
        1,
-       0.0121,
+       0.0123,
        0,
        -0.0101,
        "",
@@ -8336,7 +8478,7 @@
       [
        "엣지",
        1,
-       0.0102,
+       0.0063,
        0,
        -0.0037,
        "",
@@ -8345,7 +8487,7 @@
       [
        "테스트",
        1,
-       0.0263,
+       0.0268,
        1,
        0.018,
        "",
@@ -8354,7 +8496,7 @@
       [
        "부족",
        1,
-       0.0147,
+       0.014,
        0,
        0.0044,
        "",
@@ -8363,7 +8505,7 @@
       [
        "스웨덴",
        1,
-       0.0289,
+       0.0273,
        1,
        0.0322,
        "",
@@ -8372,7 +8514,7 @@
       [
        "볼보자동차",
        1,
-       0.0089,
+       0.0091,
        0,
        0.0026,
        "",
@@ -8381,7 +8523,7 @@
       [
        "벨기에",
        1,
-       0.0009,
+       -0.0007,
        0,
        -0.0051,
        "",
@@ -8390,7 +8532,7 @@
       [
        "공통",
        1,
-       0.0204,
+       0.0169,
        0,
        -0.0066,
        "",
@@ -8399,7 +8541,7 @@
       [
        "마련",
        1,
-       0.0226,
+       0.0205,
        1,
        0.0195,
        "",
@@ -8408,7 +8550,7 @@
       [
        "학습장",
        1,
-       0.0139,
+       0.0107,
        0,
        -0.0029,
        "",
@@ -8417,7 +8559,7 @@
       [
        "용량",
        1,
-       0.0182,
+       0.0172,
        1,
        0.009,
        "",
@@ -8426,7 +8568,7 @@
       [
        "그리네타",
        1,
-       0.0016,
+       0.002,
        0,
        -0.0208,
        "",
@@ -8435,7 +8577,7 @@
       [
        "불길",
        1,
-       0.0114,
+       0.0095,
        0,
        -0.005,
        "",
@@ -8444,7 +8586,7 @@
       [
        "첨단",
        1,
-       0.0142,
+       0.0136,
        1,
        0.0187,
        "",
@@ -8453,7 +8595,7 @@
       [
        "화염",
        1,
-       0.0073,
+       0.0049,
        0,
        -0.0096,
        "",
@@ -8462,7 +8604,7 @@
       [
        "질주",
        1,
-       0.0178,
+       0.0194,
        0,
        -0.0051,
        "",
@@ -8471,7 +8613,7 @@
       [
        "기둥",
        1,
-       0.0059,
+       0.0064,
        0,
        -0.0025,
        "",
@@ -8480,7 +8622,7 @@
       [
        "gxo",
        1,
-       0.0196,
+       0.0183,
        1,
        0.0113,
        "",
@@ -8489,7 +8631,7 @@
       [
        "doubling",
        1,
-       0.0054,
+       0.006,
        0,
        -0.0146,
        "",
@@ -8498,7 +8640,7 @@
       [
        "재계",
        1,
-       0.0137,
+       0.0114,
        0,
        -0.0026,
        "",
@@ -8507,7 +8649,7 @@
       [
        "키워드",
        1,
-       0.0143,
+       0.0131,
        1,
        0.0047,
        "",
@@ -8516,7 +8658,7 @@
       [
        "먹거리",
        1,
-       0.0199,
+       0.0205,
        1,
        0.0166,
        "",
@@ -8525,7 +8667,7 @@
       [
        "코어",
        1,
-       0.0106,
+       0.0117,
        0,
        -0.0146,
        "",
@@ -8534,7 +8676,7 @@
       [
        "세종스마트시티",
        1,
-       -0.0026,
+       -0.0034,
        0,
        -0.0111,
        "",
@@ -8543,7 +8685,7 @@
       [
        "견본주택",
        1,
-       0.0203,
+       0.0164,
        0,
        0.0091,
        "",
@@ -8552,7 +8694,7 @@
       [
        "부품계열사",
        1,
-       0.0077,
+       0.0066,
        0,
        0.0023,
        "",
@@ -8561,7 +8703,7 @@
       [
        "재편",
        1,
-       0.0213,
+       0.0191,
        0,
        -0.0038,
        "",
@@ -8570,7 +8712,7 @@
       [
        "마무리",
        1,
-       0.0145,
+       0.0127,
        0,
        0.0005,
        "",
@@ -8579,7 +8721,7 @@
       [
        "국면",
        1,
-       0.0105,
+       0.0089,
        0,
        -0.0253,
        "",
@@ -8588,7 +8730,7 @@
       [
        "중심",
        1,
-       0.0295,
+       0.0312,
        0,
        0.0198,
        "",
@@ -8597,7 +8739,7 @@
       [
        "식당",
        1,
-       -0.0092,
+       -0.0095,
        0,
        -0.0256,
        "",
@@ -8606,7 +8748,7 @@
       [
        "서빙",
        1,
-       0.013,
+       0.0114,
        0,
        0.0009,
        "",
@@ -8615,7 +8757,7 @@
       [
        "무릎",
        1,
-       -0.0107,
+       -0.0116,
        0,
        -0.0234,
        "",
@@ -8624,7 +8766,7 @@
       [
        "인공관절수술",
        1,
-       0.02,
+       0.0185,
        0,
        0.0088,
        "",
@@ -8642,7 +8784,7 @@
       [
        "수술",
        1,
-       0.0006,
+       0.0028,
        2,
        0.0181,
        "",
@@ -8651,7 +8793,7 @@
       [
        "전신",
        1,
-       0.009,
+       0.008,
        0,
        -0.0093,
        "",
@@ -8660,7 +8802,7 @@
       [
        "염증",
        1,
-       0.023,
+       0.0257,
        0,
        -0.0045,
        "",
@@ -8669,7 +8811,7 @@
       [
        "불길서",
        1,
-       0.0122,
+       0.0127,
        0,
        -0.0103,
        "",
@@ -8678,7 +8820,7 @@
       [
        "우주기술",
        1,
-       0.0141,
+       0.0162,
        0,
        -0.0117,
        "",
@@ -8687,7 +8829,7 @@
       [
        "sf",
        1,
-       0.0192,
+       0.0154,
        0,
        -0.0085,
        "",
@@ -8696,7 +8838,7 @@
       [
        "영화",
        1,
-       0.0249,
+       0.0238,
        0,
        0.0125,
        "",
@@ -8705,7 +8847,7 @@
       [
        "놀이공원",
        1,
-       0.0038,
+       0.0028,
        0,
        -0.0129,
        "",
@@ -8714,7 +8856,7 @@
       [
        "아이",
        1,
-       0.0237,
+       0.0211,
        1,
        0.0118,
        "",
@@ -8723,7 +8865,7 @@
       [
        "고소",
        1,
-       0.0079,
+       0.0065,
        0,
        -0.0085,
        "",
@@ -8732,7 +8874,7 @@
       [
        "진행",
        1,
-       0.0366,
+       0.036,
        1,
        0.0216,
        "",
@@ -8741,7 +8883,7 @@
       [
        "우주항공",
        1,
-       0.0164,
+       0.0153,
        0,
        -0.007,
        "",
@@ -8750,7 +8892,7 @@
       [
        "고공행진",
        1,
-       0.0235,
+       0.0258,
        0,
        0.0115,
        "",
@@ -8759,7 +8901,7 @@
       [
        "개미",
        1,
-       0.0268,
+       0.0262,
        0,
        0.0075,
        "",
@@ -8768,7 +8910,7 @@
       [
        "지수",
        1,
-       0.0151,
+       0.0139,
        0,
        0.0019,
        "",
@@ -8777,7 +8919,7 @@
       [
        "반등",
        1,
-       0.015,
+       0.0143,
        0,
        -0.0018,
        "",
@@ -8786,7 +8928,7 @@
       [
        "베팅",
        1,
-       0.0135,
+       0.0115,
        0,
        0.0107,
        "",
@@ -8795,7 +8937,7 @@
       [
        "약국",
        1,
-       0.0183,
+       0.0176,
        0,
        0.0071,
        "",
@@ -8804,7 +8946,7 @@
       [
        "약사",
        1,
-       0.0351,
+       0.0366,
        0,
        0.0225,
        "",
@@ -8813,7 +8955,7 @@
       [
        "단축",
        1,
-       0.0078,
+       0.005,
        1,
        0.0012,
        "",
@@ -8822,7 +8964,7 @@
       [
        "경량",
        1,
-       0.0323,
+       0.03,
        0,
        0.0155,
        "",
@@ -8831,7 +8973,7 @@
       [
        "연기금",
        1,
-       0.0308,
+       0.0296,
        0,
        0.0075,
        "",
@@ -8840,7 +8982,7 @@
       [
        "냉각",
        1,
-       0.0103,
+       0.0072,
        0,
        -0.005,
        "",
@@ -8849,7 +8991,7 @@
       [
        "급락",
        1,
-       0.0204,
+       0.0202,
        1,
        0.007,
        "",
@@ -8858,7 +9000,7 @@
       [
        "Bull기둥",
        1,
-       0.0132,
+       0.0137,
        0,
        -0.0101,
        "",
@@ -8867,7 +9009,7 @@
       [
        "시장서",
        1,
-       0.0173,
+       0.0176,
        0,
        -0.0011,
        "",
@@ -8876,25 +9018,16 @@
       [
        "맞대결",
        1,
-       0.0268,
+       0.0245,
        0,
        0.0102,
        "",
        ""
       ],
       [
-       "다리",
-       1,
-       0.0181,
-       0,
-       0.0018,
-       "",
-       ""
-      ],
-      [
        "두뇌",
        1,
-       -0.0018,
+       -0.0023,
        0,
        -0.0199,
        "",
@@ -8903,7 +9036,7 @@
       [
        "원천",
        1,
-       0.0052,
+       0.0036,
        0,
        -0.0059,
        "",
@@ -8912,7 +9045,7 @@
       [
        "생산현장",
        1,
-       0.01,
+       0.0074,
        0,
        -0.0054,
        "",
@@ -8921,7 +9054,7 @@
       [
        "체험기",
        1,
-       0.0053,
+       0.0028,
        0,
        -0.0026,
        "",
@@ -8930,7 +9063,7 @@
       [
        "물걸레",
        1,
-       0.025,
+       0.0237,
        1,
        0.0192,
        "",
@@ -8939,7 +9072,7 @@
       [
        "구석",
        1,
-       0.0282,
+       0.029,
        0,
        0.0134,
        "",
@@ -8948,7 +9081,7 @@
       [
        "드리미",
        1,
-       0.0234,
+       0.0184,
        0,
        0.0056,
        "",
@@ -8957,7 +9090,7 @@
       [
        "덩치",
        1,
-       0.0382,
+       0.0363,
        0,
        0.0166,
        "",
@@ -8966,7 +9099,7 @@
       [
        "부담",
        1,
-       0.0221,
+       0.0181,
        0,
        0.003,
        "",
@@ -8975,7 +9108,7 @@
       [
        "태양광",
        1,
-       0.0215,
+       0.021,
        0,
        0.0046,
        "",
@@ -8984,7 +9117,7 @@
       [
        "박노용",
        1,
-       0.0426,
+       0.0423,
        0,
        0.021,
        "",
@@ -8993,7 +9126,7 @@
       [
        "실패",
        1,
-       0.0169,
+       0.0155,
        1,
        0.0116,
        "",
@@ -9002,7 +9135,7 @@
       [
        "구현모",
        1,
-       0.022,
+       0.0201,
        0,
        0.0219,
        "",
@@ -9011,7 +9144,7 @@
       [
        "나노",
        1,
-       0.0127,
+       0.011,
        0,
        -0.0019,
        "",
@@ -9020,7 +9153,7 @@
       [
        "뇌종양",
        1,
-       0.0061,
+       0.0071,
        0,
        -0.0052,
        "",
@@ -9029,7 +9162,7 @@
       [
        "효과",
        1,
-       0.0229,
+       0.0217,
        0,
        0.0117,
        "",
@@ -9038,7 +9171,7 @@
       [
        "제조혁신",
        1,
-       0.0153,
+       0.014,
        0,
        -0.0009,
        "",
@@ -9047,7 +9180,7 @@
       [
        "제천공장",
        1,
-       0.0255,
+       0.0271,
        0,
        0.0167,
        "",
@@ -9056,7 +9189,7 @@
       [
        "세종",
        1,
-       -0.004,
+       -0.0024,
        3,
        0.023,
        "",
@@ -9065,7 +9198,7 @@
       [
        "운송량",
        1,
-       0.0162,
+       0.0154,
        0,
        0.0028,
        "",
@@ -9074,7 +9207,7 @@
       [
        "숙련공",
        1,
-       0.0101,
+       0.0078,
        1,
        0.0081,
        "",
@@ -9083,7 +9216,7 @@
       [
        "손끝",
        1,
-       0.0238,
+       0.0244,
        0,
        0.0136,
        "",
@@ -9092,7 +9225,7 @@
       [
        "감각",
        1,
-       0.0343,
+       0.0332,
        0,
        0.0175,
        "",
@@ -9101,7 +9234,7 @@
       [
        "엡손",
        1,
-       0.0189,
+       0.0172,
        0,
        0.0013,
        "",
@@ -9110,7 +9243,7 @@
       [
        "크리스탈",
        1,
-       0.01,
+       0.0091,
        0,
        -0.0004,
        "",
@@ -9119,7 +9252,7 @@
       [
        "압전",
        1,
-       0.0118,
+       0.0115,
        0,
        -0.0099,
        "",
@@ -9128,7 +9261,7 @@
       [
        "포스센서",
        1,
-       0.0066,
+       0.0063,
        0,
        -0.0006,
        "",
@@ -9137,25 +9270,16 @@
       [
        "정밀",
        1,
-       0.0219,
+       0.0202,
        2,
        0.0164,
        "",
        ""
       ],
       [
-       "공략",
-       1,
-       0.0123,
-       3,
-       0.03,
-       "",
-       ""
-      ],
-      [
        "지방시대",
        1,
-       -0.0176,
+       -0.0151,
        0,
        -0.0279,
        "",
@@ -9164,7 +9288,7 @@
       [
        "성장엔진",
        1,
-       0.0156,
+       0.0152,
        0,
        -0.0097,
        "",
@@ -9173,7 +9297,7 @@
       [
        "전국",
        1,
-       -0.0012,
+       -0.0019,
        1,
        0.0009,
        "",
@@ -9182,7 +9306,7 @@
       [
        "절반",
        1,
-       0.0264,
+       0.0241,
        2,
        0.0397,
        "",
@@ -9191,7 +9315,7 @@
       [
        "전북",
        1,
-       0.022,
+       0.0214,
        0,
        -0.0039,
        "",
@@ -9200,7 +9324,7 @@
       [
        "수소",
        1,
-       0.01,
+       0.0078,
        0,
        -0.0201,
        "",
@@ -9209,7 +9333,7 @@
       [
        "갤플립",
        1,
-       0.0069,
+       0.0053,
        0,
        -0.0048,
        "",
@@ -9218,7 +9342,7 @@
       [
        "힌지",
        1,
-       0.0078,
+       0.0056,
        0,
        -0.0075,
        "",
@@ -9227,7 +9351,7 @@
       [
        "엔젤리니",
        1,
-       0.0156,
+       0.0155,
        0,
        0.0023,
        "",
@@ -9236,7 +9360,7 @@
       [
        "테크놀로지스",
        1,
-       0.0065,
+       0.0038,
        0,
        -0.0059,
        "",
@@ -9245,7 +9369,7 @@
       [
        "오베르소닉",
        1,
-       -0.0081,
+       -0.0109,
        0,
        -0.0215,
        "",
@@ -9254,7 +9378,7 @@
       [
        "지분",
        1,
-       0.012,
+       0.0096,
        4,
        0.0259,
        "",
@@ -9263,7 +9387,7 @@
       [
        "방향",
        1,
-       0.0117,
+       0.0096,
        0,
        -0.0121,
        "",
@@ -9272,7 +9396,7 @@
       [
        "제시",
        1,
-       0.0169,
+       0.0151,
        4,
        0.0394,
        "",
@@ -9281,7 +9405,7 @@
       [
        "시간",
        1,
-       0.0177,
+       0.0156,
        0,
        0.0067,
        "",
@@ -9290,7 +9414,7 @@
       [
        "가열",
        1,
-       0.0252,
+       0.0242,
        0,
        0.0145,
        "",
@@ -9299,7 +9423,7 @@
       [
        "ntt",
        1,
-       0.0127,
+       0.0114,
        0,
        -0.0085,
        "",
@@ -9308,7 +9432,7 @@
       [
        "행동",
        1,
-       0.0334,
+       0.0331,
        0,
        0.0066,
        "",
@@ -9317,25 +9441,16 @@
       [
        "벤틱",
        1,
-       0.0194,
+       0.0186,
        0,
        0.0145,
        "",
        ""
       ],
       [
-       "설치",
-       1,
-       0.0193,
-       1,
-       0.0144,
-       "",
-       ""
-      ],
-      [
        "채비",
        1,
-       0.0237,
+       0.0226,
        0,
        0.0141,
        "",
@@ -9344,7 +9459,7 @@
       [
        "다인큐브",
        1,
-       0.0168,
+       0.0133,
        0,
        0.0003,
        "",
@@ -9353,7 +9468,7 @@
       [
        "차세대",
        1,
-       0.025,
+       0.0256,
        3,
        0.0414,
        "",
@@ -9362,7 +9477,7 @@
       [
        "국책과제",
        1,
-       0.0234,
+       0.0213,
        0,
        0.0115,
        "",
@@ -9371,7 +9486,7 @@
       [
        "주관기업",
        1,
-       0.0097,
+       0.0073,
        0,
        -0.0104,
        "",
@@ -9380,7 +9495,7 @@
       [
        "유니트리",
        1,
-       0.0137,
+       0.0127,
        0,
        0.0128,
        "",
@@ -9389,7 +9504,7 @@
       [
        "ceo",
        1,
-       0.0121,
+       0.0116,
        3,
        0.0271,
        "",
@@ -9398,7 +9513,7 @@
       [
        "생산량",
        1,
-       0.0156,
+       0.0143,
        0,
        0.0045,
        "",
@@ -9407,7 +9522,7 @@
       [
        "자동차",
        1,
-       0.0172,
+       0.0174,
        3,
        0.0398,
        "",
@@ -9416,7 +9531,7 @@
       [
        "공학자",
        1,
-       -0.0008,
+       -0.0024,
        1,
        -0.0077,
        "",
@@ -9425,7 +9540,7 @@
       [
        "한국기계연구원",
        1,
-       0.0199,
+       0.0192,
        1,
        0.0006,
        "",
@@ -9434,7 +9549,7 @@
       [
        "문예철",
        1,
-       0.0176,
+       0.0165,
        0,
        -0.0015,
        "",
@@ -9443,7 +9558,7 @@
       [
        "선임연구원",
        1,
-       0.0309,
+       0.0302,
        0,
        0.0038,
        "",
@@ -9452,7 +9567,7 @@
       [
        "센서",
        1,
-       0.021,
+       0.0196,
        1,
        0.0134,
        "",
@@ -9461,7 +9576,7 @@
       [
        "컴퓨터",
        1,
-       0.0249,
+       0.0223,
        0,
        0.0053,
        "",
@@ -9470,25 +9585,16 @@
       [
        "탑재",
        1,
-       0.0155,
+       0.0141,
        2,
        0.0203,
        "",
        ""
       ],
       [
-       "소형",
-       1,
-       0.0218,
-       0,
-       0.0094,
-       "",
-       ""
-      ],
-      [
        "비행",
        1,
-       0.0095,
+       0.0105,
        1,
        -0.002,
        "",
@@ -9497,7 +9603,7 @@
       [
        "센스타임",
        1,
-       0.0151,
+       0.0131,
        0,
        0.0143,
        "",
@@ -9506,7 +9612,7 @@
       [
        "매개변수",
        1,
-       0.0231,
+       0.0226,
        0,
        -0.0025,
        "",
@@ -9515,7 +9621,7 @@
       [
        "스페인",
        1,
-       0.0181,
+       0.0166,
        0,
        -0.0056,
        "",
@@ -9524,7 +9630,7 @@
       [
        "규모",
        1,
-       0.0011,
+       0.0006,
        6,
        0.0415,
        "",
@@ -9533,7 +9639,7 @@
       [
        "훈련센터",
        1,
-       0.0082,
+       0.0099,
        0,
        -0.014,
        "",
@@ -9542,7 +9648,7 @@
       [
        "스텝 업",
        1,
-       0.0275,
+       0.0249,
        0,
        0.015,
        "",
@@ -9551,7 +9657,7 @@
       [
        "네오",
        1,
-       0.0174,
+       0.0188,
        1,
        0.0009,
        "",
@@ -9560,7 +9666,7 @@
       [
        "달성",
        1,
-       0.0258,
+       0.0257,
        1,
        0.0058,
        "",
@@ -9569,7 +9675,7 @@
       [
        "앤트그룹",
        1,
-       0.0148,
+       0.0133,
        1,
        0.0086,
        "",
@@ -9578,7 +9684,7 @@
       [
        "로비앤트",
        1,
-       0.0114,
+       0.0094,
        0,
        -0.003,
        "",
@@ -9587,7 +9693,7 @@
       [
        "공간",
        1,
-       -0.0025,
+       -0.0047,
        1,
        -0.0139,
        "",
@@ -9596,7 +9702,7 @@
       [
        "인식",
        1,
-       0.0145,
+       0.0125,
        0,
        -0.0058,
        "",
@@ -9605,7 +9711,7 @@
       [
        "로보테라",
        1,
-       0.0144,
+       0.0128,
        0,
        0.0042,
        "",
@@ -9614,7 +9720,7 @@
       [
        "우정",
        1,
-       0.0278,
+       0.0274,
        0,
        0.0258,
        "",
@@ -9623,7 +9729,7 @@
       [
        "물류센터",
        1,
-       0.0032,
+       0.002,
        0,
        -0.0086,
        "",
@@ -9632,7 +9738,7 @@
       [
        "추진",
        1,
-       0.0198,
+       0.0187,
        10,
        0.0972,
        "",
@@ -9641,7 +9747,7 @@
       [
        "일주일",
        1,
-       0.0055,
+       0.0076,
        0,
        -0.0132,
        "",
@@ -9650,7 +9756,7 @@
       [
        "랠리",
        1,
-       0.0106,
+       0.0086,
        0,
        0.0026,
        "",
@@ -9659,7 +9765,7 @@
       [
        "시작",
        1,
-       0.0108,
+       0.0111,
        1,
        0.0068,
        "",
@@ -9668,7 +9774,7 @@
       [
        "관건",
        1,
-       0.0266,
+       0.0284,
        0,
        0.0045,
        "",
@@ -9677,7 +9783,7 @@
       [
        "선별",
        1,
-       0.0242,
+       0.0243,
        2,
        0.0236,
        "",
@@ -9686,7 +9792,7 @@
       [
        "삼현",
        1,
-       0.0129,
+       0.0103,
        1,
        0.0068,
        "",
@@ -9695,7 +9801,7 @@
       [
        "싹쓸이",
        1,
-       0.0158,
+       0.0155,
        0,
        -0.0034,
        "",
@@ -9704,7 +9810,7 @@
       [
        "종목",
        1,
-       0.0152,
+       0.0113,
        0,
        0.0072,
        "",
@@ -9713,7 +9819,7 @@
       [
        "방사",
        1,
-       0.0175,
+       0.0137,
        0,
        -0.0021,
        "",
@@ -9722,7 +9828,7 @@
       [
        "폐기물",
        1,
-       0.0122,
+       0.0109,
        0,
        -0.0135,
        "",
@@ -9731,7 +9837,7 @@
       [
        "베드",
        1,
-       0.018,
+       0.0171,
        0,
        -0.007,
        "",
@@ -9740,25 +9846,16 @@
       [
        "델타테크",
        1,
-       0.0041,
+       -0.0005,
        0,
        -0.005,
        "",
        ""
       ],
       [
-       "영토",
-       1,
-       0.0226,
-       1,
-       0.0228,
-       "",
-       ""
-      ],
-      [
        "업계",
        1,
-       0.0171,
+       0.0148,
        0,
        -0.0029,
        "",
@@ -9767,7 +9864,7 @@
       [
        "고체",
        1,
-       0.0047,
+       0.004,
        0,
        -0.0127,
        "",
@@ -9776,7 +9873,7 @@
       [
        "낙점",
        1,
-       0.0139,
+       0.0115,
        0,
        -0.0057,
        "",
@@ -9785,7 +9882,7 @@
       [
        "시동",
        1,
-       0.0186,
+       0.0188,
        0,
        0.0018,
        "",
@@ -9794,7 +9891,7 @@
       [
        "생산시설",
        1,
-       -0.0023,
+       -0.0034,
        0,
        -0.0179,
        "",
@@ -9803,7 +9900,7 @@
       [
        "솔루션사업",
        1,
-       0.0017,
+       0.0036,
        0,
        0.0002,
        "",
@@ -9812,7 +9909,7 @@
       [
        "임원",
        1,
-       0.0316,
+       0.0298,
        1,
        0.0148,
        "",
@@ -9821,7 +9918,7 @@
       [
        "보수",
        1,
-       0.0254,
+       0.0261,
        0,
        0.006,
        "",
@@ -9830,7 +9927,7 @@
       [
        "스톡옵션",
        1,
-       0.0432,
+       0.0419,
        0,
        0.021,
        "",
@@ -9839,7 +9936,7 @@
       [
        "차익",
        1,
-       0.0124,
+       0.0109,
        0,
        -0.0015,
        "",
@@ -9848,7 +9945,7 @@
       [
        "멘토링",
        1,
-       0.0001,
+       -0.0019,
        0,
        -0.0167,
        "",
@@ -9857,7 +9954,7 @@
       [
        "장애인",
        1,
-       0.0086,
+       0.0088,
        0,
        0.0026,
        "",
@@ -9866,7 +9963,7 @@
       [
        "보조공학기기",
        1,
-       0.0303,
+       0.0285,
        0,
        0.0116,
        "",
@@ -9875,7 +9972,7 @@
       [
        "물리지능",
        1,
-       0.0199,
+       0.0175,
        0,
        0.0133,
        "",
@@ -9884,7 +9981,7 @@
       [
        "포스",
        1,
-       0.0086,
+       0.0099,
        0,
        -0.0043,
        "",
@@ -9893,7 +9990,7 @@
       [
        "성능",
        1,
-       0.0167,
+       0.0154,
        0,
        -0.0074,
        "",
@@ -9902,7 +9999,7 @@
       [
        "상호작용",
        1,
-       0.0329,
+       0.0293,
        1,
        0.0108,
        "",
@@ -9911,7 +10008,7 @@
       [
        "중요",
        1,
-       0.0116,
+       0.0108,
        0,
        0.0016,
        "",
@@ -9920,7 +10017,7 @@
       [
        "eth",
        1,
-       0.0155,
+       0.0144,
        0,
        -0.0036,
        "",
@@ -9929,7 +10026,7 @@
       [
        "취리히",
        1,
-       0.0092,
+       0.0088,
        0,
        -0.0043,
        "",
@@ -9947,7 +10044,7 @@
       [
        "알프스",
        1,
-       0.0069,
+       0.0055,
        0,
        -0.0093,
        "",
@@ -9956,7 +10053,7 @@
       [
        "km",
        1,
-       0.0055,
+       0.0043,
        0,
        0.0016,
        "",
@@ -9965,7 +10062,7 @@
       [
        "산행",
        1,
-       0.0283,
+       0.028,
        0,
        0.0114,
        "",
@@ -9974,7 +10071,7 @@
       [
        "배민",
        1,
-       0.0229,
+       0.0226,
        0,
        0.0085,
        "",
@@ -9983,7 +10080,7 @@
       [
        "할인",
        1,
-       0.0025,
+       0.0013,
        0,
        -0.0202,
        "",
@@ -9992,7 +10089,7 @@
       [
        "리뷰",
        1,
-       0.0105,
+       0.0086,
        0,
        -0.0016,
        "",
@@ -10001,7 +10098,7 @@
       [
        "개편",
        1,
-       0.0174,
+       0.0183,
        0,
        -0.0052,
        "",
@@ -10019,7 +10116,7 @@
       [
        "파트너",
        1,
-       0.0105,
+       0.0088,
        0,
        0.002,
        "",
@@ -10028,7 +10125,7 @@
       [
        "편의",
        1,
-       0.0076,
+       0.0052,
        0,
        -0.0037,
        "",
@@ -10037,7 +10134,7 @@
       [
        "카드뉴스",
        1,
-       0.0156,
+       0.0146,
        1,
        0.0081,
        "",
@@ -10046,7 +10143,7 @@
       [
        "스마트폰",
        1,
-       0.0166,
+       0.0156,
        0,
        -0.0011,
        "",
@@ -10055,7 +10152,7 @@
       [
        "방폐장",
        1,
-       0.0185,
+       0.0154,
        0,
        0.0018,
        "",
@@ -10064,7 +10161,7 @@
       [
        "안전관리",
        1,
-       0.0291,
+       0.0269,
        1,
        0.0243,
        "",
@@ -10073,7 +10170,7 @@
       [
        "원자력환경공단",
        1,
-       0.0271,
+       0.0253,
        0,
        0.0016,
        "",
@@ -10082,7 +10179,7 @@
       [
        "선점경쟁",
        1,
-       0.0107,
+       0.011,
        0,
        -0.0118,
        "",
@@ -10091,7 +10188,7 @@
       [
        "수요",
        1,
-       0.0081,
+       0.0087,
        0,
        -0.0037,
        "",
@@ -10100,7 +10197,7 @@
       [
        "gwh",
        1,
-       0.0233,
+       0.0231,
        0,
        -0.003,
        "",
@@ -10109,7 +10206,7 @@
       [
        "TODAY애플",
        1,
-       0.0224,
+       0.02,
        0,
        0.0036,
        "",
@@ -10118,7 +10215,7 @@
       [
        "매그니피센",
        1,
-       0.0174,
+       0.0175,
        0,
        -0.0022,
        "",
@@ -10127,7 +10224,7 @@
       [
        "인건비",
        1,
-       0.0087,
+       0.0079,
        0,
        -0.0041,
        "",
@@ -10136,7 +10233,7 @@
       [
        "후보",
        1,
-       0.0095,
+       0.0067,
        0,
        -0.0015,
        "",
@@ -10145,7 +10242,7 @@
       [
        "연봉",
        1,
-       0.0217,
+       0.0231,
        0,
        0.0012,
        "",
@@ -10154,7 +10251,7 @@
       [
        "모집",
        1,
-       0.0125,
+       0.0119,
        0,
        -0.0122,
        "",
@@ -10163,7 +10260,7 @@
       [
        "클로이드",
        1,
-       0.0136,
+       0.0117,
        0,
        0.001,
        "",
@@ -10172,7 +10269,7 @@
       [
        "K팝",
        1,
-       -0.002,
+       -0.0048,
        1,
        0.0032,
        "",
@@ -10181,7 +10278,7 @@
       [
        "록히드마틴",
        1,
-       0.0313,
+       0.0308,
        0,
        0.0043,
        "",
@@ -10190,7 +10287,7 @@
       [
        "국제우주정거장서",
        1,
-       0.0253,
+       0.0268,
        0,
        0.0047,
        "",
@@ -10199,7 +10296,7 @@
       [
        "용접",
        1,
-       0.0106,
+       0.0079,
        1,
        0.0017,
        "",
@@ -10208,25 +10305,16 @@
       [
        "보행",
        1,
-       0.0121,
+       0.0106,
        1,
        0.0019,
        "",
        ""
       ],
       [
-       "통제",
-       1,
-       0.0164,
-       0,
-       -0.0027,
-       "",
-       ""
-      ],
-      [
        "유비테크",
        1,
-       0.0171,
+       0.0176,
        1,
        0.0046,
        "",
@@ -10235,7 +10323,7 @@
       [
        "제품",
        1,
-       0.0031,
+       0.0039,
        1,
        0.0069,
        "",
@@ -10244,7 +10332,7 @@
       [
        "워커",
        1,
-       -0.005,
+       -0.0067,
        0,
        -0.0113,
        "",
@@ -10253,7 +10341,7 @@
       [
        "발표",
        1,
-       0.0138,
+       0.0129,
        4,
        0.0404,
        "",
@@ -10262,7 +10350,7 @@
       [
        "여우이봇",
        1,
-       0.028,
+       0.0274,
        0,
        0.0046,
        "",
@@ -10271,7 +10359,7 @@
       [
        "홍콩",
        1,
-       0.0269,
+       0.025,
        0,
        -0.0037,
        "",
@@ -10280,7 +10368,7 @@
       [
        "상장",
        1,
-       0.0166,
+       0.0158,
        1,
        0.0117,
        "",
@@ -10289,7 +10377,7 @@
       [
        "센터",
        1,
-       0.0302,
+       0.03,
        0,
        0.014,
        "",
@@ -10298,7 +10386,7 @@
       [
        "처리",
        1,
-       -0.007,
+       -0.0067,
        0,
        -0.013,
        "",
@@ -10307,7 +10395,7 @@
       [
        "견인",
        1,
-       0.014,
+       0.0153,
        0,
        0.014,
        "",
@@ -10316,7 +10404,7 @@
       [
        "america",
        1,
-       0.0036,
+       0.0049,
        0,
        -0.0113,
        "",
@@ -10325,7 +10413,7 @@
       [
        "nuclear",
        1,
-       0.0065,
+       0.004,
        0,
        0.0033,
        "",
@@ -10334,7 +10422,7 @@
       [
        "reactors",
        1,
-       0.0359,
+       0.0371,
        0,
        0.0254,
        "",
@@ -10343,7 +10431,7 @@
       [
        "faster",
        1,
-       0.0041,
+       0.0027,
        0,
        -0.0005,
        "",
@@ -10352,7 +10440,7 @@
       [
        "anker",
        1,
-       0.0135,
+       0.0127,
        1,
        0.0149,
        "",
@@ -10361,7 +10449,7 @@
       [
        "wall",
        1,
-       0.002,
+       0.0005,
        1,
        0.0049,
        "",
@@ -10370,7 +10458,7 @@
       [
        "cam",
        1,
-       0.0079,
+       0.0081,
        1,
        -0.0017,
        "",
@@ -10379,7 +10467,7 @@
       [
        "aiper",
        1,
-       0.0328,
+       0.0312,
        0,
        0.0035,
        "",
@@ -10388,7 +10476,7 @@
       [
        "ecosurfer",
        1,
-       0.0192,
+       0.0175,
        0,
        0.0031,
        "",
@@ -10397,7 +10485,7 @@
       [
        "senti",
        1,
-       0.0004,
+       -0.0001,
        0,
        -0.0185,
        "",
@@ -10406,7 +10494,7 @@
       [
        "solar",
        1,
-       0.0294,
+       0.0285,
        0,
        0.0178,
        "",
@@ -10415,7 +10503,7 @@
       [
        "pool",
        1,
-       0.0157,
+       0.015,
        0,
        -0.0065,
        "",
@@ -10424,7 +10512,7 @@
       [
        "skimmer",
        1,
-       0.0361,
+       0.0371,
        0,
        0.0135,
        "",
@@ -10433,7 +10521,7 @@
       [
        "inch",
        1,
-       0.0014,
+       0.0015,
        0,
        -0.0052,
        "",
@@ -10442,7 +10530,7 @@
       [
        "반토막",
        1,
-       0.0135,
+       0.0138,
        0,
        -0.0137,
        "",
@@ -10451,7 +10539,7 @@
       [
        "분석",
        1,
-       0.0252,
+       0.0254,
        0,
        0.0082,
        "",
@@ -10460,7 +10548,7 @@
       [
        "움직임",
        1,
-       0.0142,
+       0.014,
        1,
        -0.003,
        "",
@@ -10469,7 +10557,7 @@
       [
        "재현",
        1,
-       -0.0084,
+       -0.0077,
        0,
        -0.0248,
        "",
@@ -10478,7 +10566,7 @@
       [
        "수출통제",
        1,
-       0.011,
+       0.0125,
        0,
        0.0035,
        "",
@@ -10487,7 +10575,7 @@
       [
        "시행",
        1,
-       0.005,
+       0.0028,
        0,
        -0.0071,
        "",
@@ -10496,7 +10584,7 @@
       [
        "투자노트",
        1,
-       0.0344,
+       0.0334,
        0,
        0.0148,
        "",
@@ -10505,7 +10593,7 @@
       [
        "의존",
        1,
-       0.0277,
+       0.0259,
        0,
        0.0051,
        "",
@@ -10514,7 +10602,7 @@
       [
        "스마트안경",
        1,
-       0.0069,
+       0.0083,
        0,
        -0.0004,
        "",
@@ -10523,7 +10611,7 @@
       [
        "절세",
        1,
-       0.0104,
+       0.0092,
        0,
        -0.0031,
        "",
@@ -10532,7 +10620,7 @@
       [
        "신탁",
        1,
-       0.0073,
+       0.0064,
        0,
        -0.01,
        "",
@@ -10550,7 +10638,7 @@
       [
        "전선",
        1,
-       0.0011,
+       0.0037,
        0,
        -0.0009,
        "",
@@ -10559,7 +10647,7 @@
       [
        "china",
        1,
-       0.0141,
+       0.0128,
        1,
        -0.0052,
        "",
@@ -10568,7 +10656,7 @@
       [
        "imposes",
        1,
-       0.0141,
+       0.012,
        0,
        -0.0026,
        "",
@@ -10577,7 +10665,7 @@
       [
        "export",
        1,
-       0.0011,
+       0.0031,
        0,
        -0.0027,
        "",
@@ -10586,9 +10674,315 @@
       [
        "controls",
        1,
-       0.006,
+       0.005,
        0,
        0.0039,
+       "",
+       ""
+      ],
+      [
+       "시속",
+       1,
+       0.012,
+       0,
+       -0.0112,
+       "",
+       ""
+      ],
+      [
+       "허가",
+       1,
+       0.0166,
+       0,
+       -0.0068,
+       "",
+       ""
+      ],
+      [
+       "워치",
+       1,
+       0.0228,
+       1,
+       0.0086,
+       "",
+       ""
+      ],
+      [
+       "건설",
+       1,
+       -0.0038,
+       2,
+       0.004,
+       "",
+       ""
+      ],
+      [
+       "업무협약",
+       1,
+       0.0198,
+       4,
+       0.0376,
+       "",
+       ""
+      ],
+      [
+       "솥서",
+       1,
+       0.0205,
+       0,
+       0.0175,
+       "",
+       ""
+      ],
+      [
+       "근육",
+       1,
+       0.0176,
+       1,
+       0.0139,
+       "",
+       ""
+      ],
+      [
+       "콰르릉",
+       1,
+       0.0196,
+       0,
+       0.0066,
+       "",
+       ""
+      ],
+      [
+       "불꽃",
+       1,
+       0.0155,
+       0,
+       0.0019,
+       "",
+       ""
+      ],
+      [
+       "원전",
+       1,
+       0.0068,
+       0,
+       -0.0049,
+       "",
+       ""
+      ],
+      [
+       "군산공장",
+       1,
+       0.0213,
+       0,
+       0.0014,
+       "",
+       ""
+      ],
+      [
+       "이달",
+       1,
+       0.0223,
+       0,
+       0.0117,
+       "",
+       ""
+      ],
+      [
+       "중순",
+       1,
+       0.015,
+       0,
+       0.0023,
+       "",
+       ""
+      ],
+      [
+       "회의",
+       1,
+       0.0267,
+       0,
+       0.0091,
+       "",
+       ""
+      ],
+      [
+       "파운드리",
+       1,
+       -0.0122,
+       0,
+       -0.0108,
+       "",
+       ""
+      ],
+      [
+       "청사진",
+       1,
+       0.0141,
+       0,
+       0.0054,
+       "",
+       ""
+      ],
+      [
+       "현대ENG",
+       1,
+       0.0082,
+       0,
+       -0.0019,
+       "",
+       ""
+      ],
+      [
+       "가와사키중공업",
+       1,
+       0.021,
+       0,
+       0.0061,
+       "",
+       ""
+      ],
+      [
+       "전력",
+       1,
+       0.0257,
+       0,
+       0.0152,
+       "",
+       ""
+      ],
+      [
+       "회생",
+       1,
+       0.0302,
+       0,
+       0.0053,
+       "",
+       ""
+      ],
+      [
+       "샌디아국립연구소",
+       1,
+       0.0311,
+       0,
+       0.0185,
+       "",
+       ""
+      ],
+      [
+       "핵폐기물",
+       1,
+       0.0204,
+       0,
+       0.0065,
+       "",
+       ""
+      ],
+      [
+       "배관",
+       1,
+       -0.0088,
+       0,
+       -0.0203,
+       "",
+       ""
+      ],
+      [
+       "검사",
+       1,
+       -0.0035,
+       2,
+       0.0016,
+       "",
+       ""
+      ],
+      [
+       "pia",
+       1,
+       0.0054,
+       0,
+       -0.007,
+       "",
+       ""
+      ],
+      [
+       "오토메이션",
+       1,
+       -0.0005,
+       2,
+       0.0057,
+       "",
+       ""
+      ],
+      [
+       "지멘스",
+       1,
+       0.0047,
+       3,
+       0.0183,
+       "",
+       ""
+      ],
+      [
+       "공장서",
+       1,
+       0.0022,
+       0,
+       -0.0105,
+       "",
+       ""
+      ],
+      [
+       "시대",
+       1,
+       0.0229,
+       2,
+       0.0211,
+       "",
+       ""
+      ],
+      [
+       "si",
+       1,
+       0.0204,
+       0,
+       0.0151,
+       "",
+       ""
+      ],
+      [
+       "사업자",
+       1,
+       0.0079,
+       0,
+       -0.0032,
+       "",
+       ""
+      ],
+      [
+       "역할",
+       1,
+       0.0296,
+       0,
+       0.0055,
+       "",
+       ""
+      ],
+      [
+       "대성산업",
+       1,
+       -0.0046,
+       0,
+       -0.013,
+       "",
+       ""
+      ],
+      [
+       "원더풀플랫폼",
+       1,
+       0.0138,
+       0,
+       -0.0064,
        "",
        ""
       ]
@@ -10607,8 +11001,8 @@
    ],
    "check": {
     "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
-    "count_answer": 758,
-    "hdc_answer": 706,
+    "count_answer": 799,
+    "hdc_answer": 739,
     "agree": false
    },
    "source": {
@@ -10637,12 +11031,12 @@
     {
      "type": "value",
      "name": "HDC 코사인",
-     "value": 0.7534
+     "value": 0.7549
     },
     {
      "type": "value",
      "name": "단어 횟수(BoW) 코사인",
-     "value": 0.7545
+     "value": 0.7559
     }
    ],
    "check": null,
@@ -10668,7 +11062,7 @@
     {
      "type": "value",
      "name": "최근 7일 제목",
-     "value": 43
+     "value": 45
     },
     {
      "type": "value",
@@ -10975,7 +11369,7 @@
     {
      "type": "value",
      "name": "최근 7일 더한 조합 수",
-     "value": 244
+     "value": 258
     },
     {
      "type": "value",
@@ -11031,8 +11425,8 @@
      "rows": [
       [
        "로봇",
-       25,
-       0.7781,
+       27,
+       0.7932,
        39,
        0.8483,
        "",
@@ -11041,7 +11435,7 @@
       [
        "ces",
        6,
-       0.1966,
+       0.1861,
        1,
        0.0241,
        "새 조합",
@@ -11050,7 +11444,7 @@
       [
        "삼성전자",
        6,
-       0.1787,
+       0.1705,
        3,
        0.0632,
        "",
@@ -11059,7 +11453,7 @@
       [
        "공개",
        6,
-       0.1864,
+       0.1769,
        6,
        0.129,
        "",
@@ -11068,7 +11462,7 @@
       [
        "개발",
        5,
-       0.1701,
+       0.1628,
        3,
        0.0823,
        "",
@@ -11077,7 +11471,7 @@
       [
        "삼성",
        4,
-       0.123,
+       0.1159,
        0,
        -0.0009,
        "새 조합",
@@ -11086,7 +11480,7 @@
       [
        "기술",
        4,
-       0.1317,
+       0.1266,
        4,
        0.0968,
        "",
@@ -11095,7 +11489,7 @@
       [
        "투입",
        3,
-       0.0874,
+       0.0823,
        4,
        0.0739,
        "",
@@ -11104,16 +11498,34 @@
       [
        "공장",
        3,
-       0.1008,
+       0.0968,
        3,
        0.0746,
        "",
        ""
       ],
       [
+       "학습",
+       3,
+       0.1038,
+       1,
+       0.0276,
+       "새 조합",
+       ""
+      ],
+      [
+       "실증",
+       3,
+       0.0905,
+       2,
+       0.0409,
+       "",
+       ""
+      ],
+      [
        "부품",
        2,
-       0.0515,
+       0.0495,
        3,
        0.0563,
        "",
@@ -11122,7 +11534,7 @@
       [
        "주목",
        2,
-       0.0539,
+       0.0507,
        1,
        0.0176,
        "새 조합",
@@ -11131,7 +11543,7 @@
       [
        "글로벌",
        2,
-       0.0653,
+       0.061,
        1,
        0.0213,
        "새 조합",
@@ -11140,7 +11552,7 @@
       [
        "상용",
        2,
-       0.0587,
+       0.0563,
        3,
        0.0676,
        "",
@@ -11149,7 +11561,7 @@
       [
        "샤오펑",
        2,
-       0.0441,
+       0.0411,
        0,
        -0.0212,
        "새 조합",
@@ -11158,7 +11570,7 @@
       [
        "아이언",
        2,
-       0.0519,
+       0.0491,
        0,
        -0.0114,
        "새 조합",
@@ -11167,7 +11579,7 @@
       [
        "본격",
        2,
-       0.0781,
+       0.073,
        2,
        0.0533,
        "",
@@ -11176,7 +11588,7 @@
       [
        "투자",
        2,
-       0.0796,
+       0.078,
        1,
        0.041,
        "",
@@ -11185,7 +11597,7 @@
       [
        "발전",
        2,
-       0.053,
+       0.0493,
        0,
        -0.0121,
        "새 조합",
@@ -11194,7 +11606,7 @@
       [
        "속도",
        2,
-       0.0453,
+       0.041,
        1,
        0.0037,
        "새 조합",
@@ -11203,7 +11615,7 @@
       [
        "현대차",
        2,
-       0.0669,
+       0.0627,
        0,
        0.0103,
        "새 조합",
@@ -11212,7 +11624,7 @@
       [
        "사업",
        2,
-       0.0607,
+       0.0562,
        0,
        -0.0035,
        "새 조합",
@@ -11221,7 +11633,7 @@
       [
        "베일",
        2,
-       0.044,
+       0.0413,
        0,
        -0.0111,
        "새 조합",
@@ -11230,7 +11642,7 @@
       [
        "피지컬 AI",
        2,
-       0.0524,
+       0.0491,
        0,
        -0.0076,
        "새 조합",
@@ -11239,25 +11651,16 @@
       [
        "ID테크엑스",
        2,
-       0.0657,
+       0.0611,
        0,
        -0.0004,
        "새 조합",
        "새 조합"
       ],
       [
-       "학습",
-       2,
-       0.0774,
-       1,
-       0.0276,
-       "새 조합",
-       ""
-      ],
-      [
        "경쟁",
        2,
-       0.0456,
+       0.0409,
        1,
        0.0084,
        "새 조합",
@@ -11266,7 +11669,7 @@
       [
        "확대",
        2,
-       0.0606,
+       0.057,
        0,
        0.0001,
        "새 조합",
@@ -11275,7 +11678,7 @@
       [
        "롯데이노베이트",
        2,
-       0.0678,
+       0.0642,
        0,
        -0.0016,
        "새 조합",
@@ -11284,7 +11687,7 @@
       [
        "주차",
        2,
-       0.0508,
+       0.0503,
        0,
        -0.0079,
        "새 조합",
@@ -11293,25 +11696,16 @@
       [
        "안내",
        2,
-       0.0737,
+       0.07,
        0,
        0.0129,
        "새 조합",
        "새 조합"
       ],
       [
-       "실증",
-       2,
-       0.065,
-       2,
-       0.0409,
-       "",
-       ""
-      ],
-      [
        "강국",
        1,
-       0.0129,
+       0.0107,
        0,
        -0.0226,
        "",
@@ -11320,7 +11714,7 @@
       [
        "타이틀",
        1,
-       0.0355,
+       0.0332,
        0,
        0.0018,
        "",
@@ -11329,7 +11723,7 @@
       [
        "탈환",
        1,
-       0.0334,
+       0.0307,
        0,
        -0.0023,
        "",
@@ -11338,7 +11732,7 @@
       [
        "일본",
        1,
-       0.0245,
+       0.0223,
        2,
        0.0371,
        "",
@@ -11347,7 +11741,7 @@
       [
        "역습",
        1,
-       0.0426,
+       0.0392,
        0,
        -0.0,
        "",
@@ -11356,7 +11750,7 @@
       [
        "패권",
        1,
-       0.0298,
+       0.0269,
        0,
        -0.0058,
        "",
@@ -11365,7 +11759,7 @@
       [
        "맥킨지",
        1,
-       0.0167,
+       0.0149,
        0,
        -0.0091,
        "",
@@ -11374,7 +11768,7 @@
       [
        "매경",
        1,
-       0.013,
+       0.0127,
        0,
        -0.0064,
        "",
@@ -11383,7 +11777,7 @@
       [
        "산업분석",
        1,
-       0.0307,
+       0.0265,
        0,
        0.0047,
        "",
@@ -11392,7 +11786,7 @@
       [
        "몸무게",
        1,
-       0.0301,
+       0.0288,
        0,
        -0.0041,
        "",
@@ -11401,7 +11795,7 @@
       [
        "운반",
        1,
-       0.0239,
+       0.0236,
        1,
        0.0184,
        "",
@@ -11410,7 +11804,7 @@
       [
        "kg",
        1,
-       0.0367,
+       0.0354,
        1,
        0.0305,
        "",
@@ -11419,7 +11813,7 @@
       [
        "괴력",
        1,
-       0.0255,
+       0.0245,
        0,
        -0.011,
        "",
@@ -11428,7 +11822,7 @@
       [
        "디자인코리아",
        1,
-       0.0257,
+       0.0225,
        0,
        -0.0081,
        "",
@@ -11437,7 +11831,7 @@
       [
        "등장",
        1,
-       0.0156,
+       0.0149,
        2,
        0.0516,
        "",
@@ -11446,7 +11840,7 @@
       [
        "아틀라스",
        1,
-       0.0296,
+       0.0271,
        0,
        -0.0063,
        "",
@@ -11455,7 +11849,7 @@
       [
        "전쟁",
        1,
-       0.0505,
+       0.0462,
        0,
        0.0114,
        "",
@@ -11464,7 +11858,7 @@
       [
        "출격",
        1,
-       0.0244,
+       0.0233,
        0,
        -0.0005,
        "",
@@ -11473,7 +11867,7 @@
       [
        "참가",
        1,
-       0.0172,
+       0.0158,
        0,
        -0.0134,
        "",
@@ -11482,7 +11876,7 @@
       [
        "제조현장",
        1,
-       0.0413,
+       0.039,
        0,
        0.0058,
        "",
@@ -11491,7 +11885,7 @@
       [
        "특화",
        1,
-       0.0353,
+       0.0329,
        0,
        0.003,
        "",
@@ -11500,7 +11894,7 @@
       [
        "tr",
        1,
-       0.0129,
+       0.0115,
        0,
        -0.0079,
        "",
@@ -11509,7 +11903,7 @@
       [
        "works",
        1,
-       0.044,
+       0.0412,
        0,
        0.0071,
        "",
@@ -11518,7 +11912,7 @@
       [
        "극한지",
        1,
-       0.0306,
+       0.0303,
        0,
        0.0112,
        "",
@@ -11527,7 +11921,7 @@
       [
        "탐사",
        1,
-       0.0319,
+       0.0311,
        0,
        -0.0006,
        "",
@@ -11536,7 +11930,7 @@
       [
        "작업",
        1,
-       0.0352,
+       0.0339,
        2,
        0.0528,
        "",
@@ -11545,7 +11939,7 @@
       [
        "플랫폼",
        1,
-       0.0152,
+       0.015,
        0,
        -0.012,
        "",
@@ -11554,7 +11948,7 @@
       [
        "착수",
        1,
-       0.0159,
+       0.0149,
        1,
        0.0123,
        "",
@@ -11563,7 +11957,7 @@
       [
        "한국",
        1,
-       0.0499,
+       0.0476,
        1,
        0.0303,
        "",
@@ -11572,7 +11966,7 @@
       [
        "기회",
        1,
-       0.0451,
+       0.0414,
        0,
        0.0148,
        "",
@@ -11581,7 +11975,7 @@
       [
        "뉴저지공대",
        1,
-       0.0285,
+       0.0263,
        0,
        -0.001,
        "",
@@ -11590,7 +11984,7 @@
       [
        "프린터",
        1,
-       0.0445,
+       0.0423,
        0,
        0.0073,
        "",
@@ -11599,7 +11993,7 @@
       [
        "제작",
        1,
-       0.0393,
+       0.0364,
        0,
        0.0048,
        "",
@@ -11608,7 +12002,7 @@
       [
        "비용",
        1,
-       0.033,
+       0.0315,
        0,
        0.0011,
        "",
@@ -11617,7 +12011,7 @@
       [
        "판매",
        1,
-       0.035,
+       0.0328,
        1,
        0.0365,
        "",
@@ -11626,7 +12020,7 @@
       [
        "가정",
        1,
-       0.0319,
+       0.0284,
        2,
        0.0512,
        "",
@@ -11635,7 +12029,7 @@
       [
        "머스크",
        1,
-       0.0271,
+       0.0254,
        0,
        -0.0043,
        "",
@@ -11644,7 +12038,7 @@
       [
        "도발",
        1,
-       0.0317,
+       0.0289,
        0,
        -0.0109,
        "",
@@ -11653,7 +12047,7 @@
       [
        "사과",
        1,
-       0.0299,
+       0.0269,
        0,
        -0.0049,
        "",
@@ -11662,7 +12056,7 @@
       [
        "테이블",
        1,
-       0.0472,
+       0.0461,
        0,
        0.0129,
        "",
@@ -11671,7 +12065,7 @@
       [
        "성공",
        1,
-       0.0285,
+       0.0271,
        2,
        0.0376,
        "",
@@ -11680,7 +12074,7 @@
       [
        "블랙AI",
        1,
-       0.0327,
+       0.0295,
        0,
        -0.001,
        "",
@@ -11689,7 +12083,7 @@
       [
        "풀스택",
        1,
-       0.0312,
+       0.03,
        0,
        -0.0023,
        "",
@@ -11698,7 +12092,7 @@
       [
        "시드",
        1,
-       0.0396,
+       0.0372,
        0,
        0.0106,
        "",
@@ -11707,7 +12101,7 @@
       [
        "유치",
        1,
-       0.0326,
+       0.0307,
        1,
        0.0223,
        "",
@@ -11716,7 +12110,7 @@
       [
        "촉각",
        1,
-       0.0226,
+       0.0219,
        0,
        -0.0023,
        "",
@@ -11725,7 +12119,7 @@
       [
        "감지점",
        1,
-       0.0259,
+       0.027,
        0,
        0.0019,
        "",
@@ -11734,7 +12128,7 @@
       [
        "엔진AI",
        1,
-       0.0233,
+       0.0213,
        0,
        -0.0031,
        "",
@@ -11743,7 +12137,7 @@
       [
        "ceo",
        1,
-       0.0531,
+       0.0511,
        0,
        0.0167,
        "",
@@ -11752,7 +12146,7 @@
       [
        "핵심",
        1,
-       0.016,
+       0.0128,
        1,
        0.014,
        "",
@@ -11761,7 +12155,7 @@
       [
        "시기",
        1,
-       0.046,
+       0.0438,
        0,
        0.0184,
        "",
@@ -11770,7 +12164,7 @@
       [
        "amd",
        1,
-       0.0463,
+       0.0443,
        0,
        0.0181,
        "",
@@ -11779,7 +12173,7 @@
       [
        "카스봇",
        1,
-       0.0176,
+       0.0185,
        0,
        -0.0158,
        "",
@@ -11788,7 +12182,7 @@
       [
        "엣지",
        1,
-       0.0351,
+       0.0327,
        0,
        -0.0028,
        "",
@@ -11797,7 +12191,7 @@
       [
        "ai",
        1,
-       0.0249,
+       0.0234,
        5,
        0.1067,
        "",
@@ -11806,7 +12200,7 @@
       [
        "테스트",
        1,
-       0.0308,
+       0.0282,
        1,
        0.0198,
        "",
@@ -11815,7 +12209,7 @@
       [
        "인재",
        1,
-       0.0314,
+       0.0274,
        0,
        0.0043,
        "",
@@ -11824,7 +12218,7 @@
       [
        "부족",
        1,
-       0.0403,
+       0.039,
        0,
        0.0081,
        "",
@@ -11833,7 +12227,7 @@
       [
        "스웨덴",
        1,
-       0.0445,
+       0.0431,
        0,
        0.0197,
        "",
@@ -11842,7 +12236,7 @@
       [
        "볼보자동차",
        1,
-       0.0294,
+       0.0275,
        0,
        0.0026,
        "",
@@ -11851,7 +12245,7 @@
       [
        "벨기에",
        1,
-       0.0087,
+       0.0083,
        1,
        0.0154,
        "",
@@ -11860,7 +12254,7 @@
       [
        "기대",
        1,
-       0.041,
+       0.0378,
        0,
        0.0031,
        "",
@@ -11869,7 +12263,7 @@
       [
        "질주",
        1,
-       0.0204,
+       0.0185,
        0,
        -0.007,
        "",
@@ -11878,7 +12272,7 @@
       [
        "바이오",
        1,
-       0.0461,
+       0.0464,
        0,
        0.0137,
        "",
@@ -11887,7 +12281,7 @@
       [
        "기둥",
        1,
-       0.0298,
+       0.0279,
        0,
        0.0005,
        "",
@@ -11896,7 +12290,7 @@
       [
        "진화",
        1,
-       0.0209,
+       0.0195,
        0,
        -0.0107,
        "",
@@ -11905,7 +12299,7 @@
       [
        "시장서",
        1,
-       0.04,
+       0.0376,
        0,
        0.003,
        "",
@@ -11914,7 +12308,7 @@
       [
        "제조",
        1,
-       0.0273,
+       0.0245,
        4,
        0.0801,
        "",
@@ -11923,7 +12317,7 @@
       [
        "경쟁력",
        1,
-       0.0095,
+       0.0079,
        1,
        0.0068,
        "",
@@ -11932,7 +12326,7 @@
       [
        "맞대결",
        1,
-       0.0313,
+       0.0288,
        0,
        -0.0021,
        "",
@@ -11941,7 +12335,7 @@
       [
        "승부수",
        1,
-       0.0191,
+       0.0177,
        0,
        -0.0061,
        "",
@@ -11950,7 +12344,7 @@
       [
        "CES서",
        1,
-       0.0213,
+       0.019,
        0,
        -0.0116,
        "",
@@ -11959,7 +12353,7 @@
       [
        "조작",
        1,
-       0.0465,
+       0.0461,
        0,
        0.0243,
        "",
@@ -11968,7 +12362,7 @@
       [
        "초점",
        1,
-       0.0387,
+       0.0358,
        0,
        0.012,
        "",
@@ -11977,7 +12371,7 @@
       [
        "자동차",
        1,
-       0.0281,
+       0.0264,
        1,
        0.0151,
        "",
@@ -11986,7 +12380,7 @@
       [
        "무대",
        1,
-       0.0295,
+       0.0272,
        0,
        -0.0045,
        "",
@@ -11995,7 +12389,7 @@
       [
        "볼보",
        1,
-       0.0393,
+       0.0372,
        0,
        0.012,
        "",
@@ -12004,7 +12398,7 @@
       [
        "실험",
        1,
-       0.0202,
+       0.0198,
        0,
        -0.0039,
        "",
@@ -12013,7 +12407,7 @@
       [
        "영향력",
        1,
-       0.024,
+       0.0216,
        0,
        -0.0015,
        "",
@@ -12022,7 +12416,7 @@
       [
        "인터넷",
        1,
-       0.0325,
+       0.031,
        0,
        0.0023,
        "",
@@ -12031,7 +12425,7 @@
       [
        "모바일경제",
        1,
-       0.0314,
+       0.0301,
        0,
        0.0033,
        "",
@@ -12040,7 +12434,7 @@
       [
        "갤플립",
        1,
-       0.0481,
+       0.0458,
        0,
        0.0087,
        "",
@@ -12049,7 +12443,7 @@
       [
        "힌지",
        1,
-       0.0218,
+       0.0197,
        0,
        -0.005,
        "",
@@ -12058,7 +12452,7 @@
       [
        "서비스",
        1,
-       0.0323,
+       0.0311,
        0,
        0.0031,
        "",
@@ -12067,7 +12461,7 @@
       [
        "방향",
        1,
-       0.0183,
+       0.0176,
        0,
        -0.0088,
        "",
@@ -12076,7 +12470,7 @@
       [
        "제시",
        1,
-       0.0445,
+       0.0425,
        0,
        0.0022,
        "",
@@ -12085,7 +12479,7 @@
       [
        "동작",
        1,
-       0.0276,
+       0.0274,
        0,
        0.0065,
        "",
@@ -12094,7 +12488,7 @@
       [
        "시간",
        1,
-       0.0234,
+       0.0215,
        0,
        -0.0008,
        "",
@@ -12103,7 +12497,7 @@
       [
        "오픈소스",
        1,
-       0.0382,
+       0.0374,
        0,
        0.0003,
        "",
@@ -12112,7 +12506,7 @@
       [
        "가열",
        1,
-       0.018,
+       0.0172,
        0,
        -0.0128,
        "",
@@ -12121,7 +12515,7 @@
       [
        "베이징",
        1,
-       0.0374,
+       0.033,
        0,
        0.0023,
        "",
@@ -12130,7 +12524,7 @@
       [
        "이좡서",
        1,
-       0.0196,
+       0.0185,
        0,
        -0.0139,
        "",
@@ -12139,7 +12533,7 @@
       [
        "개발자",
        1,
-       0.0196,
+       0.0186,
        1,
        0.0085,
        "",
@@ -12148,7 +12542,7 @@
       [
        "행사",
        1,
-       0.027,
+       0.0258,
        0,
        -0.0072,
        "",
@@ -12157,7 +12551,7 @@
       [
        "로보테라",
        1,
-       0.0235,
+       0.0205,
        0,
        -0.0162,
        "",
@@ -12166,7 +12560,7 @@
       [
        "중국",
        1,
-       0.0273,
+       0.0261,
        2,
        0.0434,
        "",
@@ -12175,7 +12569,7 @@
       [
        "우정",
        1,
-       0.0415,
+       0.0401,
        0,
        0.0158,
        "",
@@ -12184,7 +12578,7 @@
       [
        "물류센터",
        1,
-       0.0074,
+       0.0065,
        0,
        -0.018,
        "",
@@ -12193,7 +12587,7 @@
       [
        "추진",
        1,
-       0.0208,
+       0.0182,
        7,
        0.1366,
        "",
@@ -12202,7 +12596,7 @@
       [
        "마켓인",
        1,
-       0.0299,
+       0.0275,
        0,
        -0.0037,
        "",
@@ -12211,7 +12605,7 @@
       [
        "손끝",
        1,
-       0.0286,
+       0.0287,
        0,
        0.0048,
        "",
@@ -12220,7 +12614,7 @@
       [
        "vc",
        1,
-       0.0376,
+       0.0375,
        0,
        0.0044,
        "",
@@ -12229,7 +12623,7 @@
       [
        "경계",
        1,
-       0.021,
+       0.0185,
        0,
        -0.0052,
        "",
@@ -12238,7 +12632,7 @@
       [
        "lg",
        1,
-       0.018,
+       0.0179,
        1,
        0.0149,
        "",
@@ -12247,7 +12641,7 @@
       [
        "대전",
        1,
-       0.0414,
+       0.0403,
        0,
        0.0123,
        "",
@@ -12256,7 +12650,7 @@
       [
        "gxo",
        1,
-       0.0395,
+       0.0379,
        2,
        0.0518,
        "",
@@ -12265,7 +12659,7 @@
       [
        "미국",
        1,
-       0.0415,
+       0.0389,
        1,
        0.0258,
        "",
@@ -12274,7 +12668,7 @@
       [
        "물류거점",
        1,
-       0.0396,
+       0.0384,
        0,
        0.0017,
        "",
@@ -12283,7 +12677,7 @@
       [
        "자동",
        1,
-       0.0209,
+       0.0202,
        0,
        -0.0074,
        "",
@@ -12292,7 +12686,7 @@
       [
        "도입",
        1,
-       0.0467,
+       0.0458,
        2,
        0.0551,
        "",
@@ -12301,7 +12695,7 @@
       [
        "성능",
        1,
-       0.0315,
+       0.0289,
        0,
        -0.006,
        "",
@@ -12310,7 +12704,7 @@
       [
        "사람",
        1,
-       0.0336,
+       0.032,
        0,
        0.0014,
        "",
@@ -12319,7 +12713,7 @@
       [
        "상호작용",
        1,
-       0.0422,
+       0.0404,
        1,
        0.0268,
        "",
@@ -12328,7 +12722,7 @@
       [
        "중요",
        1,
-       0.0281,
+       0.0268,
        0,
        0.0033,
        "",
@@ -12337,7 +12731,7 @@
       [
        "롯데월드타워",
        1,
-       0.023,
+       0.021,
        0,
        -0.0108,
        "",
@@ -12346,7 +12740,7 @@
       [
        "무빈",
        1,
-       0.0325,
+       0.0307,
        0,
        -0.0118,
        "",
@@ -12355,7 +12749,7 @@
       [
        "스케일업",
        1,
-       0.0365,
+       0.0366,
        0,
        0.009,
        "",
@@ -12364,7 +12758,7 @@
       [
        "팁스",
        1,
-       0.0241,
+       0.0231,
        0,
        0.0107,
        "",
@@ -12373,7 +12767,7 @@
       [
        "선정",
        1,
-       0.0339,
+       0.0329,
        0,
        0.0144,
        "",
@@ -12382,7 +12776,7 @@
       [
        "모션",
        1,
-       0.0144,
+       0.0118,
        0,
        -0.0206,
        "",
@@ -12391,7 +12785,7 @@
       [
        "데이터",
        1,
-       0.0308,
+       0.0292,
        1,
        0.0237,
        "",
@@ -12400,7 +12794,7 @@
       [
        "배터리",
        1,
-       0.0411,
+       0.0399,
        0,
        -0.0007,
        "",
@@ -12409,7 +12803,7 @@
       [
        "수요",
        1,
-       0.0476,
+       0.0477,
        0,
        0.0128,
        "",
@@ -12418,7 +12812,7 @@
       [
        "gwh",
        1,
-       0.0451,
+       0.0449,
        0,
        0.0195,
        "",
@@ -12427,7 +12821,7 @@
       [
        "열기",
        1,
-       0.0258,
+       0.0239,
        0,
        -0.0042,
        "",
@@ -12436,7 +12830,7 @@
       [
        "괴리",
        1,
-       0.0171,
+       0.0147,
        0,
        -0.0071,
        "",
@@ -12445,7 +12839,7 @@
       [
        "향후",
        1,
-       0.0346,
+       0.0328,
        0,
        0.0097,
        "",
@@ -12454,7 +12848,7 @@
       [
        "경제",
        1,
-       0.0349,
+       0.0305,
        0,
        0.0057,
        "",
@@ -12463,7 +12857,7 @@
       [
        "검증",
        1,
-       0.0302,
+       0.0266,
        0,
        -0.004,
        "",
@@ -12472,7 +12866,7 @@
       [
        "스타트업",
        1,
-       0.0416,
+       0.0397,
        0,
        0.0104,
        "",
@@ -12481,7 +12875,7 @@
       [
        "투자액",
        1,
-       0.029,
+       0.028,
        0,
        -0.0034,
        "",
@@ -12490,7 +12884,7 @@
       [
        "육박",
        1,
-       0.0324,
+       0.0291,
        0,
        -0.0054,
        "",
@@ -12499,7 +12893,7 @@
       [
        "유비테크",
        1,
-       0.0293,
+       0.0273,
        1,
        0.0128,
        "",
@@ -12508,7 +12902,7 @@
       [
        "제품",
        1,
-       0.0248,
+       0.0227,
        0,
        -0.0003,
        "",
@@ -12517,7 +12911,7 @@
       [
        "워커",
        1,
-       0.0359,
+       0.0333,
        0,
        0.0062,
        "",
@@ -12526,7 +12920,7 @@
       [
        "발표",
        1,
-       0.0347,
+       0.0317,
        0,
        -0.006,
        "",
@@ -12535,7 +12929,7 @@
       [
        "position",
        1,
-       0.0159,
+       0.0131,
        0,
        -0.0082,
        "",
@@ -12544,9 +12938,99 @@
       [
        "feedback",
        1,
-       0.04,
+       0.0392,
        0,
        0.0122,
+       "",
+       ""
+      ],
+      [
+       "pia",
+       1,
+       0.0286,
+       0,
+       0.007,
+       "",
+       ""
+      ],
+      [
+       "오토메이션",
+       1,
+       0.0078,
+       0,
+       -0.0123,
+       "",
+       ""
+      ],
+      [
+       "지멘스",
+       1,
+       0.0298,
+       1,
+       0.02,
+       "",
+       ""
+      ],
+      [
+       "공장서",
+       1,
+       0.0491,
+       0,
+       0.0217,
+       "",
+       ""
+      ],
+      [
+       "시대",
+       1,
+       0.0344,
+       0,
+       0.0088,
+       "",
+       ""
+      ],
+      [
+       "si",
+       1,
+       0.0263,
+       0,
+       -0.0015,
+       "",
+       ""
+      ],
+      [
+       "사업자",
+       1,
+       0.0283,
+       0,
+       -0.0042,
+       "",
+       ""
+      ],
+      [
+       "역할",
+       1,
+       0.0221,
+       0,
+       -0.0136,
+       "",
+       ""
+      ],
+      [
+       "설치",
+       1,
+       0.0328,
+       0,
+       0.0009,
+       "",
+       ""
+      ],
+      [
+       "운영",
+       1,
+       0.0262,
+       1,
+       0.0149,
        "",
        ""
       ]
@@ -12565,8 +13049,8 @@
    ],
    "check": {
     "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
-    "count_answer": 169,
-    "hdc_answer": 163,
+    "count_answer": 179,
+    "hdc_answer": 173,
     "agree": false
    },
    "source": {
@@ -12595,12 +13079,12 @@
     {
      "type": "value",
      "name": "HDC 코사인",
-     "value": 0.7909
+     "value": 0.8002
     },
     {
      "type": "value",
      "name": "단어 횟수(BoW) 코사인",
-     "value": 0.7923
+     "value": 0.8018
     }
    ],
    "check": null,
@@ -13398,7 +13882,7 @@
     {
      "type": "value",
      "name": "최근 7일 제목",
-     "value": 37
+     "value": 38
     },
     {
      "type": "value",
@@ -13711,7 +14195,7 @@
     {
      "type": "value",
      "name": "최근 7일 더한 조합 수",
-     "value": 240
+     "value": 250
     },
     {
      "type": "value",
@@ -13768,7 +14252,7 @@
       [
        "lg",
        3,
-       0.1727,
+       0.1683,
        5,
        0.1269,
        "",
@@ -13777,16 +14261,25 @@
       [
        "data",
        3,
-       0.1534,
+       0.1485,
        2,
        0.0304,
        "",
        ""
       ],
       [
+       "BESS",
+       3,
+       0.1852,
+       17,
+       0.4431,
+       "",
+       ""
+      ],
+      [
        "로봇",
        3,
-       0.1697,
+       0.1643,
        2,
        0.0606,
        "",
@@ -13795,7 +14288,7 @@
       [
        "동화일렉트로라이트",
        2,
-       0.1223,
+       0.1165,
        0,
        -0.0117,
        "새 조합",
@@ -13804,7 +14297,7 @@
       [
        "신규",
        2,
-       0.1166,
+       0.1152,
        0,
        0.0017,
        "새 조합",
@@ -13813,7 +14306,7 @@
       [
        "수주",
        2,
-       0.122,
+       0.1182,
        2,
        0.0652,
        "",
@@ -13822,7 +14315,7 @@
       [
        "북미",
        2,
-       0.1174,
+       0.1131,
        0,
        0.0025,
        "새 조합",
@@ -13831,7 +14324,7 @@
       [
        "공급",
        2,
-       0.1257,
+       0.1212,
        4,
        0.0795,
        "",
@@ -13840,7 +14333,7 @@
       [
        "국산",
        2,
-       0.1189,
+       0.1141,
        0,
        -0.0006,
        "새 조합",
@@ -13849,7 +14342,7 @@
       [
        "선정",
        2,
-       0.1066,
+       0.1061,
        0,
        -0.0068,
        "새 조합",
@@ -13858,7 +14351,7 @@
       [
        "ai",
        2,
-       0.1047,
+       0.1006,
        1,
        0.0219,
        "새 조합",
@@ -13867,7 +14360,7 @@
       [
        "power",
        2,
-       0.1106,
+       0.1098,
        3,
        0.1032,
        "",
@@ -13876,25 +14369,25 @@
       [
        "반도체",
        2,
-       0.1042,
+       0.1013,
        3,
        0.0831,
        "",
        ""
       ],
       [
-       "BESS",
+       "energy",
        2,
-       0.1324,
-       17,
-       0.4431,
+       0.1296,
+       8,
+       0.215,
        "",
        ""
       ],
       [
        "mwh",
        2,
-       0.1104,
+       0.1086,
        8,
        0.2186,
        "",
@@ -13903,7 +14396,7 @@
       [
        "현대차",
        2,
-       0.1075,
+       0.1066,
        0,
        0.008,
        "새 조합",
@@ -13912,7 +14405,7 @@
       [
        "전기",
        2,
-       0.1166,
+       0.1136,
        0,
        -0.0015,
        "새 조합",
@@ -13921,7 +14414,7 @@
       [
        "suv",
        2,
-       0.1225,
+       0.1185,
        0,
        0.0137,
        "새 조합",
@@ -13930,7 +14423,7 @@
       [
        "교환",
        2,
-       0.1213,
+       0.1172,
        0,
        0.0157,
        "새 조합",
@@ -13939,7 +14432,7 @@
       [
        "수요",
        2,
-       0.1293,
+       0.1231,
        0,
        -0.0043,
        "새 조합",
@@ -13948,7 +14441,7 @@
       [
        "ess",
        2,
-       0.1123,
+       0.1073,
        8,
        0.2078,
        "",
@@ -13957,7 +14450,7 @@
       [
        "tesla",
        2,
-       0.1191,
+       0.1183,
        1,
        0.0351,
        "",
@@ -13966,7 +14459,7 @@
       [
        "site",
        2,
-       0.1094,
+       0.1065,
        0,
        -0.0146,
        "새 조합",
@@ -13975,16 +14468,25 @@
       [
        "개발",
        2,
-       0.1105,
+       0.1074,
        4,
        0.1007,
        "",
        ""
       ],
       [
+       "gwh",
+       2,
+       0.1174,
+       6,
+       0.1499,
+       "",
+       ""
+      ],
+      [
        "글로벌",
        1,
-       0.0663,
+       0.0672,
        0,
        0.0046,
        "",
@@ -13993,7 +14495,7 @@
       [
        "확대",
        1,
-       0.0522,
+       0.0505,
        0,
        -0.0236,
        "",
@@ -14002,7 +14504,7 @@
       [
        "차세대",
        1,
-       0.0698,
+       0.0675,
        5,
        0.1197,
        "",
@@ -14011,7 +14513,7 @@
       [
        "lmr",
        1,
-       0.0599,
+       0.0581,
        0,
        -0.0029,
        "",
@@ -14020,7 +14522,7 @@
       [
        "양산라인",
        1,
-       0.0448,
+       0.0468,
        0,
        0.0053,
        "",
@@ -14029,7 +14531,7 @@
       [
        "준비",
        1,
-       0.0609,
+       0.0579,
        0,
        0.011,
        "",
@@ -14038,7 +14540,7 @@
       [
        "전기차",
        1,
-       0.0532,
+       0.0529,
        3,
        0.0873,
        "",
@@ -14047,7 +14549,7 @@
       [
        "반값",
        1,
-       0.0758,
+       0.0715,
        0,
        -0.0011,
        "",
@@ -14056,7 +14558,7 @@
       [
        "게임",
        1,
-       0.0717,
+       0.0716,
        0,
        0.001,
        "",
@@ -14065,7 +14567,7 @@
       [
        "수출",
        1,
-       0.0578,
+       0.0537,
        0,
        -0.0061,
        "",
@@ -14074,7 +14576,7 @@
       [
        "지원",
        1,
-       0.0592,
+       0.0537,
        1,
        0.0153,
        "",
@@ -14083,7 +14585,7 @@
       [
        "사각지대",
        1,
-       0.058,
+       0.0574,
        0,
        0.0104,
        "",
@@ -14092,7 +14594,7 @@
       [
        "국가전략자산",
        1,
-       0.0634,
+       0.0585,
        0,
        0.0103,
        "",
@@ -14101,7 +14603,7 @@
       [
        "리베스트",
        1,
-       0.0583,
+       0.0559,
        0,
        -0.0014,
        "",
@@ -14110,7 +14612,7 @@
       [
        "무인체계",
        1,
-       0.0561,
+       0.0541,
        0,
        0.0155,
        "",
@@ -14119,7 +14621,7 @@
       [
        "국방벤처",
        1,
-       0.0891,
+       0.0903,
        0,
        0.0198,
        "",
@@ -14128,7 +14630,7 @@
       [
        "협약기업",
        1,
-       0.0635,
+       0.0599,
        0,
        -0.0102,
        "",
@@ -14137,7 +14639,7 @@
       [
        "고객사",
        1,
-       0.0616,
+       0.0599,
        0,
        -0.0059,
        "",
@@ -14146,7 +14648,7 @@
       [
        "확보",
        1,
-       0.0427,
+       0.039,
        0,
        -0.0053,
        "",
@@ -14155,7 +14657,7 @@
       [
        "trina",
        1,
-       0.0537,
+       0.0533,
        0,
        -0.0043,
        "",
@@ -14164,7 +14666,7 @@
       [
        "storage",
        1,
-       0.0631,
+       0.0597,
        4,
        0.0694,
        "",
@@ -14173,7 +14675,7 @@
       [
        "genset",
        1,
-       0.0803,
+       0.0778,
        0,
        -0.0106,
        "",
@@ -14182,7 +14684,7 @@
       [
        "hybrid",
        1,
-       0.0555,
+       0.0521,
        0,
        -0.0013,
        "",
@@ -14191,7 +14693,7 @@
       [
        "solution",
        1,
-       0.058,
+       0.0598,
        0,
        0.0192,
        "",
@@ -14200,7 +14702,7 @@
       [
        "targeting",
        1,
-       0.0318,
+       0.0282,
        0,
        -0.003,
        "",
@@ -14209,7 +14711,7 @@
       [
        "centre",
        1,
-       0.0612,
+       0.0604,
        0,
        -0.0036,
        "",
@@ -14218,7 +14720,7 @@
       [
        "demand",
        1,
-       0.0584,
+       0.0576,
        0,
        -0.0054,
        "",
@@ -14227,7 +14729,7 @@
       [
        "nio",
        1,
-       0.0485,
+       0.0457,
        0,
        -0.0108,
        "",
@@ -14236,7 +14738,7 @@
       [
        "swap",
        1,
-       0.0425,
+       0.0407,
        1,
        0.0299,
        "",
@@ -14245,7 +14747,7 @@
       [
        "stations",
        1,
-       0.0514,
+       0.051,
        0,
        -0.0051,
        "",
@@ -14254,7 +14756,7 @@
       [
        "농업도시",
        1,
-       0.0657,
+       0.0626,
        0,
        -0.0144,
        "",
@@ -14263,7 +14765,7 @@
       [
        "안성",
        1,
-       0.0431,
+       0.0426,
        0,
        0.0002,
        "",
@@ -14272,7 +14774,7 @@
       [
        "허브",
        1,
-       0.0525,
+       0.0488,
        0,
        -0.0192,
        "",
@@ -14281,7 +14783,7 @@
       [
        "탈바꿈",
        1,
-       0.059,
+       0.0557,
        0,
        -0.0114,
        "",
@@ -14290,7 +14792,7 @@
       [
        "worx",
        1,
-       0.0625,
+       0.0603,
        0,
        0.0105,
        "",
@@ -14299,7 +14801,7 @@
       [
        "inch",
        1,
-       0.0595,
+       0.06,
        0,
        -0.0073,
        "",
@@ -14308,7 +14810,7 @@
       [
        "cordless",
        1,
-       0.0602,
+       0.0589,
        0,
        -0.0033,
        "",
@@ -14317,7 +14819,7 @@
       [
        "snow",
        1,
-       0.0363,
+       0.037,
        0,
        -0.0132,
        "",
@@ -14326,7 +14828,7 @@
       [
        "blower",
        1,
-       0.0569,
+       0.0559,
        0,
        0.0169,
        "",
@@ -14335,7 +14837,7 @@
       [
        "anker",
        1,
-       0.0478,
+       0.0494,
        0,
        0.007,
        "",
@@ -14344,7 +14846,7 @@
       [
        "solix",
        1,
-       0.0699,
+       0.0675,
        0,
        0.0103,
        "",
@@ -14353,7 +14855,7 @@
       [
        "system",
        1,
-       0.0383,
+       0.0387,
        6,
        0.1569,
        "",
@@ -14362,7 +14864,7 @@
       [
        "exclusive",
        1,
-       0.0708,
+       0.0663,
        0,
        -0.0117,
        "",
@@ -14371,7 +14873,7 @@
       [
        "lows",
        1,
-       0.0644,
+       0.062,
        0,
        0.0103,
        "",
@@ -14380,7 +14882,7 @@
       [
        "관리",
        1,
-       0.0542,
+       0.0533,
        0,
        -0.0056,
        "",
@@ -14389,7 +14891,7 @@
       [
        "방화구획",
        1,
-       0.0645,
+       0.0583,
        0,
        -0.0041,
        "",
@@ -14398,7 +14900,7 @@
       [
        "강화",
        1,
-       0.0311,
+       0.0332,
        1,
        0.0215,
        "",
@@ -14416,7 +14918,7 @@
       [
        "물류창고",
        1,
-       0.071,
+       0.0687,
        0,
        0.0218,
        "",
@@ -14425,7 +14927,7 @@
       [
        "대형화재",
        1,
-       0.0512,
+       0.05,
        0,
        0.0009,
        "",
@@ -14434,7 +14936,7 @@
       [
        "차단",
        1,
-       0.0664,
+       0.0611,
        0,
        0.0089,
        "",
@@ -14443,7 +14945,7 @@
       [
        "K양자기술",
        1,
-       0.0713,
+       0.0679,
        0,
        0.0045,
        "",
@@ -14452,7 +14954,7 @@
       [
        "산업",
        1,
-       0.054,
+       0.0488,
        0,
        -0.0237,
        "",
@@ -14461,7 +14963,7 @@
       [
        "양자센서",
        1,
-       0.0593,
+       0.0558,
        0,
        -0.0223,
        "",
@@ -14470,7 +14972,7 @@
       [
        "미세",
        1,
-       0.0637,
+       0.0647,
        0,
        0.0107,
        "",
@@ -14479,7 +14981,7 @@
       [
        "자기장",
        1,
-       0.0565,
+       0.0552,
        0,
        -0.0044,
        "",
@@ -14488,7 +14990,7 @@
       [
        "한눈",
        1,
-       0.0497,
+       0.0501,
        0,
        -0.0103,
        "",
@@ -14497,7 +14999,7 @@
       [
        "장비업계",
        1,
-       0.053,
+       0.0501,
        0,
        -0.0265,
        "",
@@ -14506,7 +15008,7 @@
       [
        "실적",
        1,
-       0.0666,
+       0.0619,
        0,
        0.0127,
        "",
@@ -14515,7 +15017,7 @@
       [
        "턴어라운드",
        1,
-       0.0612,
+       0.0583,
        0,
        -0.0196,
        "",
@@ -14524,7 +15026,7 @@
       [
        "톱텍",
        1,
-       0.066,
+       0.0619,
        0,
        -0.0187,
        "",
@@ -14533,7 +15035,7 @@
       [
        "누적",
        1,
-       0.0529,
+       0.052,
        0,
        0.0075,
        "",
@@ -14542,7 +15044,7 @@
       [
        "영업익",
        1,
-       0.054,
+       0.0531,
        0,
        -0.0044,
        "",
@@ -14551,7 +15053,7 @@
       [
        "christmas",
        1,
-       0.0516,
+       0.0501,
        0,
        -0.0033,
        "",
@@ -14560,7 +15062,7 @@
       [
        "present",
        1,
-       0.0614,
+       0.0623,
        0,
        0.0033,
        "",
@@ -14569,25 +15071,16 @@
       [
        "european",
        1,
-       0.0565,
+       0.0535,
        0,
        -0.0123,
        "",
        ""
       ],
       [
-       "energy",
-       1,
-       0.0754,
-       8,
-       0.215,
-       "",
-       ""
-      ],
-      [
        "delivery",
        1,
-       0.0638,
+       0.0608,
        1,
        0.0377,
        "",
@@ -14596,7 +15089,7 @@
       [
        "units",
        1,
-       0.0585,
+       0.0595,
        1,
        0.025,
        "",
@@ -14605,7 +15098,7 @@
       [
        "australia",
        1,
-       0.0618,
+       0.0626,
        8,
        0.1953,
        "",
@@ -14614,7 +15107,7 @@
       [
        "통신",
        1,
-       0.0689,
+       0.0704,
        0,
        0.009,
        "",
@@ -14623,7 +15116,7 @@
       [
        "중국",
        1,
-       0.0513,
+       0.0489,
        2,
        0.0438,
        "",
@@ -14632,7 +15125,7 @@
       [
        "아이오닉M",
        1,
-       0.0601,
+       0.0597,
        0,
        0.0106,
        "",
@@ -14641,7 +15134,7 @@
       [
        "출시",
        1,
-       0.0471,
+       0.047,
        0,
        -0.0057,
        "",
@@ -14650,7 +15143,7 @@
       [
        "모델",
        1,
-       0.0751,
+       0.074,
        0,
        0.0316,
        "",
@@ -14659,7 +15152,7 @@
       [
        "공략",
        1,
-       0.0847,
+       0.0802,
        0,
        0.0063,
        "",
@@ -14677,7 +15170,7 @@
       [
        "공개",
        1,
-       0.0496,
+       0.0489,
        4,
        0.1039,
        "",
@@ -14686,7 +15179,7 @@
       [
        "증안펀드",
        1,
-       0.0594,
+       0.0567,
        0,
        -0.0068,
        "",
@@ -14695,7 +15188,7 @@
       [
        "기대",
        1,
-       0.0562,
+       0.0567,
        0,
        -0.0076,
        "",
@@ -14713,7 +15206,7 @@
       [
        "급등",
        1,
-       0.0494,
+       0.0456,
        0,
        -0.006,
        "",
@@ -14722,7 +15215,7 @@
       [
        "바이오",
        1,
-       0.0679,
+       0.0667,
        0,
        -0.0134,
        "",
@@ -14731,7 +15224,7 @@
       [
        "이노메트리",
        1,
-       0.0715,
+       0.07,
        0,
        0.0187,
        "",
@@ -14740,7 +15233,7 @@
       [
        "각형",
        1,
-       0.0588,
+       0.0584,
        0,
        0.0059,
        "",
@@ -14749,7 +15242,7 @@
       [
        "검사",
        1,
-       0.053,
+       0.0493,
        0,
        -0.0143,
        "",
@@ -14758,7 +15251,7 @@
       [
        "장비",
        1,
-       0.0607,
+       0.0546,
        1,
        0.0373,
        "",
@@ -14767,7 +15260,7 @@
       [
        "증가",
        1,
-       0.0456,
+       0.0444,
        0,
        -0.0058,
        "",
@@ -14776,7 +15269,7 @@
       [
        "덕분",
        1,
-       0.0438,
+       0.0456,
        0,
        -0.0135,
        "",
@@ -14785,7 +15278,7 @@
       [
        "공장",
        1,
-       0.0584,
+       0.0553,
        0,
        0.0056,
        "",
@@ -14794,7 +15287,7 @@
       [
        "풀가동",
        1,
-       0.0647,
+       0.062,
        0,
        0.0029,
        "",
@@ -14803,7 +15296,7 @@
       [
        "소재",
        1,
-       0.0626,
+       0.0623,
        3,
        0.0864,
        "",
@@ -14812,7 +15305,7 @@
       [
        "품질경영",
        1,
-       0.0661,
+       0.0626,
        0,
        -0.0147,
        "",
@@ -14821,7 +15314,7 @@
       [
        "성과",
        1,
-       0.0588,
+       0.0569,
        1,
        0.0224,
        "",
@@ -14830,7 +15323,7 @@
       [
        "롯데에너지머티",
        1,
-       0.0693,
+       0.0683,
        0,
        0.0168,
        "",
@@ -14839,7 +15332,7 @@
       [
        "우수기업",
        1,
-       0.0611,
+       0.0604,
        0,
        -0.0088,
        "",
@@ -14848,7 +15341,7 @@
       [
        "continued",
        1,
-       0.0508,
+       0.0483,
        0,
        0.0099,
        "",
@@ -14857,7 +15350,7 @@
       [
        "operating",
        1,
-       0.0624,
+       0.0608,
        0,
        0.0053,
        "",
@@ -14866,7 +15359,7 @@
       [
        "losses",
        1,
-       0.0488,
+       0.0429,
        0,
        -0.0192,
        "",
@@ -14875,7 +15368,7 @@
       [
        "narada",
        1,
-       0.052,
+       0.0499,
        0,
        0.0128,
        "",
@@ -14884,7 +15377,7 @@
       [
        "oem",
        1,
-       0.0599,
+       0.0576,
        0,
        -0.0019,
        "",
@@ -14893,7 +15386,7 @@
       [
        "falls",
        1,
-       0.0475,
+       0.0468,
        0,
        0.0093,
        "",
@@ -14902,7 +15395,7 @@
       [
        "lowest",
        1,
-       0.0616,
+       0.0629,
        0,
        0.0085,
        "",
@@ -14911,7 +15404,7 @@
       [
        "bankability",
        1,
-       0.0628,
+       0.0633,
        0,
        0.0224,
        "",
@@ -14920,7 +15413,7 @@
       [
        "rating",
        1,
-       0.0595,
+       0.0574,
        0,
        -0.0005,
        "",
@@ -14929,7 +15422,7 @@
       [
        "industry",
        1,
-       0.0824,
+       0.0786,
        1,
        0.0384,
        "",
@@ -14938,7 +15431,7 @@
       [
        "buzz",
        1,
-       0.0524,
+       0.049,
        0,
        -0.0129,
        "",
@@ -14947,7 +15440,7 @@
       [
        "tests",
        1,
-       0.0545,
+       0.0507,
        1,
        0.0313,
        "",
@@ -14956,7 +15449,7 @@
       [
        "questioned",
        1,
-       0.0708,
+       0.0674,
        0,
        0.0156,
        "",
@@ -14965,7 +15458,7 @@
       [
        "hugs",
        1,
-       0.073,
+       0.0718,
        0,
        0.0117,
        "",
@@ -14974,7 +15467,7 @@
       [
        "re",
        1,
-       0.0759,
+       0.0737,
        4,
        0.1041,
        "",
@@ -14983,7 +15476,7 @@
       [
        "ipp",
        1,
-       0.0484,
+       0.0477,
        0,
        0.0109,
        "",
@@ -14992,7 +15485,7 @@
       [
        "exit",
        1,
-       0.0483,
+       0.0476,
        0,
        -0.0075,
        "",
@@ -15001,7 +15494,7 @@
       [
        "crisis",
        1,
-       0.0715,
+       0.0677,
        0,
        0.0152,
        "",
@@ -15010,7 +15503,7 @@
       [
        "europe",
        1,
-       0.0606,
+       0.0584,
        0,
        -0.0172,
        "",
@@ -15019,7 +15512,7 @@
       [
        "race",
        1,
-       0.0474,
+       0.044,
        0,
        -0.0031,
        "",
@@ -15028,7 +15521,7 @@
       [
        "loss",
        1,
-       0.0695,
+       0.0674,
        0,
        -0.0122,
        "",
@@ -15037,7 +15530,7 @@
       [
        "spacex",
        1,
-       0.0586,
+       0.0563,
        0,
        -0.0042,
        "",
@@ -15046,7 +15539,7 @@
       [
        "installs",
        1,
-       0.0619,
+       0.0592,
        0,
        -0.0045,
        "",
@@ -15055,7 +15548,7 @@
       [
        "worth",
        1,
-       0.0583,
+       0.0586,
        0,
        0.0008,
        "",
@@ -15064,7 +15557,7 @@
       [
        "megapack",
        1,
-       0.0603,
+       0.0573,
        0,
        -0.001,
        "",
@@ -15073,7 +15566,7 @@
       [
        "starbase",
        1,
-       0.0652,
+       0.06,
        0,
        -0.0075,
        "",
@@ -15082,7 +15575,7 @@
       [
        "center",
        1,
-       0.0581,
+       0.0567,
        1,
        0.0251,
        "",
@@ -15091,7 +15584,7 @@
       [
        "texas",
        1,
-       0.0446,
+       0.0452,
        0,
        0.0011,
        "",
@@ -15100,7 +15593,7 @@
       [
        "world",
        1,
-       0.0648,
+       0.0635,
        0,
        -0.0029,
        "",
@@ -15109,7 +15602,7 @@
       [
        "electric",
        1,
-       0.0543,
+       0.0519,
        1,
        0.0151,
        "",
@@ -15118,7 +15611,7 @@
       [
        "bulk",
        1,
-       0.0634,
+       0.0621,
        0,
        0.0024,
        "",
@@ -15127,7 +15620,7 @@
       [
        "cargo",
        1,
-       0.05,
+       0.0513,
        0,
        0.0046,
        "",
@@ -15136,7 +15629,7 @@
       [
        "shop",
        1,
-       0.0658,
+       0.065,
        0,
        0.0097,
        "",
@@ -15145,7 +15638,7 @@
       [
        "packs",
        1,
-       0.0629,
+       0.0602,
        1,
        0.0545,
        "",
@@ -15154,7 +15647,7 @@
       [
        "massive",
        1,
-       0.0482,
+       0.0472,
        0,
        -0.0244,
        "",
@@ -15163,7 +15656,7 @@
       [
        "볼보",
        1,
-       0.0702,
+       0.0667,
        0,
        -0.0018,
        "",
@@ -15172,7 +15665,7 @@
       [
        "es",
        1,
-       0.0471,
+       0.0456,
        0,
        0.0038,
        "",
@@ -15181,7 +15674,7 @@
       [
        "주행",
        1,
-       0.0575,
+       0.0537,
        0,
        0.0156,
        "",
@@ -15190,7 +15683,7 @@
       [
        "카미경",
        1,
-       0.0449,
+       0.0469,
        0,
        0.0013,
        "",
@@ -15199,7 +15692,7 @@
       [
        "sponsored",
        1,
-       0.052,
+       0.0487,
        0,
        0.0084,
        "",
@@ -15208,7 +15701,7 @@
       [
        "fail",
        1,
-       0.0542,
+       0.0533,
        0,
        -0.0032,
        "",
@@ -15217,7 +15710,7 @@
       [
        "centers",
        1,
-       0.0481,
+       0.0461,
        0,
        0.0053,
        "",
@@ -15226,7 +15719,7 @@
       [
        "contain",
        1,
-       0.0559,
+       0.0499,
        0,
        -0.0025,
        "",
@@ -15235,7 +15728,7 @@
       [
        "fire",
        1,
-       0.0648,
+       0.0649,
        0,
        0.0029,
        "",
@@ -15244,7 +15737,7 @@
       [
        "sold",
        1,
-       0.0613,
+       0.0591,
        0,
        -0.0062,
        "",
@@ -15253,7 +15746,7 @@
       [
        "powerwall",
        1,
-       0.0439,
+       0.0404,
        1,
        0.0104,
        "",
@@ -15262,7 +15755,7 @@
       [
        "alternatives",
        1,
-       0.0545,
+       0.0539,
        0,
        0.0136,
        "",
@@ -15271,7 +15764,7 @@
       [
        "카이스트",
        1,
-       0.0644,
+       0.0654,
        0,
        0.0023,
        "",
@@ -15280,7 +15773,7 @@
       [
        "칼텍",
        1,
-       0.0524,
+       0.0541,
        0,
        -0.01,
        "",
@@ -15289,7 +15782,7 @@
       [
        "욕창",
        1,
-       0.0691,
+       0.0715,
        0,
        0.0167,
        "",
@@ -15298,7 +15791,7 @@
       [
        "위험",
        1,
-       0.0584,
+       0.0546,
        1,
        0.0217,
        "",
@@ -15307,7 +15800,7 @@
       [
        "측정",
        1,
-       0.0584,
+       0.057,
        0,
        0.0132,
        "",
@@ -15316,7 +15809,7 @@
       [
        "피부",
        1,
-       0.0573,
+       0.0517,
        0,
        0.0002,
        "",
@@ -15325,7 +15818,7 @@
       [
        "패치",
        1,
-       0.0652,
+       0.0634,
        0,
        -0.0006,
        "",
@@ -15334,7 +15827,7 @@
       [
        "작동",
        1,
-       0.0705,
+       0.0687,
        0,
        0.0074,
        "",
@@ -15343,7 +15836,7 @@
       [
        "업계",
        1,
-       0.0686,
+       0.0682,
        0,
        -0.0141,
        "",
@@ -15352,7 +15845,7 @@
       [
        "고체",
        1,
-       0.0444,
+       0.0433,
        1,
        0.02,
        "",
@@ -15361,7 +15854,7 @@
       [
        "무대",
        1,
-       0.0673,
+       0.0662,
        0,
        -0.0033,
        "",
@@ -15370,7 +15863,7 @@
       [
        "낙점",
        1,
-       0.0393,
+       0.0411,
        0,
        0.0032,
        "",
@@ -15379,7 +15872,7 @@
       [
        "상용",
        1,
-       0.0739,
+       0.074,
        0,
        0.0247,
        "",
@@ -15388,7 +15881,7 @@
       [
        "시동",
        1,
-       0.0788,
+       0.0749,
        0,
        0.003,
        "",
@@ -15397,7 +15890,7 @@
       [
        "폭스바겐",
        1,
-       0.0587,
+       0.0561,
        0,
        -0.0077,
        "",
@@ -15406,7 +15899,7 @@
       [
        "유럽",
        1,
-       0.0687,
+       0.0667,
        1,
        0.0416,
        "",
@@ -15415,7 +15908,7 @@
       [
        "질주",
        1,
-       0.0763,
+       0.0766,
        0,
        -0.0109,
        "",
@@ -15424,7 +15917,7 @@
       [
        "sk",
        1,
-       0.0535,
+       0.0536,
        0,
        -0.0037,
        "",
@@ -15433,7 +15926,7 @@
       [
        "미소",
        1,
-       0.0525,
+       0.0515,
        0,
        -0.0017,
        "",
@@ -15442,7 +15935,7 @@
       [
        "추가",
        1,
-       0.0583,
+       0.0543,
        0,
        -0.0034,
        "",
@@ -15451,7 +15944,7 @@
       [
        "성공",
        1,
-       0.0613,
+       0.057,
        0,
        -0.01,
        "",
@@ -15460,7 +15953,7 @@
       [
        "피엔티",
        1,
-       0.0673,
+       0.0678,
        0,
        0.0191,
        "",
@@ -15469,7 +15962,7 @@
       [
        "기반",
        1,
-       0.0484,
+       0.0462,
        0,
        -0.0034,
        "",
@@ -15478,7 +15971,7 @@
       [
        "전극",
        1,
-       0.0535,
+       0.0531,
        0,
        0.0161,
        "",
@@ -15487,7 +15980,7 @@
       [
        "자율제조",
        1,
-       0.0378,
+       0.0385,
        0,
        -0.0117,
        "",
@@ -15496,7 +15989,7 @@
       [
        "시스템",
        1,
-       0.0507,
+       0.0503,
        0,
        0.011,
        "",
@@ -15505,7 +15998,7 @@
       [
        "제국",
        1,
-       0.0574,
+       0.0566,
        0,
        -0.0111,
        "",
@@ -15514,7 +16007,7 @@
       [
        "제조",
        1,
-       0.0731,
+       0.072,
        0,
        0.0075,
        "",
@@ -15523,7 +16016,7 @@
       [
        "기지",
        1,
-       0.0326,
+       0.0343,
        0,
        -0.0038,
        "",
@@ -15532,7 +16025,7 @@
       [
        "구축",
        1,
-       0.0626,
+       0.0605,
        0,
        -0.0009,
        "",
@@ -15541,7 +16034,7 @@
       [
        "spain",
        1,
-       0.0483,
+       0.0469,
        0,
        0.0075,
        "",
@@ -15550,7 +16043,7 @@
       [
        "solar",
        1,
-       0.0777,
+       0.0741,
        2,
        0.054,
        "",
@@ -15559,7 +16052,7 @@
       [
        "plant",
        1,
-       0.0556,
+       0.0529,
        0,
        0.0017,
        "",
@@ -15568,7 +16061,7 @@
       [
        "kwh",
        1,
-       0.0744,
+       0.073,
        2,
        0.0533,
        "",
@@ -15577,7 +16070,7 @@
       [
        "mile",
        1,
-       0.0647,
+       0.0621,
        0,
        0.0034,
        "",
@@ -15586,7 +16079,7 @@
       [
        "range",
        1,
-       0.0432,
+       0.0435,
        0,
        -0.0038,
        "",
@@ -15595,7 +16088,7 @@
       [
        "order",
        1,
-       0.0482,
+       0.0445,
        0,
        -0.0061,
        "",
@@ -15604,7 +16097,7 @@
       [
        "scania",
        1,
-       0.0656,
+       0.0634,
        0,
        -0.0018,
        "",
@@ -15613,7 +16106,7 @@
       [
        "rolls",
        1,
-       0.053,
+       0.0529,
        0,
        0.0062,
        "",
@@ -15622,7 +16115,7 @@
       [
        "휴머노이드",
        1,
-       0.0492,
+       0.0462,
        0,
        -0.0068,
        "",
@@ -15631,25 +16124,16 @@
       [
        "ID테크엑스",
        1,
-       0.0556,
+       0.0544,
        0,
        -0.0058,
        "",
        ""
       ],
       [
-       "gwh",
-       1,
-       0.0628,
-       6,
-       0.1499,
-       "",
-       ""
-      ],
-      [
        "보령",
        1,
-       0.0388,
+       0.0391,
        0,
        0.0087,
        "",
@@ -15658,7 +16142,7 @@
       [
        "한국자동차연구원",
        1,
-       0.0568,
+       0.0555,
        0,
        0.0134,
        "",
@@ -15667,7 +16151,7 @@
       [
        "시험",
        1,
-       0.0314,
+       0.0286,
        0,
        -0.0271,
        "",
@@ -15676,9 +16160,72 @@
       [
        "진화",
        1,
-       0.0562,
+       0.0538,
        0,
        -0.0029,
+       "",
+       ""
+      ],
+      [
+       "australian",
+       1,
+       0.0411,
+       1,
+       0.0179,
+       "",
+       ""
+      ],
+      [
+       "market",
+       1,
+       0.0514,
+       0,
+       0.0063,
+       "",
+       ""
+      ],
+      [
+       "operator",
+       1,
+       0.0371,
+       0,
+       -0.0134,
+       "",
+       ""
+      ],
+      [
+       "close",
+       1,
+       0.0501,
+       1,
+       0.0315,
+       "",
+       ""
+      ],
+      [
+       "snowy",
+       1,
+       0.0674,
+       0,
+       0.0007,
+       "",
+       ""
+      ],
+      [
+       "reliability",
+       1,
+       0.0683,
+       0,
+       -0.0071,
+       "",
+       ""
+      ],
+      [
+       "gaps",
+       1,
+       0.0395,
+       0,
+       -0.0102,
        "",
        ""
       ]
@@ -15697,8 +16244,8 @@
    ],
    "check": {
     "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
-    "count_answer": 213,
-    "hdc_answer": 212,
+    "count_answer": 220,
+    "hdc_answer": 219,
     "agree": false
    },
    "source": {
@@ -15727,12 +16274,12 @@
     {
      "type": "value",
      "name": "HDC 코사인",
-     "value": 0.3002
+     "value": 0.3381
     },
     {
      "type": "value",
      "name": "단어 횟수(BoW) 코사인",
-     "value": 0.2957
+     "value": 0.3341
     }
    ],
    "check": null,
@@ -15758,7 +16305,7 @@
     {
      "type": "value",
      "name": "최근 7일 제목",
-     "value": 14
+     "value": 16
     },
     {
      "type": "value",
@@ -15968,6 +16515,39 @@
         "cap",
         "floor"
        ]
+      ],
+      [
+       "Energy-Storage.news",
+       "Australian Energy Market Operator says 10.4GWh of battery energy storage would close Snowy 2.0 reliability gaps",
+       [
+        "배터리",
+        "australian",
+        "energy",
+        "market",
+        "operator",
+        "gwh",
+        "close",
+        "snowy",
+        "reliability",
+        "gaps"
+       ]
+      ],
+      [
+       "Energy-Storage.news",
+       "Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia",
+       [
+        "fluence",
+        "retrofit",
+        "mwh",
+        "ac",
+        "coupled",
+        "victoria",
+        "glenrowan",
+        "solar",
+        "pv",
+        "plant",
+        "australia"
+       ]
       ]
      ]
     }
@@ -16024,7 +16604,7 @@
     {
      "type": "value",
      "name": "최근 7일 더한 조합 수",
-     "value": 111
+     "value": 132
     },
     {
      "type": "value",
@@ -16080,8 +16660,8 @@
      "rows": [
       [
        "energy",
-       6,
-       0.4757,
+       7,
+       0.4759,
        16,
        0.3174,
        "",
@@ -16089,8 +16669,8 @@
       ],
       [
        "gwh",
-       4,
-       0.3215,
+       5,
+       0.3392,
        11,
        0.2269,
        "",
@@ -16098,26 +16678,17 @@
       ],
       [
        "mwh",
-       3,
-       0.2318,
+       4,
+       0.2672,
        14,
        0.2907,
        "",
        ""
       ],
       [
-       "procurement",
-       2,
-       0.1666,
-       0,
-       0.0041,
-       "새 조합",
-       "새 조합"
-      ],
-      [
        "배터리",
-       2,
-       0.1553,
+       3,
+       0.1994,
        17,
        0.3354,
        "",
@@ -16125,17 +16696,44 @@
       ],
       [
        "australia",
-       2,
-       0.1359,
+       3,
+       0.1833,
        21,
        0.4202,
        "",
        ""
       ],
       [
+       "procurement",
+       2,
+       0.147,
+       0,
+       0.0041,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "market",
+       2,
+       0.1234,
+       10,
+       0.1941,
+       "",
+       ""
+      ],
+      [
+       "solar",
+       2,
+       0.1346,
+       3,
+       0.0635,
+       "",
+       ""
+      ],
+      [
        "storage",
        2,
-       0.1355,
+       0.1105,
        3,
        0.0337,
        "",
@@ -16144,7 +16742,7 @@
       [
        "sungrid",
        1,
-       0.0764,
+       0.0701,
        0,
        -0.0021,
        "",
@@ -16153,7 +16751,7 @@
       [
        "yukon",
        1,
-       0.0861,
+       0.0763,
        0,
        0.0051,
        "",
@@ -16162,7 +16760,7 @@
       [
        "terminates",
        1,
-       0.0537,
+       0.0439,
        0,
        -0.0139,
        "",
@@ -16171,7 +16769,7 @@
       [
        "elusive",
        1,
-       0.0747,
+       0.0628,
        0,
        0.0128,
        "",
@@ -16180,7 +16778,7 @@
       [
        "contractor",
        1,
-       0.067,
+       0.0571,
        0,
        -0.0026,
        "",
@@ -16189,7 +16787,7 @@
       [
        "canada",
        1,
-       0.0759,
+       0.0623,
        1,
        0.0262,
        "",
@@ -16198,7 +16796,7 @@
       [
        "considerations",
        1,
-       0.0706,
+       0.062,
        0,
        0.0012,
        "",
@@ -16207,7 +16805,7 @@
       [
        "buying",
        1,
-       0.0845,
+       0.0727,
        0,
        0.0011,
        "",
@@ -16216,7 +16814,7 @@
       [
        "sodium",
        1,
-       0.0751,
+       0.0666,
        2,
        0.0553,
        "",
@@ -16225,7 +16823,7 @@
       [
        "ion",
        1,
-       0.079,
+       0.0699,
        2,
        0.0437,
        "",
@@ -16234,7 +16832,7 @@
       [
        "flow",
        1,
-       0.0786,
+       0.0691,
        0,
        -0.0074,
        "",
@@ -16243,7 +16841,7 @@
       [
        "effect",
        1,
-       0.0684,
+       0.06,
        0,
        -0.0117,
        "",
@@ -16252,7 +16850,7 @@
       [
        "data",
        1,
-       0.083,
+       0.0656,
        5,
        0.0874,
        "",
@@ -16261,7 +16859,7 @@
       [
        "centre",
        1,
-       0.0876,
+       0.0764,
        2,
        0.054,
        "",
@@ -16270,7 +16868,7 @@
       [
        "demand",
        1,
-       0.0747,
+       0.0635,
        0,
        -0.0015,
        "",
@@ -16279,7 +16877,7 @@
       [
        "equipment",
        1,
-       0.0725,
+       0.0579,
        0,
        -0.0058,
        "",
@@ -16288,7 +16886,7 @@
       [
        "supply",
        1,
-       0.086,
+       0.0735,
        1,
        0.0184,
        "",
@@ -16297,7 +16895,7 @@
       [
        "eku",
        1,
-       0.0866,
+       0.0731,
        1,
        0.0424,
        "",
@@ -16306,7 +16904,7 @@
       [
        "vault",
        1,
-       0.0831,
+       0.0657,
        0,
        -0.0008,
        "",
@@ -16315,7 +16913,7 @@
       [
        "backlog",
        1,
-       0.0671,
+       0.0561,
        0,
        -0.0073,
        "",
@@ -16324,7 +16922,7 @@
       [
        "closes",
        1,
-       0.0703,
+       0.0559,
        0,
        -0.008,
        "",
@@ -16333,7 +16931,7 @@
       [
        "financing",
        1,
-       0.0765,
+       0.0728,
        1,
        0.0313,
        "",
@@ -16342,7 +16940,7 @@
       [
        "mw",
        1,
-       0.0768,
+       0.063,
        3,
        0.0617,
        "",
@@ -16351,7 +16949,7 @@
       [
        "texas",
        1,
-       0.0782,
+       0.0663,
        1,
        0.0269,
        "",
@@ -16360,7 +16958,7 @@
       [
        "actuate",
        1,
-       0.0714,
+       0.0599,
        0,
        0.0006,
        "",
@@ -16369,7 +16967,7 @@
       [
        "orders",
        1,
-       0.0595,
+       0.0517,
        1,
        0.0128,
        "",
@@ -16378,7 +16976,7 @@
       [
        "sungrow",
        1,
-       0.0801,
+       0.0647,
        1,
        0.0147,
        "",
@@ -16387,7 +16985,7 @@
       [
        "pipeline",
        1,
-       0.0791,
+       0.0694,
        1,
        0.0233,
        "",
@@ -16396,7 +16994,7 @@
       [
        "spain",
        1,
-       0.0613,
+       0.0529,
        0,
        -0.0048,
        "",
@@ -16405,7 +17003,7 @@
       [
        "christmas",
        1,
-       0.0694,
+       0.0614,
        0,
        0.0067,
        "",
@@ -16414,7 +17012,7 @@
       [
        "present",
        1,
-       0.0782,
+       0.0686,
        0,
        -0.0147,
        "",
@@ -16423,7 +17021,7 @@
       [
        "european",
        1,
-       0.0766,
+       0.0609,
        2,
        0.0423,
        "",
@@ -16432,7 +17030,7 @@
       [
        "delivery",
        1,
-       0.0745,
+       0.062,
        1,
        0.036,
        "",
@@ -16441,7 +17039,7 @@
       [
        "units",
        1,
-       0.0867,
+       0.0788,
        3,
        0.0686,
        "",
@@ -16450,7 +17048,7 @@
       [
        "zelestra",
        1,
-       0.0707,
+       0.0611,
        0,
        -0.0053,
        "",
@@ -16459,7 +17057,7 @@
       [
        "statkraft",
        1,
-       0.0775,
+       0.0652,
        1,
        0.0327,
        "",
@@ -16468,7 +17066,7 @@
       [
        "agree",
        1,
-       0.0844,
+       0.0711,
        0,
        0.0007,
        "",
@@ -16477,7 +17075,7 @@
       [
        "italy",
        1,
-       0.0782,
+       0.0659,
        2,
        0.0358,
        "",
@@ -16486,7 +17084,7 @@
       [
        "toll",
        1,
-       0.0745,
+       0.0659,
        1,
        0.0208,
        "",
@@ -16495,25 +17093,16 @@
       [
        "bilateral",
        1,
-       0.0732,
+       0.0591,
        0,
        -0.0184,
        "",
        ""
       ],
       [
-       "market",
-       1,
-       0.0654,
-       10,
-       0.1941,
-       "",
-       ""
-      ],
-      [
        "develops",
        1,
-       0.0646,
+       0.0529,
        0,
        -0.0045,
        "",
@@ -16522,7 +17111,7 @@
       [
        "parallel",
        1,
-       0.0894,
+       0.0762,
        0,
        0.0021,
        "",
@@ -16531,7 +17120,7 @@
       [
        "macse",
        1,
-       0.0748,
+       0.0677,
        0,
        -0.0153,
        "",
@@ -16540,7 +17129,7 @@
       [
        "industry",
        1,
-       0.0819,
+       0.0684,
        7,
        0.1535,
        "",
@@ -16549,7 +17138,7 @@
       [
        "buzz",
        1,
-       0.0715,
+       0.0576,
        4,
        0.0709,
        "",
@@ -16558,7 +17147,7 @@
       [
        "tests",
        1,
-       0.0801,
+       0.0697,
        1,
        0.0168,
        "",
@@ -16567,7 +17156,7 @@
       [
        "questioned",
        1,
-       0.0684,
+       0.059,
        0,
        -0.0042,
        "",
@@ -16576,7 +17165,7 @@
       [
        "hugs",
        1,
-       0.0853,
+       0.0775,
        0,
        0.0074,
        "",
@@ -16585,7 +17174,7 @@
       [
        "re",
        1,
-       0.0812,
+       0.0704,
        3,
        0.0594,
        "",
@@ -16594,7 +17183,7 @@
       [
        "ipp",
        1,
-       0.0629,
+       0.0552,
        0,
        -0.0048,
        "",
@@ -16603,7 +17192,7 @@
       [
        "exit",
        1,
-       0.0872,
+       0.0792,
        0,
        0.0074,
        "",
@@ -16612,7 +17201,7 @@
       [
        "crisis",
        1,
-       0.0822,
+       0.0708,
        0,
        0.0073,
        "",
@@ -16621,7 +17210,7 @@
       [
        "europe",
        1,
-       0.0754,
+       0.0625,
        5,
        0.0951,
        "",
@@ -16630,7 +17219,7 @@
       [
        "race",
        1,
-       0.0775,
+       0.066,
        1,
        0.02,
        "",
@@ -16639,7 +17228,7 @@
       [
        "loss",
        1,
-       0.09,
+       0.0799,
        1,
        0.0211,
        "",
@@ -16648,7 +17237,7 @@
       [
        "powerful",
        1,
-       0.0861,
+       0.0764,
        0,
        0.0053,
        "",
@@ -16657,7 +17246,7 @@
       [
        "alpiq",
        1,
-       0.0649,
+       0.0542,
        0,
        -0.0018,
        "",
@@ -16666,7 +17255,7 @@
       [
        "approval",
        1,
-       0.0924,
+       0.0829,
        0,
        0.0137,
        "",
@@ -16675,25 +17264,16 @@
       [
        "switzerland",
        1,
-       0.0858,
+       0.0819,
        0,
        0.0192,
        "",
        ""
       ],
       [
-       "solar",
-       1,
-       0.0819,
-       3,
-       0.0635,
-       "",
-       ""
-      ],
-      [
        "belong",
        1,
-       0.0764,
+       0.0583,
        0,
        -0.0208,
        "",
@@ -16702,7 +17282,7 @@
       [
        "together",
        1,
-       0.0815,
+       0.0721,
        0,
        -0.0034,
        "",
@@ -16711,7 +17291,7 @@
       [
        "blue",
        1,
-       0.0812,
+       0.0706,
        2,
        0.0508,
        "",
@@ -16720,7 +17300,7 @@
       [
        "elephant",
        1,
-       0.0604,
+       0.0528,
        0,
        -0.0205,
        "",
@@ -16729,7 +17309,7 @@
       [
        "buys",
        1,
-       0.0785,
+       0.0645,
        2,
        0.0357,
        "",
@@ -16738,7 +17318,7 @@
       [
        "dutch",
        1,
-       0.0734,
+       0.0634,
        2,
        0.0256,
        "",
@@ -16747,7 +17327,7 @@
       [
        "tpsolar",
        1,
-       0.0665,
+       0.054,
        0,
        -0.0069,
        "",
@@ -16756,7 +17336,7 @@
       [
        "wave",
        1,
-       0.0534,
+       0.0478,
        2,
        0.0344,
        "",
@@ -16765,7 +17345,7 @@
       [
        "breach",
        1,
-       0.0871,
+       0.0757,
        0,
        -0.0108,
        "",
@@ -16774,7 +17354,7 @@
       [
        "deployments",
        1,
-       0.059,
+       0.0513,
        2,
        0.0322,
        "",
@@ -16783,7 +17363,7 @@
       [
        "states",
        1,
-       0.085,
+       0.0698,
        0,
        0.0174,
        "",
@@ -16792,7 +17372,7 @@
       [
        "kerang",
        1,
-       0.0764,
+       0.0632,
        0,
        -0.0042,
        "",
@@ -16801,7 +17381,7 @@
       [
        "backed",
        1,
-       0.0806,
+       0.0715,
        0,
        -0.001,
        "",
@@ -16810,7 +17390,7 @@
       [
        "epbc",
        1,
-       0.0682,
+       0.0605,
        5,
        0.0989,
        "",
@@ -16819,7 +17399,7 @@
       [
        "act",
        1,
-       0.0739,
+       0.0624,
        6,
        0.1221,
        "",
@@ -16828,7 +17408,7 @@
       [
        "referrals",
        1,
-       0.0825,
+       0.0727,
        0,
        0.0053,
        "",
@@ -16837,7 +17417,7 @@
       [
        "maharashtra",
        1,
-       0.0941,
+       0.0857,
        0,
        0.0185,
        "",
@@ -16846,7 +17426,7 @@
       [
        "approves",
        1,
-       0.0828,
+       0.0659,
        1,
        0.0218,
        "",
@@ -16855,7 +17435,7 @@
       [
        "tariffs",
        1,
-       0.0862,
+       0.0742,
        0,
        -0.0092,
        "",
@@ -16864,7 +17444,7 @@
       [
        "gw",
        1,
-       0.0775,
+       0.0654,
        4,
        0.0845,
        "",
@@ -16873,7 +17453,7 @@
       [
        "fast",
        1,
-       0.066,
+       0.0639,
        0,
        0.01,
        "",
@@ -16882,7 +17462,7 @@
       [
        "landmark",
        1,
-       0.0648,
+       0.056,
        0,
        -0.0119,
        "",
@@ -16891,7 +17471,7 @@
       [
        "scheme",
        1,
-       0.0869,
+       0.0745,
        0,
        0.0054,
        "",
@@ -16900,7 +17480,7 @@
       [
        "uk",
        1,
-       0.0696,
+       0.0546,
        3,
        0.0606,
        "",
@@ -16909,7 +17489,7 @@
       [
        "firms",
        1,
-       0.0716,
+       0.0619,
        0,
        0.0017,
        "",
@@ -16918,7 +17498,7 @@
       [
        "debate",
        1,
-       0.0793,
+       0.0677,
        0,
        -0.0177,
        "",
@@ -16927,7 +17507,7 @@
       [
        "ldes",
        1,
-       0.0756,
+       0.0688,
        0,
        0.0233,
        "",
@@ -16936,7 +17516,7 @@
       [
        "cap",
        1,
-       0.0704,
+       0.0609,
        0,
        -0.0015,
        "",
@@ -16945,9 +17525,135 @@
       [
        "floor",
        1,
-       0.0835,
+       0.0787,
        1,
        0.0346,
+       "",
+       ""
+      ],
+      [
+       "australian",
+       1,
+       0.0581,
+       0,
+       -0.0089,
+       "",
+       ""
+      ],
+      [
+       "operator",
+       1,
+       0.0597,
+       0,
+       -0.0069,
+       "",
+       ""
+      ],
+      [
+       "close",
+       1,
+       0.0589,
+       1,
+       0.0153,
+       "",
+       ""
+      ],
+      [
+       "snowy",
+       1,
+       0.0723,
+       0,
+       -0.0018,
+       "",
+       ""
+      ],
+      [
+       "reliability",
+       1,
+       0.0869,
+       0,
+       0.0242,
+       "",
+       ""
+      ],
+      [
+       "gaps",
+       1,
+       0.0558,
+       0,
+       -0.0146,
+       "",
+       ""
+      ],
+      [
+       "fluence",
+       1,
+       0.0697,
+       0,
+       -0.0003,
+       "",
+       ""
+      ],
+      [
+       "retrofit",
+       1,
+       0.0779,
+       0,
+       0.0021,
+       "",
+       ""
+      ],
+      [
+       "ac",
+       1,
+       0.0699,
+       0,
+       -0.0074,
+       "",
+       ""
+      ],
+      [
+       "coupled",
+       1,
+       0.064,
+       0,
+       -0.0109,
+       "",
+       ""
+      ],
+      [
+       "victoria",
+       1,
+       0.0704,
+       3,
+       0.0568,
+       "",
+       ""
+      ],
+      [
+       "glenrowan",
+       1,
+       0.0649,
+       1,
+       0.0116,
+       "",
+       ""
+      ],
+      [
+       "pv",
+       1,
+       0.0787,
+       0,
+       -0.0008,
+       "",
+       ""
+      ],
+      [
+       "plant",
+       1,
+       0.0553,
+       0,
+       -0.0063,
        "",
        ""
       ]
@@ -16966,8 +17672,8 @@
    ],
    "check": {
     "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
-    "count_answer": 97,
-    "hdc_answer": 97,
+    "count_answer": 111,
+    "hdc_answer": 111,
     "agree": true
    },
    "source": {
@@ -16996,12 +17702,12 @@
     {
      "type": "value",
      "name": "HDC 코사인",
-     "value": 0.5609
+     "value": 0.6089
     },
     {
      "type": "value",
      "name": "단어 횟수(BoW) 코사인",
-     "value": 0.5625
+     "value": 0.6135
     }
    ],
    "check": null,
@@ -17046,26 +17752,26 @@
       ],
       [
        "AI 인프라",
-       17,
+       18,
        16,
-       12,
-       0.179,
+       14,
+       0.196,
        "예열 중"
       ],
       [
        "로봇",
-       184,
+       198,
        324,
-       106,
-       0.753,
+       122,
+       0.755,
        ""
       ],
       [
        "휴머노이드",
-       43,
+       45,
        58,
        19,
-       0.791,
+       0.8,
        ""
       ],
       [
@@ -17086,18 +17792,18 @@
       ],
       [
        "배터리",
-       37,
+       38,
        99,
        12,
-       0.3,
+       0.338,
        ""
       ],
       [
        "BESS",
-       14,
+       16,
        78,
        1,
-       0.561,
+       0.609,
        ""
       ]
      ]
@@ -17126,7 +17832,6 @@
    "아이뉴스24": 50,
    "테크엠": 50,
    "조선비즈": 100,
-   "서울경제": 50,
    "The Robot Report": 15,
    "IEEE Spectrum": 30,
    "TechCrunch": 20,
@@ -17135,7 +17840,13 @@
    "Electrek": 150,
    "DCD": 20
   },
-  "failures": [],
+  "failures": [
+   {
+    "at": "2026-12-01T12:20:14+09:00",
+    "what": "RSS 수집",
+    "detail": "서울경제 https://www.sedaily.com/rss/newsall: HTTPError: HTTP Error 403: Forbidden"
+   }
+  ],
   "notes": []
  }
 }
