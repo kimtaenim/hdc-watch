@@ -5634,5 +5634,17 @@
   "failures": [],
   "trace": "data/trend/traces/trend-20261203.json",
   "note": "새 제목 599개"
+ },
+ {
+  "at": "2026-12-03T12:35:00+09:00",
+  "kind": "volume.live",
+  "subject": "045510.KQ",
+  "fetched": {
+   "오늘 5분봉": 27
+  },
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/live-20261203-123500.json",
+  "delay_min": 0,
+  "note": null
  }
 ]
