@@ -1,0 +1,418 @@
+{
+ "format": "hdc-watch-trace/1",
+ "kind": "volume.close",
+ "subject": {
+  "type": "stock",
+  "id": "045510.KQ",
+  "code": "045510",
+  "name": "정원엔시스"
+ },
+ "started_at": "2026-12-03T15:35:03+09:00",
+ "finished_at": "2026-12-03T15:35:03+09:00",
+ "params": {
+  "D": 10000,
+  "as_of": "2026-12-03T15:35+09:00",
+  "simulated": false,
+  "catchup": false
+ },
+ "code": {
+  "commit": "a7b460d8c24ad707c110e0fe0d4bc0fbdb4de3f6",
+  "dirty": false
+ },
+ "sections": [
+  {
+   "title": "오늘 자료",
+   "text": "2026-12-03 15:35 기준",
+   "from_index": 1
+  },
+  {
+   "title": "채점",
+   "text": "",
+   "from_index": 2
+  },
+  {
+   "title": "장 마감 갱신",
+   "text": "",
+   "from_index": 3
+  }
+ ],
+ "steps": [
+  {
+   "index": 1,
+   "section": "오늘 자료",
+   "name": "오늘 5분봉을 30분 칸으로",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "끝난 30분 칸은 '확정', 지금 진행 중인 칸은 '잠정'(거래량이 아직 다 안 찼다), 시작 전 칸은 '아직'. 끝났는데 5분봉이 하나도 없는 칸은 '자료 없음'으로 두고 채점과 갱신에서 뺀다."
+    },
+    {
+     "kind": "설계 선택",
+     "text": "평소 거래량(중앙값)과 단계 경계는 학습 때 값을 그대로 쓴다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "오늘 봉",
+     "columns": [
+      "시간",
+      "거래량",
+      "5분봉 수",
+      "상태",
+      "배율",
+      "단계"
+     ],
+     "rows": [
+      [
+       "09:00",
+       581,
+       4,
+       "확정",
+       0.14,
+       3
+      ],
+      [
+       "09:30",
+       455,
+       3,
+       "확정",
+       0.17,
+       3
+      ],
+      [
+       "10:00",
+       635,
+       5,
+       "확정",
+       0.26,
+       4
+      ],
+      [
+       "10:30",
+       5352,
+       6,
+       "확정",
+       5.86,
+       8
+      ],
+      [
+       "11:00",
+       50,
+       3,
+       "확정",
+       0.03,
+       1
+      ],
+      [
+       "11:30",
+       1308,
+       4,
+       "확정",
+       0.79,
+       5
+      ],
+      [
+       "12:00",
+       599,
+       4,
+       "확정",
+       0.39,
+       4
+      ],
+      [
+       "12:30",
+       6255,
+       3,
+       "확정",
+       4.8,
+       8
+      ],
+      [
+       "13:00",
+       74,
+       4,
+       "확정",
+       0.05,
+       1
+      ],
+      [
+       "13:30",
+       10567,
+       4,
+       "확정",
+       5.69,
+       8
+      ],
+      [
+       "14:00",
+       250,
+       3,
+       "확정",
+       0.14,
+       3
+      ],
+      [
+       "14:30",
+       336,
+       3,
+       "확정",
+       0.05,
+       1
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "volume/data.py",
+    "line": 43,
+    "function": "slots_from_5m"
+   }
+  },
+  {
+   "index": 2,
+   "section": "채점",
+   "name": "봉 벡터를 만들어 프로토타입과 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "봉 벡터 = 요일 ⊕ 시간대 ⊕ 단계. 정수 점수(본)와 이진 점수(비교용)를 잰다. 판정 기준은 학습 때 값이다."
+    },
+    {
+     "kind": "설계 선택",
+     "text": "'잠정' 칸은 거래량이 덜 찬 상태라 단계가 낮게 나오기 쉽다. 판정을 확정으로 읽지 않는다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "오늘 점수",
+     "columns": [
+      "시간",
+      "상태",
+      "단계",
+      "정수 점수",
+      "이진 점수",
+      "판정"
+     ],
+     "rows": [
+      [
+       "09:00",
+       "확정",
+       3,
+       0.0921,
+       0.041,
+       "평소"
+      ],
+      [
+       "09:30",
+       "확정",
+       3,
+       0.1094,
+       0.0508,
+       "평소"
+      ],
+      [
+       "10:00",
+       "확정",
+       4,
+       0.1097,
+       0.0702,
+       "평소"
+      ],
+      [
+       "10:30",
+       "확정",
+       8,
+       0.1005,
+       0.0802,
+       "평소"
+      ],
+      [
+       "11:00",
+       "확정",
+       1,
+       0.0831,
+       0.0506,
+       "평소"
+      ],
+      [
+       "11:30",
+       "확정",
+       5,
+       0.1193,
+       0.077,
+       "평소"
+      ],
+      [
+       "12:00",
+       "확정",
+       4,
+       0.1132,
+       0.0578,
+       "평소"
+      ],
+      [
+       "12:30",
+       "확정",
+       8,
+       0.0766,
+       0.0244,
+       "평소"
+      ],
+      [
+       "13:00",
+       "확정",
+       1,
+       0.0924,
+       0.0584,
+       "평소"
+      ],
+      [
+       "13:30",
+       "확정",
+       8,
+       0.0837,
+       0.0108,
+       "평소"
+      ],
+      [
+       "14:00",
+       "확정",
+       3,
+       0.1213,
+       0.1162,
+       "평소"
+      ],
+      [
+       "14:30",
+       "확정",
+       1,
+       0.072,
+       0.0646,
+       "평소"
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "이상 경계",
+     "value": 0.0575
+    },
+    {
+     "type": "value",
+     "name": "주의 경계",
+     "value": 0.0718
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "volume/model.py",
+    "line": 65,
+    "function": "counter_score"
+   }
+  },
+  {
+   "index": 3,
+   "section": "장 마감 갱신",
+   "name": "오늘 봉을 정수 프로토타입에 더하기",
+   "op": "더하기",
+   "why": [
+    {
+     "kind": "수학적 사실",
+     "text": "정수 프로토타입은 봉 벡터의 +1/-1을 칸마다 더하기만 하면 갱신된다. 다시 학습하지 않는다."
+    },
+    {
+     "kind": "설계 선택",
+     "text": "평소 거래량(중앙값), 단계 경계, 판정 기준은 바꾸지 않는다. 바꾸려면 학습을 다시 돌린다."
+    }
+   ],
+   "inputs": [
+    {
+     "type": "value",
+     "name": "더하기 전 봉 수",
+     "value": 873
+    }
+   ],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "더한 봉",
+     "value": 12
+    },
+    {
+     "type": "value",
+     "name": "더한 뒤 봉 수",
+     "value": 885
+    },
+    {
+     "type": "table",
+     "name": "앞 4칸의 변화",
+     "columns": [
+      "칸",
+      "전",
+      "더한 값",
+      "후"
+     ],
+     "rows": [
+      [
+       1,
+       -1,
+       0,
+       -1
+      ],
+      [
+       2,
+       33,
+       -2,
+       31
+      ],
+      [
+       3,
+       -185,
+       -4,
+       -189
+      ],
+      [
+       4,
+       -5,
+       0,
+       -5
+      ]
+     ]
+    },
+    {
+     "type": "vector",
+     "name": "갱신된 이진 프로토타입",
+     "dim": 10000,
+     "ones": 5062,
+     "head": "0100101010111000011010100000001001001101010111100010011011111001",
+     "bits_b64": "SrhqAk1eJvkNcZY//ke6pWLoAbkpHrFot5Tc5fJjxEIxo5uUhzXs4J3JRUWFVQarScUQlevvg/4sNdZKI6sONniJCBp6osPxsXGiWG+Oe8DTeNYFW5Hv5eQcp7FLCghlmXuKTX3c7zz8WqCBYRJCd7pFfFiWCUDVdb9Z0xWAjs9VOccS0/g65e0sgQfZ7z25HzM7pkXTZoeVuC1rdjWwU6CD1jC2KT9HzR2ytpONQPmE8MshWs5aKEvO/+nUSgJtAx+fVXopFHItyxNudPEbxKADlqKUVbvkFTBk4SAYvt+v6eg36axy1qo/wYqe1dCs5QRskdWOwHIp2Wan7+4Yhb9zABBajqVWJ7Y9nMxRfvGmrxv5Ffilw3/cbUmM7ShJrGqimgwq8VyeETK8luwP9EbYdYlVPGJcP216aFRoF+nqhj1RHcYcQupupsPYLHD3lsu9b2I+ecfoQfjKqkTgjIZuZW5J9gM+YAe6fxPvPwSF79IgOElfCD8QId/ZaIW5NC15GImtkc1Ei2LiBTvX581bjTA5VYj4cB92cBX9RgZsbSCw44thuVySeEijZ6uhONy41+4GoF9TeETw+JASftp4HUdJ3TTXe9cglezyBObKjQFp73r4uBCQVKlHueOLwfzbSPVPeDZu+uvLW6zu0uWHPB4wJ+ZFUx4dWXNFtnNX4FdnaV5tnHd92t+VBYIVVl24yVtoLYAoaqVHkBHfxEnPm1KgSmlNbmu+YVlHaA1sXpNz/Z5kZ1/0++STmEQBagQfJ+nmQ48Gfcv7y2l28tvUhK2t/ipZdYVzovuS0OIEb38tsvxUw3DnCCjeG3uXg++P02cWRgiiOxWqNCYUaulx5q7pS0aSY2PoONDOeyXX2mPEKdOthZ3KnmUUQEf2VZrKtIIKlu5c07cGvuH4UlruI8sXYXbcnXRRwtCq+QscbNBgzVvpPUmTb6w8uOZ0ty01MEFGEW2GP6ahNg4NMaYNRLZOfJBIn43ebckNtmZNnBcvQuSqsqNYGnll/+hGFwA2xVircskCCWrJT0F7mGKDiLaNv8hm6xtNykGnx8fJh3ECG/3j+OtoB2Qlv+RxJ/GFhuLKTN8Jjafy8NaQaC2S31MfMroUXsdWC4xVSLKA3bzGg00ZWBdvrnqfO/ESHx9hmEZLjbCfCpyoLVZO3udu29xwoBP8zzM43B46Mi4jB+/zI6V66eYDAPL9/90pYuz+olrFcdTc/Xo5JLPUe5bPXR+JyqjW39s8jG14VnL9IN3nA3na7uerlX0oDODOe5YETuY72EKP3t2pgpoHWqMDylV0x1MY0vv4G4p9r1J6y8kCkB2HDDILvL3lK1Q9HZWovDrN0Cr30J+CMMBB2eS/MrSiRJHsD47FcjJUL3f0wmiW+0A61n1uqj2KybhojINfj6kTXakzeayxfewLJd6+CPchZ4HK6ZI5Fswu7ff3DFkS2LuMCXXt/2qq4huE2UBv9SLypIWZx2C2x1MUPF6NZJWrMIH8yUh5c35MByBBkFKT+ZXQ9fK2knl8u1N/m0ipmgD1IOpeJQmndg5xN3FL6ClTfdB+DK2y3bIGeW8wc+bUtMfZ7k9Hz4Cl93X3C6XCMpnjOnt0tzuwic7ihbsARScyQUVW7VGBlweiKDKIVJRQOttCVA8qTFUldRD+zTo="
+    }
+   ],
+   "check": {
+    "question": "후 - 전 = 더한 봉들의 ±1 합인 칸 수",
+    "count_answer": 10000,
+    "hdc_answer": 10000,
+    "agree": true
+   },
+   "source": {
+    "file": "hdc/ops.py",
+    "line": 54,
+    "function": "Memory.add"
+   }
+  }
+ ],
+ "log": {
+  "fetched": {
+   "오늘 5분봉": 46
+  },
+  "failures": [],
+  "notes": []
+ }
+}
