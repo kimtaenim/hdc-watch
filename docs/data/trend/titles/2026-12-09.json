@@ -15086,5 +15086,405 @@
 "time": "18:00",
 "source": "DCD",
 "seen_at": "2026-12-09T23:20+09:00"
+},
+{
+"title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
+"link": "https://www.hankyung.com/article/202612090409i",
+"date": "2026-12-09",
+"time": "23:59",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "[속보] 철도파업 유보…코레일 노사, 교섭서 잠정합의",
+"link": "https://www.hankyung.com/article/2026120904087",
+"date": "2026-12-09",
+"time": "23:58",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "美 금리 인상 앞두고 뉴욕증시 기술주 약세 출발…AI 투자 위축 우려 [월가 업&다운]",
+"link": "https://www.hankyung.com/article/202612090398i",
+"date": "2026-12-09",
+"time": "23:42",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
+"link": "https://www.hankyung.com/article/202612090394i",
+"date": "2026-12-09",
+"time": "23:31",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "금리 인상 앞둔 Fed…트럼프, 이메일로 인하 압박",
+"link": "https://www.hankyung.com/article/202612090391i",
+"date": "2026-12-09",
+"time": "23:19",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "조진웅이 100억?…'시그널2' 위약금에 변호사 '뜻밖의 전망'",
+"link": "https://www.hankyung.com/article/2026120903897",
+"date": "2026-12-09",
+"time": "23:14",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "李대통령 \"동의율 50%정도 되면…'공공방식 반쯤 강제' 연구\"",
+"link": "https://www.hankyung.com/article/202612090390i",
+"date": "2026-12-09",
+"time": "23:11",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "증시 운명 가를 12월 FOMC",
+"link": "https://www.hankyung.com/article/202612090383i",
+"date": "2026-12-09",
+"time": "23:10",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "\"국민 피로감 크다\"…조국혁신당 청년위, 한준호에 사퇴 촉구",
+"link": "https://www.hankyung.com/article/2026120903737",
+"date": "2026-12-09",
+"time": "22:57",
+"source": "한국경제",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "LG엔솔, 사이버 공격 나흘 만에 글로벌 전 공장 생산 재개",
+"link": "https://zdnet.co.kr/view/?no=20261209234022",
+"date": "2026-12-09",
+"time": "23:40",
+"source": "지디넷코리아",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "김진수 KISIA 회장 \"정부가 정보보호기업의 VVIP 고객이 돼달라\"",
+"link": "https://zdnet.co.kr/view/?no=20261209233908",
+"date": "2026-12-09",
+"time": "23:39",
+"source": "지디넷코리아",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "배 부총리 \"내년 세계서 가장 기민하고 강건한 보안국가를\"",
+"link": "https://zdnet.co.kr/view/?no=20261209231530",
+"date": "2026-12-09",
+"time": "23:15",
+"source": "지디넷코리아",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "사이언트 세미컨덕터스와 CG 세미, 인도산 반도체 글로벌화 추진",
+"link": "https://zdnet.co.kr/view/?no=20261209231002",
+"date": "2026-12-09",
+"time": "23:10",
+"source": "지디넷코리아",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "[부음] 양성운 한국자동차기자협회 수석부회장 조모상",
+"link": "https://zdnet.co.kr/view/?no=20261209225554",
+"date": "2026-12-09",
+"time": "22:55",
+"source": "지디넷코리아",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "로블록스, 130만 명 쓴 AI 게임 제작 도구 '빌드' 미국 출시",
+"link": "https://zdnet.co.kr/view/?no=20261209215841",
+"date": "2026-12-09",
+"time": "21:58",
+"source": "지디넷코리아",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "뉴욕타임스, 그록 학습에 기사 무단 사용했다며 스페이스X 고소",
+"link": "https://zdnet.co.kr/view/?no=20261209215753",
+"date": "2026-12-09",
+"time": "21:57",
+"source": "지디넷코리아",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "[카드뉴스] 10년 뒤 정말 돈이 필요 없어질까요",
+"link": "https://zdnet.co.kr/view/?no=20261209093120",
+"date": "2026-12-09",
+"time": "21:56",
+"source": "지디넷코리아",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "[속보]코레일-철도노조, 잠정 합의안 도출…총파업 유보",
+"link": "https://www.newsis.com/view/NISX20261209_0003902718",
+"date": "2026-12-09",
+"time": "23:57",
+"source": "뉴시스",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "EU, 中과 장기 무역전쟁 대비…'킬 스위치' 도입 추진",
+"link": "https://www.newsis.com/view/NISX20261209_0003902763",
+"date": "2026-12-09",
+"time": "23:48",
+"source": "뉴시스",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "[속보] 뉴욕증시, 연준 금리 결정 앞두고 일제 하락 출발…나스닥 0.4%↓",
+"link": "https://www.newsis.com/view/NISX20261209_0003902771",
+"date": "2026-12-09",
+"time": "23:31",
+"source": "뉴시스",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "英 옥사, 피지컬 AI 기반 산업용 자율주행차 안전 인증 획득",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50037",
+"date": "2026-12-09",
+"time": "23:22",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "中 드론용 AI 반도체 기업 아토신, 홍콩 상장 첫날 115.7% 급등",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50036",
+"date": "2026-12-09",
+"time": "23:18",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "캐나다 인드로 로보틱스, CES 2027서 다목적 자율주행 로봇 공개",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50035",
+"date": "2026-12-09",
+"time": "23:14",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "캐나다 MDA 스페이스, 달 표면 작업용 로봇팔 개발 추진",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50034",
+"date": "2026-12-09",
+"time": "23:04",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "中 하이로보틱스, 선반 등반형 물류로봇 글로벌 계약 2만대 돌파",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50033",
+"date": "2026-12-09",
+"time": "22:58",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "美 프로셉션, 정밀 조작작업 로봇손 ‘프로-1’ 출시",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50032",
+"date": "2026-12-09",
+"time": "22:46",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "아우토크립트-로비고스, 로봇·모빌리티 사이버보안 체계 구축 위해 ‘맞손’",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50031",
+"date": "2026-12-09",
+"time": "22:37",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "中 청두서 키 2m 산업용 휴머노이드 발표...\"50kg 하중 감당\"",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50029",
+"date": "2026-12-09",
+"time": "20:46",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "中 림엑스다이나믹스, 로봇의 가치? 'RNV'로 따지자",
+"link": "https://www.irobotnews.com/news/articleView.html?idxno=50030",
+"date": "2026-12-09",
+"time": "20:42",
+"source": "로봇신문",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "SEMI \"3분기 반도체 장비 매출액 488억달러...전년비 45% 상승\"",
+"link": "https://www.thelec.kr/news/articleView.html?idxno=66610",
+"date": "2026-12-09",
+"time": "23:40",
+"source": "디일렉",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "저스템, 대한민국 기술대상 '국무총리상' 수상",
+"link": "https://www.thelec.kr/news/articleView.html?idxno=66607",
+"date": "2026-12-09",
+"time": "23:39",
+"source": "디일렉",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "바커케미칼코리아, 가족친화 우수기업 장관 표창 수상",
+"link": "https://www.thelec.kr/news/articleView.html?idxno=66604",
+"date": "2026-12-09",
+"time": "23:39",
+"source": "디일렉",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "SK하이닉스, 말레이시아 페낭에 대규모 후공정 거점 짓는다",
+"link": "https://www.thelec.kr/news/articleView.html?idxno=66621",
+"date": "2026-12-09",
+"time": "23:34",
+"source": "디일렉",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "25억달러 엔비디아 AI칩 밀반출… 中 군부 연계 기업도 고객",
+"link": "https://www.thelec.kr/news/articleView.html?idxno=66627",
+"date": "2026-12-09",
+"time": "22:46",
+"source": "디일렉",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "일진디스플레이, 코스피 상장 24년 만에 퇴출 위기",
+"link": "https://www.thelec.kr/news/articleView.html?idxno=66628",
+"date": "2026-12-09",
+"time": "22:45",
+"source": "디일렉",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "'바이에른 대선배' 훔멜스, '김민재 실점 장면' 3번이나 돌려보고 내린 결론...\"잘못했다고 생각하지 않아\"",
+"link": "https://biz.chosun.com/sports/football/2026/12/09/GQ4GGYJQGVTGKOBQGI2DAZDDME/",
+"date": "2026-12-09",
+"time": "23:59",
+"source": "조선비즈",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "“이게 홍현희라고?”…16kg 감량하더니 뱅헤어까지 찰떡, 물오른 '아이돌급' 미모",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/09/MEYTQYZQG5QWIOBRGIZTKMTDGI/",
+"date": "2026-12-09",
+"time": "23:53",
+"source": "조선비즈",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "“미래 며느리, 걱정 마“ 김소현 ‘포항공대 영재원’ 子 주안의 집안일 자랑(‘라스’)",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/09/GA3TOYRYMUZGMNTGGRRTQNZVMI/",
+"date": "2026-12-09",
+"time": "23:51",
+"source": "조선비즈",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "\"희극인실에 사진 없어\" 곽범, '직속 선배' 조혜련 출신 의심",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/09/GQZTGNRSMRTGKZTDGQ3DCMRVMU/",
+"date": "2026-12-09",
+"time": "23:49",
+"source": "조선비즈",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "\"가슴 운동 3년\" 에이티즈 최산, BAD 챌린지→턱걸이 리본 풀기까지 \"남팬 인정 신기해\"('라스')",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/09/GY4DIZJRHA3DKMJVGVRTONRUGE/",
+"date": "2026-12-09",
+"time": "23:47",
+"source": "조선비즈",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "NextPower Energy Storage targets 20-30% growth, standalone division gaining traction post-acquisition",
+"link": "https://www.energy-storage.news/nextpower-energy-storage-targets-20-30-growth-standalone-division-gaining-traction-post-acquisition/",
+"date": "2026-12-09",
+"time": "23:58",
+"source": "Energy-Storage.news",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project",
+"link": "https://www.energy-storage.news/italy-based-bess-operator-plt-energia-reaches-financial-close-on-480mwh-texas-project/",
+"date": "2026-12-09",
+"time": "23:55",
+"source": "Energy-Storage.news",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "Canadian Solar BESS backlog hits US$3.1 billion, shipments rise 29% but developer subsidiary’s challenges take toll",
+"link": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
+"date": "2026-12-09",
+"time": "23:54",
+"source": "Energy-Storage.news",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "Electric Mercedes-AMG C 53 unveiled with 671 hp and 414-mile range",
+"link": "https://electrek.co/2026/12/09/mercedes-amg-c-53-electric-671-hp-414-mile-range/",
+"date": "2026-12-09",
+"time": "23:31",
+"source": "Electrek",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "The country where a third of all motorcycles sold are electric",
+"link": "https://electrek.co/2026/12/09/the-country-where-a-third-of-all-motorcycles-sold-are-electric/",
+"date": "2026-12-09",
+"time": "23:29",
+"source": "Electrek",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "Google signs multi-year deal with MIT to build and operate an on-premise fault tolerant quantum computer",
+"link": "https://www.datacenterdynamics.com/en/news/google-signs-multi-year-deal-with-mit-to-build-and-operate-an-on-premise-fault-tolerant-quantum-computer/",
+"date": "2026-12-09",
+"time": "23:51",
+"source": "DCD",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
+"link": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
+"date": "2026-12-09",
+"time": "23:40",
+"source": "DCD",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "AWS seeks senior manager to lead EMEA power solutions team",
+"link": "https://www.datacenterdynamics.com/en/news/aws-seeks-senior-manager-to-lead-emea-power-solutions-team/",
+"date": "2026-12-09",
+"time": "23:33",
+"source": "DCD",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "Alatyr plans first data center in space by 2030",
+"link": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/",
+"date": "2026-12-09",
+"time": "23:30",
+"source": "DCD",
+"seen_at": "2026-12-10T07:20+09:00"
+},
+{
+"title": "China Telecom launches Hong Kong data center",
+"link": "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/",
+"date": "2026-12-09",
+"time": "23:23",
+"source": "DCD",
+"seen_at": "2026-12-10T07:20+09:00"
 }
 ]
