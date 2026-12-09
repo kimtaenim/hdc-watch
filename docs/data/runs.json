@@ -7367,5 +7367,17 @@
   "trace": "data/volume/045510.KQ/traces/close-20261209-153501.json",
   "delay_min": 0,
   "note": "프로토타입에 11개 더함"
+ },
+ {
+  "at": "2026-12-09T16:05:01+09:00",
+  "kind": "volume.close",
+  "subject": "045510.KQ",
+  "fetched": {
+   "오늘 5분봉": 47
+  },
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/close-20261209-160501.json",
+  "delay_min": 0,
+  "note": null
  }
 ]
