@@ -14,8 +14,8 @@
    "bess"
   ]
  },
- "started_at": "2026-12-12T06:34:10+09:00",
- "finished_at": "2026-12-12T06:35:47+09:00",
+ "started_at": "2026-12-12T07:20:00+09:00",
+ "finished_at": "2026-12-12T07:21:36+09:00",
  "params": {
   "D": 10000,
   "date": "2026-12-12",
@@ -128,7 +128,7 @@
       ],
       [
        "뉴시스",
-       199
+       200
       ],
       [
        "로봇신문",
@@ -191,12 +191,12 @@
     {
      "type": "value",
      "name": "새로 쌓은 제목",
-     "value": 292
+     "value": 61
     },
     {
      "type": "value",
      "name": "최근 7일 제목",
-     "value": 10999
+     "value": 11060
     },
     {
      "type": "value",
@@ -220,33 +220,33 @@
      "rows": [
       [
        "2026-12-12",
-       "00:53",
-       "DCD",
-       "Eutelsat launches 32 next gen OneWeb broadband satellites"
+       "07:00",
+       "서울경제",
+       "대장암 치료, 암을 떼어낸 뒤의 삶까지 살펴야[건강 팁]"
       ],
       [
        "2026-12-12",
-       "00:51",
-       "DCD",
-       "Digital Realty breaks ground on Cyberjaya data center"
+       "07:00",
+       "서울경제",
+       "코스피 급락에도 급등한 제주항공, 겨울 성수기 빛 보나 [코주부]"
       ],
       [
        "2026-12-12",
-       "00:48",
-       "DCD",
-       "Vantage sells Jo'burg data center to African Infrastructure Investment Managers"
+       "07:00",
+       "서울경제",
+       "강유정 “한국 문화 글로벌 경쟁력 높일 것”"
       ],
       [
        "2026-12-12",
-       "00:46",
-       "DCD",
-       "Fiber firm Exa Infrastructure appoints former Vodafone UK chief Ahmed Essam as new CEO"
+       "06:55",
+       "Electrek",
+       "Toyota’s bigger electric SUV gets up to $6,500 off in some places"
       ],
       [
        "2026-12-12",
-       "00:29",
-       "DCD",
-       "After the grid date, who reads the first fault?"
+       "06:48",
+       "Electrek",
+       "Idaho turns to solar + storage to ease a looming power shortfall"
       ]
      ]
     }
@@ -16281,7 +16281,7 @@
    "지디넷코리아": 30,
    "블로터": 50,
    "전자신문": 30,
-   "뉴시스": 199,
+   "뉴시스": 200,
    "로봇신문": 50,
    "디일렉": 50,
    "에너지신문": 50,
