@@ -1,0 +1,738 @@
+[
+{
+"title": "AI 투자 ‘돈맥경화’ 우려 속 … “실적으로 답할게요” 오라클·마이크론 주목",
+"link": "https://www.mk.co.kr/news/world/12232240",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "매일경제",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "슈퍼마이크로, DCBBS 선제 관리 서비스에 SuperCloud Software Suite와 AI 기반 운영을 통합해 GPU 및 AI 인프라 가동률 99.9% 보장",
+"link": "https://zdnet.co.kr/view/?no=20261213041014",
+"date": "2026-12-13",
+"time": "04:10",
+"source": "지디넷코리아",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "두바이 세계 경찰 서밋, 140개국에서 6만 명 이상 참가",
+"link": "https://zdnet.co.kr/view/?no=20261213041004",
+"date": "2026-12-13",
+"time": "04:10",
+"source": "지디넷코리아",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "아마존, 내년 모바일 AI 기기 시장 진출…AI 안경 내놓을까",
+"link": "https://zdnet.co.kr/view/?no=20261212073632",
+"date": "2026-12-13",
+"time": "00:10",
+"source": "지디넷코리아",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"트럼프, 젤렌스키와 통화서 언성 높여…'종전 노력 방해' 비난\"",
+"link": "https://www.newsis.com/view/NISX20261213_0003906553",
+"date": "2026-12-13",
+"time": "05:20",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "일요일 인천, 아침 최저 1도 안팎 추위…낮에는 7도",
+"link": "https://www.newsis.com/view/NISX20261212_0003906480",
+"date": "2026-12-13",
+"time": "05:01",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "[오늘의 주요일정]정치(12월13일 일요일)",
+"link": "https://www.newsis.com/view/NISX20261212_0003906523",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "충남권 아침엔 0도 안팎…고기압 가장자리 들어 흐려져",
+"link": "https://www.newsis.com/view/NISX20261212_0003906505",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "경기남부, 흐리고 아침엔 영하권까지…\"살얼음 유의\"",
+"link": "https://www.newsis.com/view/NISX20261212_0003906446",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "제주, 일요일 오전부터 비…\"강풍·높은 물결 유의\"",
+"link": "https://www.newsis.com/view/NISX20261212_0003906444",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "먹고살기 팍팍한 건 얘들도 마찬가지…어른들은 왜 '먼작귀'에 빠졌나",
+"link": "https://www.newsis.com/view/NISX20261211_0003905982",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "윤남노, 마운자로 300만원 쓰고 1kg 감량…\"입맛 없어도 다 들어가\"",
+"link": "https://www.newsis.com/view/NISX20261208_0003900468",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "[오늘의 주요일정]경기북부(12월13일 일요일)",
+"link": "https://www.newsis.com/view/NISX20261207_0003898548",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "[오늘의 주요일정]인천·김포·부천(12월13일 일요일)",
+"link": "https://www.newsis.com/view/NISX20261206_0003897674",
+"date": "2026-12-13",
+"time": "05:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "세르비아 폭약 공장 폭발 부상자 최소 1772명…\"11명 사망\"",
+"link": "https://www.newsis.com/view/NISX20261213_0003906552",
+"date": "2026-12-13",
+"time": "04:15",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "대구·경북 밤부터 최대 60㎜ 비…아침 -1도·한낮 12도",
+"link": "https://www.newsis.com/view/NISX20261212_0003906458",
+"date": "2026-12-13",
+"time": "04:01",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "45세 맞아? 신지, 상큼한 레이어드룩도 '찰떡'…몸매 관리 비결은",
+"link": "https://www.newsis.com/view/NISX20261209_0003901939",
+"date": "2026-12-13",
+"time": "04:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "빨간 스타킹까지 소화한 선미…52→43㎏ 감량할 때 챙겨 먹은 음식은?",
+"link": "https://www.newsis.com/view/NISX20261209_0003902155",
+"date": "2026-12-13",
+"time": "03:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "백악관 \"트럼프·시진핑, G20서 15일 만찬\"…별도 발표는 없을 듯",
+"link": "https://www.newsis.com/view/NISX20261213_0003906550",
+"date": "2026-12-13",
+"time": "02:48",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "모모, 밀착 보디수트에도 군살 없는 몸매…즐겨 하는 운동은?",
+"link": "https://www.newsis.com/view/NISX20261209_0003902096",
+"date": "2026-12-13",
+"time": "02:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "이스라엘, 신임 총리 취임 이틀 만 가자 공격…4명 사망",
+"link": "https://www.newsis.com/view/NISX20261213_0003906547",
+"date": "2026-12-13",
+"time": "01:39",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"60㎏에서 49㎏까지\"…홍현희, 확 달라진 비주얼에 시선 집중",
+"link": "https://www.newsis.com/view/NISX20261210_0003904076",
+"date": "2026-12-13",
+"time": "01:30",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "고혈압에 고혈당…대사증후군 막는 '4가지 습관'",
+"link": "https://www.newsis.com/view/NISX20261211_0003905978",
+"date": "2026-12-13",
+"time": "01:01",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "서면·문현·범일동 '삼색 동천'…부산시의회 \"관광벨트 연구\"",
+"link": "https://www.newsis.com/view/NISX20261211_0003905720",
+"date": "2026-12-13",
+"time": "01:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "후티 반군, 아덴 해안경비대 공격, 4명 사망…\"노골적 보복\"",
+"link": "https://www.newsis.com/view/NISX20261213_0003906546",
+"date": "2026-12-13",
+"time": "00:51",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "장수 번암면 졸음쉼터 인근 도로서 차량 2대 충돌…2명 사상",
+"link": "https://www.newsis.com/view/NISX20261212_0003906544",
+"date": "2026-12-13",
+"time": "00:26",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"5060세대, '실무 경험'으로 승부해야\"…시니어의 AI 시대 생존법",
+"link": "https://www.newsis.com/view/NISX20261210_0003903199",
+"date": "2026-12-13",
+"time": "00:05",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "남편의 아름다움[박현주 아트에세이 ㊴]",
+"link": "https://www.newsis.com/view/NISX20261212_0003906329",
+"date": "2026-12-13",
+"time": "00:01",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "개리 \"연예계 싸움 최강자? 오반·이재윤\"",
+"link": "https://www.newsis.com/view/NISX20261212_0003906532",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "'음주운전' 김지수, 프라하 단칸방 공개 영상 하루 만에 돌연 삭제",
+"link": "https://www.newsis.com/view/NISX20261212_0003906533",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "'가난 코스프레 갑론을박' 도경완, '전세계 650개 한정판' 시계 공개",
+"link": "https://www.newsis.com/view/NISX20261212_0003906495",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "'나인투식스' 박민영의 이웃들…BTS 뷔·박서준·차은우·아이유·지드래곤",
+"link": "https://www.newsis.com/view/NISX20261212_0003906522",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "아침 전국 영하권 추위…남부·동해안 눈비[오늘날씨]",
+"link": "https://www.newsis.com/view/NISX20261212_0003906519",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"잘되면 노하우, 안 되면 똥고집\"…남대문 '스카프 아저씨'의 장사 비결",
+"link": "https://www.newsis.com/view/NISX20261212_0003906516",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "추성훈 은퇴에 야노시호도 뭉클…\"51살에 이런 은퇴전, 기적의 순간\"",
+"link": "https://www.newsis.com/view/NISX20261212_0003906504",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "백지영, 면도한 정석원에 \"살짝 느끼해\"",
+"link": "https://www.newsis.com/view/NISX20261212_0003906503",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "유재석, 무명 시절 행사비? 100만원…\"몇 년째 얘기하냐\"",
+"link": "https://www.newsis.com/view/NISX20261212_0003906498",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "송혜교 \"공유 첫인상? 연예인 보는 느낌\"",
+"link": "https://www.newsis.com/view/NISX20261212_0003906487",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "딘딘 조카 니꼴로, 벌써 6살…폭풍 성장 근황 공개",
+"link": "https://www.newsis.com/view/NISX20261212_0003906481",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "생후 10일 된 딸 데리고 영화관 간 美 부부…부모의 일상 존중 vs 무책임한 행동",
+"link": "https://www.newsis.com/view/NISX20261212_0003906375",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "노후자금 5억원 어떻게 굴릴까?…경제 전문가가 제안한 '탈무드 전략'",
+"link": "https://www.newsis.com/view/NISX20261211_0003905692",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "'50세' 김희선, 안구 정화 화보 공개…세월 역행하는 미모 비결은?",
+"link": "https://www.newsis.com/view/NISX20261211_0003905627",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"논란 정면 돌파하나\"…시드니 스위니, 홀리데이 란제리 화보 공개",
+"link": "https://www.newsis.com/view/NISX20261211_0003905618",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "학생 가르치다 50세에 9급 합격…대덕구 '늦깎이 공무원'에 응원 쏟아져",
+"link": "https://www.newsis.com/view/NISX20261211_0003905564",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "힘 못 쓰는 엔화, 지금 사둬야 할 이유는?…경제 전문가의 분석",
+"link": "https://www.newsis.com/view/NISX20261211_0003905573",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "청혼 거절하자 염산 테러…가해자 똑같이 실명시키라는 이란 법원",
+"link": "https://www.newsis.com/view/NISX20261211_0003905480",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"제발 만취해서 기차 타지 마라\"…술주정에 코골이까지 '눈살'",
+"link": "https://www.newsis.com/view/NISX20261211_0003905476",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "5㎏에 4000원대 '못난이 사과' 샀더니…\"판매자 양심이 못났네\"",
+"link": "https://www.newsis.com/view/NISX20261211_0003905473",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "'42세' 신민아, 형광 시스루도 완벽 소화…늘씬한 몸매 비결은",
+"link": "https://www.newsis.com/view/NISX20261211_0003905457",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "재벌남과의 로맨스 어쩌나…中 숏드라마 20만 건 삭제에 업계 '비상'",
+"link": "https://www.newsis.com/view/NISX20261211_0003905033",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"GTX 호재 믿고 집 사도 될까\"…부동산 전문가가 '신중론' 펼친 이유",
+"link": "https://www.newsis.com/view/NISX20261211_0003904814",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "술보다 더 위험하다고?…췌장 망치는 습관 1위는 '담배’",
+"link": "https://www.newsis.com/view/NISX20261211_0003904970",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "'불법업소 논란' 대성 310억 빌딩…장기 보유 끝 시세 보니 '대반전'",
+"link": "https://www.newsis.com/view/NISX20261211_0003905276",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"백수라 양육비 절반 깎자\"던 전남편…알고 보니 재혼녀 명의 '대박 카페' 운영",
+"link": "https://www.newsis.com/view/NISX20261211_0003904740",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "[녹유) 오늘의 운세] 05년생 대가 없는 수고도 열심히 해요",
+"link": "https://www.newsis.com/view/NISX20261210_0003904393",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "최미나수, 미니원피스로 뽐낸 각선미…발레·필라테스로 체력 관리",
+"link": "https://www.newsis.com/view/NISX20261210_0003904105",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "폭우 속 맨손으로 배수구 뚫은 배달 라이더…전주시, 주인공 찾는다",
+"link": "https://www.newsis.com/view/NISX20261210_0003903982",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"6시쯤이면 6시 30분까지 아닌가요?\"…면접 지각하고 되레 항의한 지원자",
+"link": "https://www.newsis.com/view/NISX20261210_0003903795",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"나라에 물려줄 재산 남기지 마세요\"…연금 전문가가 꺼낸 노후 전략",
+"link": "https://www.newsis.com/view/NISX20261209_0003902255",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "문가영, 우아하고 귀엽게…달걀·오이 다이어트 샐러드 레시피",
+"link": "https://www.newsis.com/view/NISX20261208_0003900728",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"마통 뚫어 물타기했다가 수억 날려\"…증시 조정에 '빚투족' 이중고",
+"link": "https://www.newsis.com/view/NISX20261207_0003899080",
+"date": "2026-12-13",
+"time": "00:00",
+"source": "뉴시스",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "엔비디아, AI 서버 안 팔고 빌려준다",
+"link": "https://www.thelec.kr/news/articleView.html?idxno=66735",
+"date": "2026-12-13",
+"time": "00:05",
+"source": "디일렉",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "태성, 심텍 소캠 기판용 도금장비 첫 공급",
+"link": "https://www.thelec.kr/news/articleView.html?idxno=66736",
+"date": "2026-12-13",
+"time": "00:04",
+"source": "디일렉",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "'쌍꺼풀 재수술' 손담비, 쏟아진 질문에 입 닫았다 \"내돈내산, 병원 공개NO\" [핫피플]",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/GA2TSNTFMY4GCOBUGNTGGZJQMM/",
+"date": "2026-12-13",
+"time": "05:28",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "‘충격’ 구자욱-홍창기 다 놓쳤다→前감독대행+前2군 감독 어깨 왜 무거워졌나 “육성에 엄청 큰 도움, 벌써 번쩍이는 아이디어도”",
+"link": "https://biz.chosun.com/sports/baseball/2026/12/13/GI2TOY3EGQ4GKY3FGBRDSOJVGU/",
+"date": "2026-12-13",
+"time": "05:11",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "송성문은 초비상인데…유격수 복귀에 신난 약물 홈런왕 \"외야는 지루했다, 역대 최고 수비수로 은퇴할 거야\"",
+"link": "https://biz.chosun.com/sports/baseball/2026/12/13/GRQTIOJXGVSWMYJVGEZDIOBQHE/",
+"date": "2026-12-13",
+"time": "04:40",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "엑소-카이세훈(EXO-KASE), 데뷔 10일 만에 1위···오로지 무대로 답한 신인 그룹[핫피플]",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/MMZGMZRQHA4TAZBZGE3TQNBYGE/",
+"date": "2026-12-13",
+"time": "04:08",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "米中首脳、G20で夕食会へ　貿易休戦延長を協議か",
+"link": "https://biz.chosun.com/jp/jp-international/2026/12/13/A32OJLLPG5E6HIKKWHNW22XZV4/",
+"date": "2026-12-13",
+"time": "01:47",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "트럼프, G20 마지막날 시진핑과 만찬… 무역휴전 연장 논의 가능성",
+"link": "https://biz.chosun.com/international/international_economy/2026/12/13/NGQEWSUK3FF65J4LU4EOYR2ZTY/",
+"date": "2026-12-13",
+"time": "01:47",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "‘부친상’ 엄지원, 부모님께 헌정한 대상 영상 보다 눈물 “이런 상황 올 줄 몰라”",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/HE3TGZJQGM4DINJYGUZTEMBRMQ/",
+"date": "2026-12-13",
+"time": "01:35",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "ベルギー首相が辞任　財政緊縮策で連立合意できず",
+"link": "https://biz.chosun.com/jp/jp-international/2026/12/13/IRS32OAKWBHAVKS5BR4OCPBWNY/",
+"date": "2026-12-13",
+"time": "01:26",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "‘재정 빚더미’ 벨기에 총리, 긴축안 합의 실패에 사임",
+"link": "https://biz.chosun.com/international/international_general/2026/12/13/XJKYX7FZNRHW7MY7SQGJ4P2KAE/",
+"date": "2026-12-13",
+"time": "01:26",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "한국계 선수인데 태극마크 거부 논란→고작 35세 왜 은퇴 선언했나 “15년 커리어 마감 결단, 타격 분석가 변신”",
+"link": "https://biz.chosun.com/sports/baseball/2026/12/13/MY2TMMJVGY3DQZJRMIYDCMRXGE/",
+"date": "2026-12-13",
+"time": "01:12",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "구자욱 308억 영입, 그래도 SSG는 최정·김광현이 해줘야 한다 “스프링캠프 100% 합류 자신”",
+"link": "https://biz.chosun.com/sports/baseball/2026/12/13/MZSTGOLCGNSTMNTFHBRDKN3EHA/",
+"date": "2026-12-13",
+"time": "01:10",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "엄지원, ‘드레스 엉뽕 논란’에 입 열었다 “볼륨 좋아 보여서..늘 51kg 유지”",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/G42GGYJXGVRGEYJRMZQTSM3BGQ/",
+"date": "2026-12-13",
+"time": "01:01",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "“비행기 화장실에서 이래도 돼?” 골프 여신 케이티 시그먼드, 파격 사진 공개…팬들 “당장 사진 지워라!\"",
+"link": "https://biz.chosun.com/sports/sports_general/2026/12/13/GU2TINDFHFSTQZJSMYZTOOJWHA/",
+"date": "2026-12-13",
+"time": "01:00",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"산타 카리나도 깜짝 놀랄 몸매\" 이카르디 전 아내 완다 나라, 과감한 노출 사진으로 SNS 장악했다",
+"link": "https://biz.chosun.com/sports/football/2026/12/13/G42DGYRTHAZTQYRYHEZDSOBRMY/",
+"date": "2026-12-13",
+"time": "00:49",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "‘윤민수子’ 윤후, 입대 앞두고 美서 귀국 “엄마, 아빠 집 오가며 생활”",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/G5TGCMLEME4DOOJZGIYWKZBZGY/",
+"date": "2026-12-13",
+"time": "00:28",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "\"버르장머리를 고쳐야\" 이현이, 빚 있는 아들에 재산 안 준다('동치미')",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/MM4GMODBMVRGKOBXMEZWEYJTGA/",
+"date": "2026-12-13",
+"time": "00:14",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "윤문식, 스님 있는 자리에서 \"자식 못 낳으면 역적\"···말실수 무마한 재치('동치미')",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/GJSTSMTCMYYTMYZTGZQWCMJQG4/",
+"date": "2026-12-13",
+"time": "00:08",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "한국 떠나 이렇게 불운할 수가…1G 만에 끝, 내년도 강제 시즌 아웃 위기 \"2028년 폰세 선발 보장 어렵다\"",
+"link": "https://biz.chosun.com/sports/baseball/2026/12/13/HAZTSZLGMYYTGYZQG42WEYTBGE/",
+"date": "2026-12-13",
+"time": "00:08",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "윤민수, 子 윤후 매니저 자처한 이유 \"김연아·손흥민 부모님과 같아\"(전참시)",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/GE2DCYRZGM2WKODFHA4WEZDFGQ/",
+"date": "2026-12-13",
+"time": "00:05",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "KIA 팬들 가슴 뛰게 할 소식에 美 언론도 주목했다…빅리그서 꽃피우지 못한 3총사, 광주서 야구 인생 대반전→460만 달러 재계약",
+"link": "https://biz.chosun.com/sports/baseball/2026/12/13/GYYDKMDBGBTGCYTFGAZWGNJUGI/",
+"date": "2026-12-13",
+"time": "00:05",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "'하시4' 김지영, ♥CEO에 H 명품백 생일 선물 만족···윤승아 드레스 입고 장원영 메뉴까지",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/MVRDSZBVGFSDGYZVMFRTSOJQGQ/",
+"date": "2026-12-13",
+"time": "00:02",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "야노시호, 추사랑에 모델 DNA 물려준 우월한 피지컬…하의실종 패션 완벽 소화",
+"link": "https://biz.chosun.com/entertainment/tv/2026/12/13/GQZDKZJSMRRTGZBUHFSGMM3BMQ/",
+"date": "2026-12-13",
+"time": "00:01",
+"source": "조선비즈",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "빅테크 법인세 쓸어 담았는데…집값 40% 폭등에 신음하는 아일랜드의 민낯",
+"link": "https://www.sedaily.com/article/20125942",
+"date": "2026-12-13",
+"time": "04:03",
+"source": "서울경제",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "“로드킬 고라니·사슴 먹어 없애자” 매년 200만건 사고나는데…식용 허용한 ‘이 나라’",
+"link": "https://www.sedaily.com/article/20125941",
+"date": "2026-12-13",
+"time": "02:34",
+"source": "서울경제",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "“채팅방 옮긴다”는 텔레그램 메시지, 무심코 눌렀다간…‘피싱 주의보’ 발령",
+"link": "https://www.sedaily.com/article/20125939",
+"date": "2026-12-13",
+"time": "01:13",
+"source": "서울경제",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "“또 가고 싶어 죽겠다” 한국만 다녀오면 불치병 앓던 외국인들…내년엔 ‘이곳’ 몰리나",
+"link": "https://www.sedaily.com/article/20125943",
+"date": "2026-12-13",
+"time": "00:03",
+"source": "서울경제",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks",
+"link": "https://electrek.co/2026/12/12/ferquiastur-goes-green-with-30-new-1142-hp-iveco-electric-semi-trucks/",
+"date": "2026-12-13",
+"time": "02:23",
+"source": "Electrek",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",
+"link": "https://electrek.co/2026/12/12/zeekr-celebrates-1-million-deliveries-as-it-plans-south-american-expansion/",
+"date": "2026-12-13",
+"time": "00:18",
+"source": "Electrek",
+"seen_at": "2026-12-13T05:36+09:00"
+},
+{
+"title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
+"link": "https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/",
+"date": "2026-12-13",
+"time": "01:00",
+"source": "DCD",
+"seen_at": "2026-12-13T05:36+09:00"
+}
+]
