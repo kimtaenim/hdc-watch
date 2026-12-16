@@ -12,7 +12,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from hdc import (D, Memory, bind, hamming, level_boundaries, level_vectors, make_vector,
+from hdc import (D, Memory, bind, hamming, level_boundaries, level_vectors, local_level_vectors, make_vector,
                  nearest, noise_level, similarity, unbind)
 from hdc import reference as ref
 from hdc.trace import Trace, bits_from_b64, check, vec_info, why
@@ -185,6 +185,8 @@ class TestPythonMatchesJS(unittest.TestCase):
                          ("x", 1000), ("이모지🙂", D), ("", D), ("x", 333)]],
             "levels": [{"name": "거래량단계", "levels": 12, "dim": D},
                        {"name": "거래량단계", "levels": 12, "dim": 1000}],
+            "local": [{"name": "거래량단계(이웃만 닮음)", "levels": 12, "dim": D},
+                      {"name": "거래량단계(이웃만 닮음)", "levels": 12, "dim": 1000}],
             "bundles": [{"pairs": [["피지컬 AI", "로봇"], ["피지컬 AI", "휴머노이드"],
                                    ["AI 인프라", "데이터센터"], ["AI 인프라", "전력"]], "dim": D}],
         }
@@ -203,6 +205,9 @@ class TestPythonMatchesJS(unittest.TestCase):
             self.assertEqual(hexbits(make_vector(spec["name"], spec["dim"])), js, spec)
         for spec, js in zip(req["levels"], out["levels"]):
             vecs, _ = level_vectors(spec["name"], spec["levels"], spec["dim"])
+            self.assertEqual([hexbits(v) for v in vecs], js)
+        for spec, js in zip(req["local"], out["local"]):
+            vecs, _ = local_level_vectors(spec["name"], spec["levels"], spec["dim"])
             self.assertEqual([hexbits(v) for v in vecs], js)
         for spec, js in zip(req["bundles"], out["bundles"]):
             m = Memory(spec["dim"])

@@ -1,7 +1,7 @@
 """장중 채점과 장 마감 갱신.
 
 장중(30분마다): 오늘 5분봉을 30분 칸으로 합쳐, 끝난 칸은 '확정', 진행 중인 칸은 '잠정'으로 채점한다.
-장 마감 뒤: 오늘 칸을 모두 확정 채점하고, 정수 프로토타입에 오늘 봉들을 더한다(덧셈만, 재학습 없음).
+장 마감 뒤: 오늘 칸을 모두 확정 채점하고, 오늘 봉을 쌓은 뒤 최근 60거래일로 기준을 다시 세운다(volume/train.py).
 
 실행: python -m volume.live [--stock 045510.KQ] [--at 2026-11-11T11:05:00+09:00] [--raw 저장된5분봉.json]
   --at: 그 시각에 실행한 것처럼 계산한다(그 시각 이후 5분봉은 쓰지 않는다). 확인용.
@@ -18,6 +18,7 @@ import numpy as np
 from hdc import Memory
 from hdc.trace import Trace, check, vec_info, why
 from volume import data, model
+from volume import train
 from volume.train import CONFIG, append_run, rel, stock_dir
 
 SLOT_MIN = 30
@@ -91,6 +92,10 @@ def run(stock_id: str, at: dt.datetime | None = None, raw_path: str | None = Non
             gap_note = f"앞선 실행({prev[-1]['at'][11:16]})과 {gap:.0f}분 간격: 사이 실행 {int(gap // 30) - 1}번이 빠졌거나 밀린 것으로 보인다"
             t.failure("예약 실행", gap_note)
 
+    if today in set(mj.get("dates", [])):
+        print(f"{today}은 이미 마감 갱신까지 했다.")
+        return None
+
     t.section("오늘 자료", f"{today} {now.strftime('%H:%M')} 기준" + (" (모의 시각)" if at else ""))
     try:
         five = json.load(open(raw_path, encoding="utf-8"))["fivemin"] if raw_path else fetch_today(stock_id)
@@ -124,74 +129,53 @@ def run(stock_id: str, at: dt.datetime | None = None, raw_path: str | None = Non
         vol = r["volume"] if r else 0
         med = mj["medians"][s]["median"]
         ratio = vol / med if med else None
-        bars.append({"date": today, "weekday": wd, "slot": s, "volume": vol, "n5": r["n5"] if r else 0, "status": st,
+        bars.append({"date": today, "weekday": wd, "slot": s, "volume": vol, "n5": r["n5"] if r else 0, "status": st, "median": med,
                      "open": r["open"] if r else None, "close": r["close"] if r else None,
                      "ratio": ratio, "level": data.level_of(ratio, edges) if ratio is not None and st in ("확정", "잠정") else None})
     t.step("오늘 5분봉을 30분 칸으로", "일반 계산", [
         why("설계 선택", "끝난 30분 칸은 '확정', 지금 진행 중인 칸은 '잠정'(거래량이 아직 다 안 찼다), 시작 전 칸은 '아직'. "
                        "끝났는데 5분봉이 하나도 없는 칸은 '자료 없음'으로 두고 채점과 갱신에서 뺀다."),
-        why("설계 선택", "평소 거래량(중앙값)과 단계 경계는 학습 때 값을 그대로 쓴다."),
+        why("설계 선택", f"평소 거래량은 앞선 {mj.get('window_days', 60)}거래일의 같은 시간대 중앙값이다(지난 장 마감 때 정한 값)."),
     ], outputs=[{"type": "table", "name": "오늘 봉", "columns": ["시간", "거래량", "5분봉 수", "상태", "배율", "단계"],
                  "rows": [[b["slot"], b["volume"], b["n5"], b["status"], round(b["ratio"], 2) if b["ratio"] is not None else None,
                            b["level"]] for b in bars]}],
        source=data.slots_from_5m)
 
-    # 채점: 오늘 봉이 이미 프로토타입에 들어 있으면 그 봉을 빼고 잰다(학습 때와 같은 조건)
+    # 채점: 오늘 봉은 아직 프로토타입에 없다
     cb = model.Codebook(sessions, levels, dim)
     mem = Memory.from_json(mj["memory"])
-    included = today in set(mj.get("dates", []))
     th = mj["thresholds"]
-    for b in bars:
-        if b["level"] is None:
-            b["score"] = b["score_bin"] = b["verdict"] = None
-            continue
-        v = model.bar_vector(cb, b["weekday"], b["slot"], b["level"])
-        b["score"] = round(model.counter_score_leave_one_out(mem, v) if included else model.counter_score(mem.counts, v), 4)
-        b["score_bin"] = round(model.score_leave_one_out(mem, v) if included else model.score(mem.to_vector(), v), 4)
-        b["verdict"] = "이상" if b["score"] <= th["alert"] else "주의" if b["score"] <= th["watch"] else "평소"
+    train.score_bars(cb, mem, bars, th)
     scored = [b for b in bars if b["score"] is not None]
     t.section("채점")
     t.step("봉 벡터를 만들어 프로토타입과 비교", "비교", [
-        why("설계 선택", "봉 벡터 = 요일 ⊕ 시간대 ⊕ 단계. 정수 점수(본)와 이진 점수(비교용)를 잰다. 판정 기준은 학습 때 값이다."),
+        why("설계 선택", f"봉 벡터 = 시간대 ⊕ 단계. 프로토타입은 최근 {mj.get('window_days', 60)}거래일 봉의 합이다. 정수 점수(본)와 이진 점수(비교용)를 잰다."),
+        why("설계 선택", "판정은 평소보다 많은 봉(배율 > 1)에만 준다. 거래가 마른 봉은 점수가 낮아도 '평소'다."),
         why("설계 선택", "'잠정' 칸은 거래량이 덜 찬 상태라 단계가 낮게 나오기 쉽다. 판정을 확정으로 읽지 않는다."),
-    ] + ([why("설계 선택", "오늘 봉이 이미 프로토타입에 들어 있어(학습이나 앞선 마감 갱신), 그 봉을 빼고 잰다.")] if included else []),
-       outputs=[{"type": "table", "name": "오늘 점수", "columns": ["시간", "상태", "단계", "정수 점수", "이진 점수", "판정"],
-                 "rows": [[b["slot"], b["status"], b["level"], b["score"], b["score_bin"], b["verdict"]] for b in scored]},
+    ], outputs=[{"type": "table", "name": "오늘 점수", "columns": ["시간", "상태", "배율", "단계", "정수 점수", "이진 점수", "판정"],
+                 "rows": [[b["slot"], b["status"], round(b["ratio"], 2), b["level"], b["score"], b["score_bin"], b["verdict"]] for b in scored]},
                 {"type": "value", "name": "이상 경계", "value": th["alert"]},
                 {"type": "value", "name": "주의 경계", "value": th["watch"]}],
        source=model.counter_score)
 
-    # 장 마감 뒤: 프로토타입에 더하기
+    # 장 마감 뒤: 오늘 봉을 쌓고 기준을 다시 세운다(오늘 더하기, 60일에서 밀려난 날 빼기)
     added = 0
-    if closing and not included:
-        before = mem.counts.copy()
-        n_before = mem.n
-        expect = np.zeros(dim, dtype=np.int64)
-        for b in scored:
-            v = model.bar_vector(cb, b["weekday"], b["slot"], b["level"])
-            mem.add(v)
-            expect += 2 * v.astype(np.int64) - 1
-            added += 1
+    if closing:
+        store = train.add_day(train.load_store(stock_id), bars)
+        train.save_store(stock_id, store)
+        m2, _, _ = train.build(stock_id, store=store, prev_model=mj, now=real_now)
+        added = len(scored)
+        last = m2["history"][-1]
         t.section("장 마감 갱신")
-        t.step("오늘 봉을 정수 프로토타입에 더하기", "더하기", [
-            why("수학적 사실", "정수 프로토타입은 봉 벡터의 +1/-1을 칸마다 더하기만 하면 갱신된다. 다시 학습하지 않는다."),
-            why("설계 선택", "평소 거래량(중앙값), 단계 경계, 판정 기준은 바꾸지 않는다. 바꾸려면 학습을 다시 돌린다."),
-        ], inputs=[{"type": "value", "name": "더하기 전 봉 수", "value": n_before}],
-           outputs=[{"type": "value", "name": "더한 봉", "value": added},
-                    {"type": "value", "name": "더한 뒤 봉 수", "value": mem.n},
-                    {"type": "table", "name": "앞 4칸의 변화", "columns": ["칸", "전", "더한 값", "후"],
-                     "rows": [[i + 1, int(before[i]), int(expect[i]), int(mem.counts[i])] for i in range(4)]},
-                    vec_info("갱신된 이진 프로토타입", mem.to_vector(), full=True)],
-           check=check("후 - 전 = 더한 봉들의 ±1 합인 칸 수", dim, int(((mem.counts - before) == expect).sum())),
-           source=Memory.add)
-        mj["memory"] = mem.to_json()
-        mj.setdefault("dates", []).append(today)
-        mj.setdefault("history", []).append({"at": real_now.isoformat(timespec="seconds"), "kind": "장 마감 갱신",
-                                             "date": today, "added": added, "n_after": mem.n})
-        with open(mpath, "w", encoding="utf-8") as f:
-            json.dump(mj, f, ensure_ascii=False, separators=(",", ":"))
-    elif closing:
-        t.note(f"{today} 봉은 이미 프로토타입에 들어 있어 더하지 않았다.")
+        t.step("오늘 봉을 쌓고 기준 다시 세우기", "더하기", [
+            why("설계 선택", "오늘 봉을 쌓인 봉에 넣고, 최근 60거래일로 정수 프로토타입, 다음 날 중앙값, 판정 경계를 다시 정한다."),
+            why("수학적 사실", "프로토타입은 새 날 봉을 더하고 밀려난 날 봉을 빼면 된다. 자세한 계산은 기준 다시 세우기 기록에 있다."),
+        ], outputs=[{"type": "value", "name": "더한 날", "value": ", ".join(last["added"]) if isinstance(last["added"], list) else last["added"]},
+                    {"type": "value", "name": "뺀 날(잊기)", "value": ", ".join(last["removed"]) or "없음"},
+                    {"type": "value", "name": "프로토타입 봉 수", "value": m2["memory"]["n"]},
+                    {"type": "value", "name": "새 이상 경계", "value": m2["thresholds"]["alert"]},
+                    {"type": "value", "name": "새 주의 경계", "value": m2["thresholds"]["watch"]}],
+           source=train.build)
 
     # 저장
     live_dir = os.path.join(out, "live")
@@ -202,13 +186,14 @@ def run(stock_id: str, at: dt.datetime | None = None, raw_path: str | None = Non
         json.dump(day, f, ensure_ascii=False)
     with open(os.path.join(out, "live.json"), "w", encoding="utf-8") as f:
         json.dump(day, f, ensure_ascii=False)
+    train.write_days_index(stock_id)
     t.save(trace_path)
     append_run({"at": real_now.isoformat(timespec="seconds"), "kind": kind, "subject": stock_id,
                 "fetched": t.data["log"]["fetched"],
                 "failures": [f"{x['what']}: {x['detail']}" for x in t.data["log"]["failures"]],
                 "trace": rel(trace_path), "delay_min": delay,
                 "note": ("모의 시각 " + now.isoformat(timespec="minutes")) if simulated else
-                ((f"따라잡기 {today}: " if catchup else "") + (f"프로토타입에 {added}개 더함" if added else "더한 봉 없음"))
+                ((f"따라잡기 {today}: " if catchup else "") + (f"오늘 봉 {added}개 더하고 기준 다시 세움" if added else "더한 봉 없음"))
                 if (added or catchup) else None})
     return day
 
@@ -226,10 +211,10 @@ def catch_up(stock_id: str) -> str | None:
     with open(path, "w", encoding="utf-8") as f:
         json.dump({"fivemin": five}, f, ensure_ascii=False)
     mj = json.load(open(os.path.join(out, "model.json"), encoding="utf-8"))
-    done = set(mj.get("dates", []))
+    last = max(mj.get("dates", [""]))  # 기준에 들어간 마지막 날. 그 뒤 지난 장날은 마감 갱신이 빠진 날이다
     today = dt.datetime.now(data.KST).strftime("%Y-%m-%d")
     for d in sorted({r["date"] for r in five}):
-        if d < today and d not in done:
+        if last < d < today:
             print(f"따라잡기: {d} 마감 갱신")
             run(stock_id, dt.datetime.fromisoformat(d + "T16:00:00+09:00"), path, catchup=True)
     return path

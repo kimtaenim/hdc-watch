@@ -47,10 +47,10 @@ function spearman(a, b) {
   for (let i = 0; i < n; i++) { num += (ra[i] - ma) * (rb[i] - ma); da += (ra[i] - ma) ** 2; db += (rb[i] - ma) ** 2; }
   return num / Math.sqrt(da * db);
 }
-// 정수 프로토타입을 요일·시간대로 풀어 단계마다 코사인. 봉 = 요일 ⊕ 시간대 ⊕ 단계(세 벡터 XOR = ±1 곱)
-function askContext(counts, dv, sv, levels) {
-  const dim = dv.length, q = new Float64Array(dim);
-  for (let i = 0; i < dim; i++) q[i] = counts[i] * (dv[i] ? 1 : -1) * (sv[i] ? 1 : -1);
+// 정수 프로토타입을 시간대로 풀어 단계마다 코사인. 봉 = 시간대 ⊕ 단계. 0→-1, 1→+1로 보면 XOR로 풀기는 부호를 한 번 뒤집는 곱이다.
+function askContext(counts, sv, levels) {
+  const dim = sv.length, q = new Float64Array(dim);
+  for (let i = 0; i < dim; i++) q[i] = -counts[i] * (sv[i] ? 1 : -1);
   const nq = Math.sqrt(q.reduce((a, x) => a + x * x, 0));
   return levels.map((L) => { let d = 0; for (let i = 0; i < dim; i++) d += q[i] * (L[i] ? 1 : -1); return d / (Math.sqrt(dim) * nq); });
 }
@@ -58,11 +58,11 @@ function askContext(counts, dv, sv, levels) {
 export async function renderLab(root, ctx) {
   const { model } = ctx;
   const dim = model.dim;
-  const ladder = await H.levelVectors(model.ladder, model.levels, dim);
+  const ladder = await H.localLevels(model.ladder, model.levels, dim);
   root.replaceChildren();
 
   // ① 두 이름
-  const a = el("input", { value: "요일:수", "aria-label": "이름 A" }), b = el("input", { value: "시간대:14:00", "aria-label": "이름 B" });
+  const a = el("input", { value: "시간대:09:00", "aria-label": "이름 A" }), b = el("input", { value: "시간대:14:00", "aria-label": "이름 B" });
   const out1 = el("div");
   const run1 = async () => {
     const va = await H.makeVector(a.value, dim), vb = await H.makeVector(b.value, dim), d = H.bind(va, vb);
@@ -106,25 +106,24 @@ export async function renderLab(root, ctx) {
   root.append(box("③", "칸 수를 바꾸면 우연한 닮음이", el("div", { class: "lab-in" }, dsel), out3));
   await run3();
 
-  // ④ 프로토타입에 요일·시간대를 물으면
-  const wsel = el("select", {}, [..."월화수목금"].map((w) => el("option", { value: w }, `${w}요일`)));
+  // ④ 프로토타입에 시간대를 물으면
   const ssel = el("select", {}, model.sessions.map((s) => el("option", { value: s }, s)));
-  wsel.value = "수"; ssel.value = model.sessions.includes("14:00") ? "14:00" : model.sessions[0];
+  ssel.value = model.sessions.includes("14:00") ? "14:00" : model.sessions[0];
   const out4 = el("div");
   const run4 = async () => {
-    const dv = await H.makeVector(`요일:${wsel.value}`, dim), sv = await H.makeVector(`시간대:${ssel.value}`, dim);
-    const sims = askContext((model.memory_train || model.memory).counts, dv, sv, ladder.vectors);
+    const sv = await H.makeVector(`시간대:${ssel.value}`, dim);
+    const sims = askContext(model.memory.counts, sv, ladder.vectors);
     const best = sims.indexOf(Math.max(...sims)) + 1;
-    const lv = ctx.bars.filter((x) => x.wd === wsel.value && x.slot === ssel.value).map((x) => x.level).sort((p, q) => p - q);
+    const lv = ctx.bars.filter((x) => x.slot === ssel.value).map((x) => x.level).sort((p, q) => p - q);
     const cnt = Array.from({ length: model.levels }, (_, k) => lv.filter((x) => x === k + 1).length);
-    const med = lv.length ? lv[Math.floor((lv.length - 1) / 2)] : null;
+    const most = cnt.indexOf(Math.max(...cnt)) + 1;
     out4.replaceChildren(
       el("div", { class: "tname" }, "프로토타입에 물은 답(단계마다 닮음)"), bars(sims.map((s, k) => [`${k + 1}단계`, Math.max(0, s), r(s)]), Math.max(...sims)),
-      el("div", { class: "tname" }, `실제로 센 답(이 칸의 봉 ${lv.length}개)`), bars(cnt.map((c, k) => [`${k + 1}단계`, c, `${c}개`]), Math.max(1, ...cnt)),
-      el("div", { class: "values" }, chip("HDC 답", `${best}단계`), chip("센 답(중앙값)", med ? `${med}단계` : "없음")));
+      el("div", { class: "tname" }, `실제로 센 답(이 시간대 봉 ${lv.length}개)`), bars(cnt.map((c, k) => [`${k + 1}단계`, c, `${c}개`]), Math.max(1, ...cnt)),
+      el("div", { class: "values" }, chip("HDC 답", `${best}단계`), chip("센 답(가장 많은 단계)", lv.length ? `${most}단계` : "없음")));
   };
-  wsel.onchange = run4; ssel.onchange = run4;
-  root.append(box("④", "프로토타입에 '요일 ⊕ 시간'을 물으면", el("div", { class: "lab-in" }, wsel, ssel), out4));
+  ssel.onchange = run4;
+  root.append(box("④", "프로토타입에 '시간대'를 물으면", el("div", { class: "lab-in" }, ssel), out4));
   await run4();
 }
 
@@ -140,28 +139,26 @@ export async function renderCheck(root, ctx) {
   root.append(box("①", "거래량: HDC 점수 순서와 단순 셈 순서",
     el("div", { class: "values" }, chip("순위 상관", r(rho, 3)), chip("봉", B.length)),
     el("div", { class: "tname" }, "가장 많이 어긋난 10개"),
-    table(["봉", "단계", "HDC 순위", "셈 순위"], diff.map((x) => [`${x.date.slice(5)} ${x.wd} ${x.slot}`, x.level, Math.round(x.rh), Math.round(x.rc)]))));
+    table(["봉", "단계", "HDC 순위", "셈 순위"], diff.map((x) => [`${x.date.slice(5)} ${x.slot}`, x.level, Math.round(x.rh), Math.round(x.rc)]))));
 
-  // ② 요일·시간 칸마다 풀어 묻기
-  const ladder = await H.levelVectors(model.ladder, model.levels, dim);
+  // ② 시간대마다 풀어 묻기
+  const ladder = await H.localLevels(model.ladder, model.levels, dim);
   const rows = [];
   let ok = 0, n = 0;
-  for (const w of "월화수목금") {
-    const dv = await H.makeVector(`요일:${w}`, dim);
-    for (const s of model.sessions) {
-      const sv = await H.makeVector(`시간대:${s}`, dim);
-      const sims = askContext((model.memory_train || model.memory).counts, dv, sv, ladder.vectors);
-      const best = sims.indexOf(Math.max(...sims)) + 1;
-      const lv = B.filter((x) => x.wd === w && x.slot === s).map((x) => x.level).sort((p, q) => p - q);
-      if (!lv.length) continue;
-      const med = lv[Math.floor((lv.length - 1) / 2)];
-      n++; if (Math.abs(best - med) <= 1) ok++;
-      rows.push([`${w} ${s}`, `${best}단계`, `${med}단계`, Math.abs(best - med) <= 1 ? "" : "어긋남"]);
-    }
+  for (const s of model.sessions) {
+    const sv = await H.makeVector(`시간대:${s}`, dim);
+    const sims = askContext(model.memory.counts, sv, ladder.vectors);
+    const best = sims.indexOf(Math.max(...sims)) + 1;
+    const lv = B.filter((x) => x.slot === s).map((x) => x.level);
+    if (!lv.length) continue;
+    const cnt = Array.from({ length: model.levels }, (_, k) => lv.filter((x) => x === k + 1).length);
+    const most = cnt.indexOf(Math.max(...cnt)) + 1;
+    n++; if (Math.abs(best - most) <= 1) ok++;
+    rows.push([s, `${best}단계`, `${most}단계`, Math.abs(best - most) <= 1 ? "" : "어긋남"]);
   }
-  root.append(box("②", "요일·시간 칸마다 '평소 단계': 프로토타입에 물은 답과 센 답(중앙값)",
-    el("div", { class: "values" }, chip("1단계 이내로 맞은 칸", `${ok} / ${n}`)),
-    table(["칸", "HDC 답", "센 답", ""], rows.filter((x) => x[3]).concat(rows.filter((x) => !x[3]).slice(0, 5)), (x) => !!x[3])));
+  root.append(box("②", "시간대마다 '가장 흔한 단계': 프로토타입에 물은 답과 센 답",
+    el("div", { class: "values" }, chip("1단계 이내로 맞은 시간대", `${ok} / ${n}`)),
+    table(["시간대", "HDC 답", "센 답", ""], rows, (x) => !!x[3])));
 
   // ③ 트렌드 새 낱말
   const tr = [];

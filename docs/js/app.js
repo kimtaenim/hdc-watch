@@ -203,11 +203,10 @@ async function cached(key, fn) {
 async function setupFlow(trace, stockDir) {
   F.trace = trace;
   F.model = await getJSON(`${stockDir}/model.json`);
-  F.raw = await getJSON(`${stockDir}/raw.json`);
   const tbl = trace.steps.flatMap((x) => x.outputs).find((o) => o.name === "봉별 점수");
   const c = Object.fromEntries(tbl.columns.map((k, i) => [k, i]));
-  F.bars = tbl.rows.map((r) => ({ date: r[c["날짜"]], wd: r[c["요일"]], slot: r[c["시간대"]], vol: r[c["거래량"]], ratio: r[c["배율"]],
-    level: r[c["단계"]], score: r[c["점수"]], scoreBin: r[c["이진 점수"]], rank: r[c["순위"]], verdict: r[c["판정"]] }));
+  F.bars = tbl.rows.map((r) => ({ date: r[c["날짜"]], wd: r[c["요일"]], slot: r[c["시간대"]], vol: r[c["거래량"]], n5: r[c["5분봉 수"]],
+    median: r[c["중앙값"]], ratio: r[c["배율"]], level: r[c["단계"]], score: r[c["점수"]], scoreBin: r[c["이진 점수"]], rank: r[c["순위"]], verdict: r[c["판정"]] }));
   const dates = [...new Set(F.bars.map((b) => b.date))].sort().reverse();
   const rare = F.bars.find((b) => b.rank === 1);
   const sel = $("#pick-date");
@@ -232,19 +231,16 @@ async function drawFlow() {
   const slots = day.map((b) => b.slot);
   const hi = slots.indexOf(bar.slot);
   const go = (i) => { F.slot = slots[i]; drawFlow(); };
-  const raw = Object.fromEntries(F.raw.slots.filter((r) => r.date === F.date).map((r) => [r.slot, r]));
   const ol = $("#flow");
   ol.replaceChildren(el("li", { class: "hint" }, "벡터를 만드는 중..."));
 
-  const ladder = await cached("ladder", () => H.levelVectors(m.ladder, m.levels, dim));
-  const dayV = await cached(`d${bar.wd}`, () => H.makeVector(`요일:${bar.wd}`, dim));
+  const ladder = await cached("ladder", () => H.localLevels(m.ladder, m.levels, dim));
   const hv = {};
   for (const h of slots) hv[h] = await cached(`h${h}`, () => H.makeVector(`시간대:${h}`, dim));
-  const full = H.Memory.fromJSON(m.memory_train || m.memory);
   // 그날 봉마다 브라우저에서 다시 채점(자기 제외)
   const scoreOf = async (b) => {
-    const v = H.bind(H.bind(dayV, hv[b.slot]), ladder.vectors[b.level - 1]);
-    const mem = H.Memory.fromJSON(m.memory_train || m.memory); mem.add(v, -1);
+    const v = H.bind(hv[b.slot], ladder.vectors[b.level - 1]);
+    const mem = H.Memory.fromJSON(m.memory); mem.add(v, -1);
     let dot = 0, sq = 0;
     for (let i = 0; i < dim; i++) { const c = mem.counts[i]; dot += (v[i] ? 1 : -1) * c; sq += c * c; }
     const proto = await mem.toVector();
@@ -254,7 +250,6 @@ async function drawFlow() {
   for (const b of day) res[b.slot] = await scoreOf(b);
   const r = res[bar.slot];
   const lv = ladder.vectors[bar.level - 1];
-  const ds = H.bind(dayV, hv[bar.slot]);
   const diff = H.bind(r.v, r.proto);
   const same = (a, b) => Math.abs(a - b) < 1e-4;
   const allOk = day.every((b) => same(res[b.slot].sim, b.score) && same(res[b.slot].simBin, b.scoreBin));
@@ -262,20 +257,23 @@ async function drawFlow() {
   const S = (test) => stepOf(t, test);
 
   ol.replaceChildren(
-    card("①", "받은 자료 (5분봉을 시간대별로 합침)", "일반 계산", S((s) => s.name.startsWith("원자료")),
-      colTable(["시간", "거래량", "5분봉 수"], slots.map((h) => [h, raw[h]?.volume ?? 0, raw[h]?.n5 ?? 0]), hi, go)),
-    card("②", "평소 거래량 (학습 기간 중앙값)", "일반 계산", S((s) => s.name.includes("중앙값")),
-      colTable(["시간", "중앙값"], slots.map((h) => [h, Math.round(m.medians[h].median)]), hi, go)),
+    card("①", "받은 자료 (5분봉을 30분씩 합침)", "일반 계산", S((s) => s.name.startsWith("원자료")),
+      colTable(["시간", "거래량", "5분봉 수"], day.map((b) => [b.slot, b.vol, b.n5]), hi, go)),
+    card("②", `평소 거래량 (그날 앞선 ${m.window_days}거래일 중앙값)`, "일반 계산", S((s) => s.name.includes("중앙값")),
+      colTable(["시간", "중앙값"], day.map((b) => [b.slot, Math.round(b.median)]), hi, go)),
     card("③", "평소의 몇 배 → 12단계", "일반 계산", S((s) => s.name.includes("단계 나누기")),
       colTable(["시간", "배율", "단계"], day.map((b) => [b.slot, r2(b.ratio, 2), b.level]), hi, go),
       el("p", { class: "hint" }, "줄을 누르면 그 시간 봉을 아래 ④-⑦에서 따라갑니다.")),
     card("④", `${bar.slot} 봉의 재료 벡터 꺼내기`, "벡터 생성", S((s) => s.op === "벡터 생성"),
-      bitRows([{ name: `요일:${bar.wd}`, bits: dayV }, { name: `시간대:${bar.slot}`, bits: hv[bar.slot] },
-        { name: `${bar.level}단계`, bits: lv }], dim)),
+      bitRows([{ name: `시간대:${bar.slot}`, bits: hv[bar.slot] }, { name: `${bar.level}단계`, bits: lv }], dim),
+      el("p", { class: "hint" }, "단계 벡터는 바로 옆 단계와만 절반이 같다:"),
+      bitRows([bar.level > 1 ? { name: `${bar.level - 1}단계`, bits: ladder.vectors[bar.level - 2] } : null,
+        { name: `${bar.level}단계`, bits: lv },
+        bar.level < m.levels ? { name: `${bar.level + 1}단계`, bits: ladder.vectors[bar.level] } : null].filter(Boolean), dim),
+      el("div", { class: "values" }, bar.level > 1 ? el("span", { class: "chip" }, `${bar.level - 1}단계와 닮음 `, el("b", {}, fmt(Number(H.similarity(lv, ladder.vectors[bar.level - 2]).toFixed(3))))) : null,
+        bar.level < m.levels - 1 ? el("span", { class: "chip" }, `${bar.level + 2}단계와 닮음 `, el("b", {}, fmt(Number(H.similarity(lv, ladder.vectors[bar.level + 1]).toFixed(3))))) : null)),
     card("⑤", "묶기 (XOR)", "묶기", S((s) => s.op === "묶기"),
-      bitRows([{ name: `요일:${bar.wd}`, bits: dayV }, { name: `시간대:${bar.slot}`, bits: hv[bar.slot] },
-        { name: "요일 ⊕ 시간대", bits: ds, line: true }], dim),
-      bitRows([{ name: "요일 ⊕ 시간대", bits: ds }, { name: `${bar.level}단계`, bits: lv },
+      bitRows([{ name: `시간대:${bar.slot}`, bits: hv[bar.slot] }, { name: `${bar.level}단계`, bits: lv },
         { name: "봉 벡터", bits: r.v, line: true }], dim)),
     card("⑥", `프로토타입 (${fmt(r.mem.n)}개 봉의 합, 이 봉 제외)`, "더하기", S((s) => s.op === "더하기"),
       bitRows([{ name: "정수 프로토타입", vals: r.mem.counts }, { name: "이진 프로토타입", bits: r.proto, line: true }], dim, 3, 3)),
@@ -291,7 +289,7 @@ async function drawFlow() {
     card("⑧", "그날의 점수와 판정", "일반 계산", S((s) => s.name.startsWith("판정")),
       colTable(["시간", "정수 점수", "이진 점수", "판정", "순위"],
         day.map((b) => [b.slot, r2(res[b.slot].sim, 3), r2(res[b.slot].simBin, 3), b.verdict, b.rank]), hi, go),
-      el("p", { class: "hint" }, `순위는 학습 기간 ${F.bars.length}개 봉 중 정수 점수가 낮은 순.`),
+      el("p", { class: "hint" }, `순위는 최근 ${m.window_days}거래일 ${F.bars.length}개 봉 중 정수 점수가 낮은 순. 판정은 평소보다 많은 봉에만 준다. 이 표는 지금 프로토타입으로 다시 잰 것이라, 그날 당일의 판정(위 그래프)과 다를 수 있다.`),
       el("div", { class: "values" }, el("span", { class: "chip" }, "이상 경계 ", el("b", {}, fmt(th.alert))),
         el("span", { class: "chip" }, "주의 경계 ", el("b", {}, fmt(th.watch)))),
       el("div", { class: "check" }, `파이썬 계산과 이 브라우저 계산(그날 ${day.length}개 봉, 두 점수) `,
@@ -303,40 +301,27 @@ async function drawFlow() {
 const V = { days: [], byDate: {}, medians: {}, selected: null };
 
 async function setupVol(trace, stockDir, model, today) {
-  const tbl = trace.steps.flatMap((x) => x.outputs).find((o) => o.name === "봉별 점수");
-  const c = Object.fromEntries(tbl.columns.map((k, i) => [k, i]));
-  const raw = await getJSON(`${stockDir}/raw.json`);
-  const price = Object.fromEntries((raw.slots || []).map((r) => [`${r.date} ${r.slot}`, r]));
-  const by = {};
-  for (const r of tbl.rows) {
-    const d = r[c["날짜"]], s = r[c["시간대"]], p = price[`${d} ${s}`];
-    (by[d] ||= []).push({ date: d, slot: s, volume: r[c["거래량"]], ratio: r[c["배율"]], verdict: r[c["판정"]], status: "확정",
-      open: p?.open ?? null, close: p?.close ?? null });
-  }
-  const liveDates = (model.history || []).filter((h) => h.kind === "장 마감 갱신").map((h) => h.date);
-  if (today) liveDates.push(today.date);
-  for (const d of [...new Set(liveDates)]) {
-    if (by[d]) continue;
-    try {
-      const day = d === today?.date ? today : await getJSON(`${stockDir}/live/${d}.json`);
-      by[d] = day.bars.filter((b) => b.status !== "아직").map((b) => ({ ...b }));
-    } catch {}
-  }
-  for (const k of Object.keys(by)) by[k].sort((a, b) => a.slot.localeCompare(b.slot));
-  V.byDate = by;
+  V.dir = stockDir;
+  V.byDate = {};
   V.medians = Object.fromEntries(Object.entries(model.medians).map(([k, v]) => [k, v.median]));
-  V.days = Object.keys(by).sort().map((d) => {
-    const bs = by[d], last = [...bs].reverse().find((b) => b.close != null);
-    return { date: d, close: last?.close ?? null, alert: bs.filter((b) => b.verdict === "이상").length, watch: bs.filter((b) => b.verdict === "주의").length };
-  });
+  V.days = await getJSON(`${stockDir}/days.json`);
+  if (today && !V.days.some((d) => d.date === today.date)) {
+    const bs = today.bars.filter((b) => b.status !== "아직"), first = bs.find((b) => b.open != null), last = [...bs].reverse().find((b) => b.close != null);
+    V.days.push({ date: today.date, open: first?.open ?? null, close: last?.close ?? null,
+      alert: bs.filter((b) => b.verdict === "이상").length, watch: bs.filter((b) => b.verdict === "주의").length });
+  }
+  if (today) V.byDate[today.date] = today.bars.filter((b) => b.status !== "아직");
   $("#vol-title").textContent = `거래량 이상: ${trace.subject.name}`;
-  pickVolDay(V.days.at(-1).date);
+  await pickVolDay(V.days.at(-1).date);
 }
 
-function pickVolDay(date) {
+async function pickVolDay(date) {
   V.selected = date;
+  if (!V.byDate[date]) {
+    try { V.byDate[date] = (await getJSON(`${V.dir}/live/${date}.json`)).bars.filter((b) => b.status !== "아직"); } catch { V.byDate[date] = []; }
+  }
   $("#vol-over").replaceChildren(overviewChart(V.days, date, pickVolDay),
-    el("p", { class: "hint" }, "빨간 점: 이상이 있던 날, 주황 점: 주의가 있던 날. 그래프를 누르면 그날을 아래에 보입니다."));
+    el("p", { class: "hint" }, "빨간 점: 이상이 있던 날, 주황 점: 주의가 있던 날. 그래프를 누르면 그날을 아래에 보입니다. 판정은 그 전날까지의 최근 60거래일 기준이고, 평소보다 많은 30분에만 줍니다."));
   const bs = V.byDate[date] || [];
   const first = bs.find((b) => b.open != null), last = [...bs].reverse().find((b) => b.close != null);
   const wd = "일월화수목금토"[new Date(date + "T00:00:00Z").getUTCDay()];  // 보는 사람의 시간대와 무관하게
@@ -345,8 +330,9 @@ function pickVolDay(date) {
     ` 시가 ${first ? Math.round(first.open).toLocaleString("ko-KR") : "-"}원 → 종가 ${last ? Math.round(last.close).toLocaleString("ko-KR") : "-"}원`,
     first && last ? ` (${last.close >= first.open ? "+" : ""}${(((last.close - first.open) / first.open) * 100).toFixed(1)}%)` : "",
     `, 이상 ${nA}개, 주의 ${nW}개`);
-  $("#vol-day").replaceChildren(dayCharts(bs, V.medians), el("div", { class: "tname" }, "주의·이상인 30분"), dayTable(bs, V.medians, true),
-    el("details", { class: "more" }, el("summary", {}, "이날 30분 모두 보기"), dayTable(bs, V.medians, false)));
+  const meds = { ...V.medians, ...Object.fromEntries(bs.filter((b) => b.median != null).map((b) => [b.slot, b.median])) };
+  $("#vol-day").replaceChildren(dayCharts(bs, meds), el("div", { class: "tname" }, "주의·이상인 30분"), dayTable(bs, meds, true),
+    el("details", { class: "more" }, el("summary", {}, "이날 30분 모두 보기"), dayTable(bs, meds, false)));
   if (V.byDate[date] && $("#pick-date") && [...$("#pick-date").options].some((o) => o.value === date)) {
     $("#pick-date").value = date; F.date = date; F.slot = null;
     if ($("#flow-wrap").open) drawFlow();

@@ -68,3 +68,22 @@ def level_vectors(name: str, levels: int = 12, dim: int = D):
         vectors.append(v)
         flips.append(cells)
     return vectors, flips
+
+
+def local_level_vectors(name: str, levels: int = 12, dim: int = D):
+    """이웃 단계만 닮는 수준 벡터(2026-12-16).
+
+    조각 j(0부터 levels까지) = make_vector(name + "|조각" + j, dim/2). 짝수 조각은 앞 절반, 홀수 조각은 뒤 절반 자리에 둔다.
+    k단계(1부터) = 조각 k-1과 조각 k를 제자리에 놓은 것.
+      바로 옆 단계와는 조각 하나(절반)를 같이 써서 유사도 약 0.5,
+      두 단계 이상 떨어지면 같이 쓰는 조각이 없어 유사도 0 근처다.
+    돌려주는 값: (벡터 목록, 조각 목록)
+    """
+    half = dim // 2
+    pieces = [make_vector(f"{name}|조각{j}", half) for j in range(levels + 1)]
+    vectors = []
+    for k in range(1, levels + 1):
+        a, b = k - 1, k
+        even, odd = (a, b) if a % 2 == 0 else (b, a)
+        vectors.append(np.concatenate([pieces[even], pieces[odd]]))
+    return vectors, pieces

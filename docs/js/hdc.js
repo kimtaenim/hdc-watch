@@ -59,6 +59,22 @@ export async function levelVectors(name, levels = 12, dim = D) {
   return { vectors, flips };
 }
 
+// 이웃 단계만 닮는 수준 벡터(파이썬 hdc/vectors.py local_level_vectors와 같다).
+// 조각 j = makeVector(name|조각j, dim/2). 짝수 조각은 앞 절반, 홀수 조각은 뒤 절반. k단계 = 조각 k-1과 조각 k.
+export async function localLevels(name, levels = 12, dim = D) {
+  const half = Math.floor(dim / 2);
+  const pieces = [];
+  for (let j = 0; j <= levels; j++) pieces.push(await makeVector(`${name}|조각${j}`, half));
+  const vectors = [];
+  for (let k = 1; k <= levels; k++) {
+    const [even, odd] = (k - 1) % 2 === 0 ? [k - 1, k] : [k, k - 1];
+    const v = new Uint8Array(dim);
+    v.set(pieces[even], 0); v.set(pieces[odd], half);
+    vectors.push(v);
+  }
+  return { vectors, pieces };
+}
+
 // 묶기 = XOR. 풀기도 같은 XOR.
 export function bind(a, b) {
   const out = new Uint8Array(a.length);

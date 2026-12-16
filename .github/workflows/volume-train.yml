@@ -1,10 +1,10 @@
-# 거래량 모델 최초 학습(수동 버튼). Actions 탭 → "거래량 학습" → Run workflow
+# 거래량 기준 다시 세우기(수동 버튼). 평소에는 장 마감 때 자동으로 한다. Actions 탭 → "거래량 학습" → Run workflow
 name: 거래량 학습
 on:
   workflow_dispatch:
     inputs:
       end:
-        description: "학습 마지막 날(YYYY-MM-DD). 비우면 일별 거래량이 확정된 가장 최근 날"
+        description: "기준 마지막 날(YYYY-MM-DD). 비우면 쌓인 봉의 마지막 날"
         required: false
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
       - run: python -m unittest discover -s tests
       - name: 학습
         run: |
-          if [ -n "${{ inputs.end }}" ]; then python -m volume.train --end "${{ inputs.end }}"; else python -m volume.train; fi
+          if [ -n "${{ inputs.end }}" ]; then python -m volume.train --asof "${{ inputs.end }}"; else python -m volume.train; fi
       - name: 결과 커밋
         run: |
           git config user.name "github-actions[bot]"

@@ -47,24 +47,43 @@ class TestBars(unittest.TestCase):
 
 class TestModel(unittest.TestCase):
     def test_rare_level_scores_lower(self):
-        """같은 요일·시간대에 6단계만 쌓인 기억에서, 6단계 새 봉은 높게, 12단계 새 봉은 낮게 나와야 한다."""
+        """같은 시간대에 6단계만 쌓인 프로토타입에서, 6단계 새 봉은 높게, 7단계는 그다음, 12단계는 0 근처여야 한다."""
         cb = model.Codebook(SESSIONS, 12, 10000)
-        bars = [{"weekday": wd, "slot": h, "level": 6} for wd in "월화수목금" for h in SESSIONS for _ in range(5)]
+        bars = [{"slot": h, "level": 6} for h in SESSIONS for _ in range(5)]
         mem = model.train(cb, bars)
-        mv = mem.to_vector()
-        usual = model.score(mv, model.bar_vector(cb, "수", "14:00", 6))
-        near = model.score(mv, model.bar_vector(cb, "수", "14:00", 7))
-        rare = model.score(mv, model.bar_vector(cb, "수", "14:00", 12))
+        usual = model.counter_score(mem.counts, model.bar_vector(cb, "14:00", 6))
+        near = model.counter_score(mem.counts, model.bar_vector(cb, "14:00", 7))
+        far = model.counter_score(mem.counts, model.bar_vector(cb, "14:00", 8))
+        rare = model.counter_score(mem.counts, model.bar_vector(cb, "14:00", 12))
         self.assertGreater(usual, near)
-        self.assertGreater(near, rare)
+        self.assertGreater(near, far)
+        self.assertLess(abs(far), 0.05)
+        self.assertLess(abs(rare), 0.05)
+
+    def test_local_levels(self):
+        """이웃 단계만 닮는다: 바로 옆 약 0.5, 두 단계 이상 0 근처."""
+        cb = model.Codebook(SESSIONS, 12, 10000)
+        for k in range(1, 12):
+            self.assertAlmostEqual(similarity(cb.level(k), cb.level(k + 1)), 0.5, delta=0.05)
+        for k in range(1, 11):
+            self.assertLess(abs(similarity(cb.level(k), cb.level(k + 2))), 0.05)
 
     def test_leave_one_out_equals_training_without_it(self):
         cb = model.Codebook(SESSIONS, 12, 2000)
-        bars = [{"weekday": wd, "slot": SESSIONS[i % 12], "level": 1 + i % 12} for i, wd in enumerate("월화수목금" * 7)]
+        bars = [{"slot": SESSIONS[i % 12], "level": 1 + (i * 5) % 12} for i in range(35)]
         mem = model.train(cb, bars)
-        v = model.bar_vector(cb, bars[3]["weekday"], bars[3]["slot"], bars[3]["level"])
+        v = model.bar_vector(cb, bars[3]["slot"], bars[3]["level"])
         without = model.train(cb, bars[:3] + bars[4:])
         self.assertEqual(model.score_leave_one_out(mem, v), similarity(v, without.to_vector()))
+        self.assertEqual(model.counter_score_leave_one_out(mem, v), model.counter_score(without.counts, v))
+
+    def test_judge_only_high_side(self):
+        from volume.train import judge
+        th = {"alert": 0.02, "watch": 0.05}
+        self.assertEqual(judge(0.01, 20.0, th), "이상")
+        self.assertEqual(judge(0.03, 20.0, th), "주의")
+        self.assertEqual(judge(0.01, 0.01, th), "평소")  # 거래가 마른 봉은 판정하지 않는다
+        self.assertEqual(judge(0.2, 20.0, th), "평소")
 
     def test_spearman(self):
         self.assertAlmostEqual(model.spearman([1, 2, 3, 4], [10, 20, 30, 40]), 1.0)

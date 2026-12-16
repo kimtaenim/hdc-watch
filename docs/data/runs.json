@@ -9341,5 +9341,14 @@
   ],
   "trace": "data/trend/traces/trend-20261216.json",
   "note": "새 제목 630개"
+ },
+ {
+  "at": "2026-12-16T19:38:19+09:00",
+  "kind": "volume.train",
+  "subject": "045510.KQ",
+  "fetched": {},
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/train-rolling.json",
+  "note": "기준 다시 세우기(2026-12-16까지 60일)"
  }
 ]
