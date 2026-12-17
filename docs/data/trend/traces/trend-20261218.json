@@ -14,8 +14,8 @@
    "bess"
   ]
  },
- "started_at": "2026-12-18T06:33:30+09:00",
- "finished_at": "2026-12-18T06:35:07+09:00",
+ "started_at": "2026-12-18T07:20:00+09:00",
+ "finished_at": "2026-12-18T07:21:34+09:00",
  "params": {
   "D": 10000,
   "date": "2026-12-18",
@@ -175,12 +175,12 @@
     {
      "type": "value",
      "name": "새로 쌓은 제목",
-     "value": 369
+     "value": 82
     },
     {
      "type": "value",
      "name": "최근 7일 제목",
-     "value": 10655
+     "value": 10737
     },
     {
      "type": "value",
@@ -204,33 +204,33 @@
      "rows": [
       [
        "2026-12-18",
-       "01:40",
-       "DCD",
-       "Boldyn Networks to build shared 5G mobile network across London Heathrow Airport"
+       "06:40",
+       "서울경제",
+       "페루 청년들의 한국어 실력…김혜경 여사 “감동과 위로 받아”"
       ],
       [
        "2026-12-18",
-       "01:20",
-       "DCD",
-       "Eaton launches NeoCore medium-voltage solid state transformer system"
+       "06:39",
+       "서울경제",
+       "美 사모대출 리스크 커져…아시아 시장, 안전성·수익성 모두 주목할만 [시그널]"
       ],
       [
        "2026-12-18",
-       "01:01",
-       "DCD",
-       "ABB to invest $200m to bolster European production capacity of critical power infrastructure, including new Infinitus DC portfolio"
+       "06:34",
+       "서울경제",
+       "AI가 또…中 수학자, 코덱스로 ‘암호 해독’ 이론적 지름길 찾아"
       ],
       [
        "2026-12-18",
-       "00:57",
-       "DCD",
-       "QuantumCT purchases $15m gate-model quantum computer from D-Wave"
+       "07:12",
+       "Electrek",
+       "BMW’s new iX4 promises 400+ miles of range, and it’s almost here [Images]"
       ],
       [
        "2026-12-18",
-       "00:28",
-       "DCD",
-       "From the parking lot to the server rack"
+       "06:38",
+       "Electrek",
+       "Wawa now offers EV charging at 1 in 4 stores"
       ]
      ]
     }
@@ -15108,27 +15108,27 @@
   },
   "failures": [
    {
-    "at": "2026-12-18T06:34:04+09:00",
+    "at": "2026-12-18T07:20:31+09:00",
     "what": "RSS 수집",
     "detail": "한국경제 https://www.hankyung.com/feed/all-news: HTTPError: HTTP Error 403: Forbidden"
    },
    {
-    "at": "2026-12-18T06:34:04+09:00",
+    "at": "2026-12-18T07:20:31+09:00",
     "what": "RSS 수집",
     "detail": "한국경제 https://www.hankyung.com/feed/it: HTTPError: HTTP Error 403: Forbidden"
    },
    {
-    "at": "2026-12-18T06:34:04+09:00",
+    "at": "2026-12-18T07:20:31+09:00",
     "what": "RSS 수집",
     "detail": "전자신문 https://rss.etnews.com/Section901.xml: URLError: <urlopen error timed out>"
    },
    {
-    "at": "2026-12-18T06:34:04+09:00",
+    "at": "2026-12-18T07:20:31+09:00",
     "what": "RSS 수집",
     "detail": "The Robot Report https://www.therobotreport.com/feed/: HTTPError: HTTP Error 403: Forbidden"
    },
    {
-    "at": "2026-12-18T06:34:04+09:00",
+    "at": "2026-12-18T07:20:31+09:00",
     "what": "RSS 수집",
     "detail": "Mobile Robot Guide https://www.mobilerobotguide.com/feed/: HTTPError: HTTP Error 403: Forbidden"
    }
