@@ -21,7 +21,14 @@ const el = (tag, attrs = {}, ...kids) => {
 const won = (v) => (v == null ? "-" : `${Math.round(v).toLocaleString("ko-KR")}원`);
 const num = (v) => (v == null ? "-" : Math.round(v).toLocaleString("ko-KR"));
 const pct = (a, b) => (a && b ? `${b >= a ? "+" : ""}${(((b - a) / a) * 100).toFixed(1)}%` : "-");
-const VERDICT_CLASS = { "이상": "v-alert", "주의": "v-watch", "평소": "v-normal" };
+const VERDICT_CLASS = { "이상": "v-alert", "주의": "v-watch", "평소": "v-normal", "큼·흔함": "v-common" };
+// 평소의 BIG배 이상인데 판정이 '평소'인 봉: 크지만 그 시간대엔 흔했던 것. 화면에서 따로 보인다(2026-12-18).
+export const BIG = 8;
+const shown = (b) => (b.verdict === "평소" && b.ratio != null && b.ratio >= BIG ? "큼·흔함" : b.verdict);
+const seen = (b) => `앞선 60거래일 같은 시간에 같은 크기 ${b.same_level}번, 한 단계 차이 ${b.similar - b.same_level}번`;
+const why = (b) => b.similar == null || b.same_level == null ? "" : shown(b) === "큼·흔함"
+  ? `평소의 ${b.ratio.toFixed(1)}배지만 ${seen(b)} 있어 드물지 않음`
+  : (b.verdict === "이상" || b.verdict === "주의") ? `평소의 ${b.ratio.toFixed(1)}배, ${seen(b)}뿐` : "";
 
 // 눈금: 보기 좋은 간격 3-5개
 function ticks(lo, hi, n = 4) {
@@ -106,7 +113,8 @@ export function dayCharts(bars, medians) {
     const b = bars[i];
     return [el("b", {}, b.slot), el("div", {}, `가격 ${won(b.open)} → ${won(b.close)} (${pct(b.open, b.close)})`),
       el("div", {}, `거래량 ${num(b.volume)}주, 평소(${num(medians[b.slot])}주)의 ${b.ratio == null ? "-" : b.ratio.toFixed(1)}배`),
-      el("div", {}, `판정 ${b.verdict ?? "-"}${b.status && b.status !== "확정" ? ` (${b.status})` : ""}`)];
+      el("div", {}, `판정 ${shown(b) ?? "-"}${b.status && b.status !== "확정" ? ` (${b.status})` : ""}`),
+      why(b) ? el("div", {}, why(b)) : null].filter(Boolean);
   };
   const ps = svg("svg", { viewBox: `0 0 ${P.w} ${P.h}`, class: "plot", role: "img", "aria-label": "30분마다 주가" });
   if (closes.length) {
@@ -130,12 +138,12 @@ export function dayCharts(bars, medians) {
   const bw = Math.min(16, band * 0.62);
   bars.forEach((b, i) => {
     const x = X(i) - bw / 2, top = VY(b.volume || 0), base = VY(0), h = Math.max(0, base - top), rr = Math.min(4, h, bw / 2);
-    if (h > 0) vs.append(svg("path", { class: `vbar ${VERDICT_CLASS[b.verdict] || "v-normal"}${b.status === "잠정" ? " provisional" : ""}`,
+    if (h > 0) vs.append(svg("path", { class: `vbar ${VERDICT_CLASS[shown(b)] || "v-normal"}${b.status === "잠정" ? " provisional" : ""}`,
       d: `M${x},${base} V${top + rr} Q${x},${top} ${x + rr},${top} H${x + bw - rr} Q${x + bw},${top} ${x + bw},${top + rr} V${base} Z` }));
     const m = medians[b.slot];
     if (m) vs.append(svg("line", { x1: X(i) - band * 0.45, x2: X(i) + band * 0.45, y1: VY(m), y2: VY(m), class: "median-tick" }));
-    if (b.verdict === "이상" || b.verdict === "주의") vs.append(svg("text", { x: X(i), y: top - 4, class: "mark-label", "text-anchor": "middle" },
-      document.createTextNode(b.verdict)));
+    if (shown(b) !== "평소" && VERDICT_CLASS[shown(b)]) vs.append(svg("text", { x: X(i), y: top - 4, class: "mark-label", "text-anchor": "middle" },
+      document.createTextNode(shown(b) === "큼·흔함" ? "흔함" : shown(b))));
     if (i % 2 === 0) vs.append(svg("text", { x: X(i), y: V.h - 6, class: "axis", "text-anchor": "middle" }, document.createTextNode(b.slot)));
   });
   vs.append(svg("line", { x1: V.pad.l, x2: V.w - V.pad.r, y1: VY(0), y2: VY(0), class: "baseline" }));
@@ -153,7 +161,8 @@ export function dayCharts(bars, medians) {
     s.append(hit);
   }
   const legend = el("div", { class: "legend" },
-    el("span", {}, el("i", { class: "sw v-normal" }), "평소"), el("span", {}, el("i", { class: "sw v-watch" }), "주의"),
+    el("span", {}, el("i", { class: "sw v-normal" }), "평소"), el("span", {}, el("i", { class: "sw v-common" }), `${BIG}배 이상이지만 흔함`),
+    el("span", {}, el("i", { class: "sw v-watch" }), "주의"),
     el("span", {}, el("i", { class: "sw v-alert" }), "이상"), el("span", {}, el("i", { class: "sw median" }), "평소 거래량(중앙값)"));
   host.wrap.prepend(ps, vs, legend);
   return host.wrap;
@@ -161,14 +170,16 @@ export function dayCharts(bars, medians) {
 
 // 그날의 표: 시간, 거래량, 평소의 몇 배, 가격, 등락, 판정
 export function dayTable(bars, medians, onlyFlagged) {
-  const rows = onlyFlagged ? bars.filter((b) => b.verdict === "이상" || b.verdict === "주의") : bars;
+  const rows = onlyFlagged ? bars.filter((b) => shown(b) !== "평소" && VERDICT_CLASS[shown(b)]) : bars;
   const noData = bars.filter((b) => b.status === "자료 없음" || b.volume == null).map((b) => b.slot);
-  if (!rows.length) return el("p", { class: "hint" }, "이날은 모든 30분이 평소였습니다.", noData.length ? ` (자료 없는 칸: ${noData.join(", ")})` : "");
-  return el("div", { class: "table-wrap flat" }, el("table", { class: "coltable" },
+  if (!rows.length) return el("p", { class: "hint" }, `이날은 주의·이상도, 평소의 ${BIG}배 이상인 30분도 없었습니다.`, noData.length ? ` (자료 없는 칸: ${noData.join(", ")})` : "");
+  const notes = onlyFlagged ? rows.filter((b) => why(b)).map((b) => el("li", {}, el("b", {}, b.slot), ` ${why(b)}`)) : [];
+  return el("div", {}, el("div", { class: "table-wrap flat" }, el("table", { class: "coltable" },
     el("thead", {}, el("tr", {}, ["시간", "거래량", "평소의", "가격", "등락", "판정"].map((h) => el("th", {}, h)))),
     el("tbody", {}, rows.map((b) => el("tr", {},
       el("th", {}, b.slot), el("td", {}, num(b.volume)), el("td", {}, b.ratio == null ? "-" : `${b.ratio.toFixed(1)}배`),
       el("td", {}, won(b.close)), el("td", {}, pct(b.open, b.close)),
-      el("td", {}, el("span", { class: `badge ${VERDICT_CLASS[b.verdict] || ""}` }, b.verdict ? (b.verdict === "이상" ? "▲ 이상" : b.verdict === "주의" ? "● 주의" : "평소") : "-",
-        b.status && b.status !== "확정" ? ` (${b.status})` : "")))))));
+      el("td", {}, el("span", { class: `badge ${VERDICT_CLASS[shown(b)] || ""}` }, shown(b) ? (shown(b) === "이상" ? "▲ 이상" : shown(b) === "주의" ? "● 주의" : shown(b)) : "-",
+        b.status && b.status !== "확정" ? ` (${b.status})` : ""))))))),
+    notes.length ? el("ul", { class: "why-list" }, notes) : null);
 }

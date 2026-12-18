@@ -331,7 +331,7 @@ async function pickVolDay(date) {
     first && last ? ` (${last.close >= first.open ? "+" : ""}${(((last.close - first.open) / first.open) * 100).toFixed(1)}%)` : "",
     `, 이상 ${nA}개, 주의 ${nW}개`);
   const meds = { ...V.medians, ...Object.fromEntries(bs.filter((b) => b.median != null).map((b) => [b.slot, b.median])) };
-  $("#vol-day").replaceChildren(dayCharts(bs, meds), el("div", { class: "tname" }, "주의·이상인 30분"), dayTable(bs, meds, true),
+  $("#vol-day").replaceChildren(dayCharts(bs, meds), el("div", { class: "tname" }, "주의·이상, 그리고 평소의 8배 이상인 30분"), dayTable(bs, meds, true),
     el("details", { class: "more" }, el("summary", {}, "이날 30분 모두 보기"), dayTable(bs, meds, false)));
   if (V.byDate[date] && $("#pick-date") && [...$("#pick-date").options].some((o) => o.value === date)) {
     $("#pick-date").value = date; F.date = date; F.slot = null;

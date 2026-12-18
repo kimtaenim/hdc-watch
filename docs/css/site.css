@@ -3,6 +3,8 @@
   --status-warning: #fab219;
   --status-critical: #d03b3b;
   --bar-neutral: #b9b7ae;
+  --bar-common: #6f8fb0;
+  --bar-common-ink: #3f6589;
   --grid-line: #e1e0d9;
   --axis-ink: #898781;
   --bg: #f7f6f2;
@@ -26,6 +28,8 @@
   :root {
     --series-1: #3987e5;
     --bar-neutral: #5d5c57;
+    --bar-common: #6f8fb0;
+    --bar-common-ink: #9db8d4;
     --grid-line: #2c2c2a;
     --bg: #161614;
     --card: #1f1f1c;
@@ -188,6 +192,7 @@ th { position: sticky; top: 0; background: var(--card); }
 .plot .dot.v-alert, .plot .vbar.v-alert { fill: var(--status-critical); }
 .plot .dot.v-watch, .plot .vbar.v-watch { fill: var(--status-warning); }
 .plot .vbar.v-normal { fill: var(--bar-neutral); }
+.plot .vbar.v-common { fill: var(--bar-common); }
 .plot .vbar.provisional { opacity: .45; }
 .plot .median-tick { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 3 2; }
 .plot .mark-label { fill: var(--ink); font-size: 9px; font-weight: 600; }
@@ -199,6 +204,7 @@ th { position: sticky; top: 0; background: var(--card); }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .76rem; color: var(--muted); margin: 2px 0 6px; }
 .legend .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
 .legend .sw.v-normal { background: var(--bar-neutral); }
+.legend .sw.v-common { background: var(--bar-common); }
 .legend .sw.v-watch { background: var(--status-warning); }
 .legend .sw.v-alert { background: var(--status-critical); }
 .legend .sw.median { height: 0; border-top: 2px dashed var(--ink); border-radius: 0; vertical-align: 3px; }
@@ -245,3 +251,7 @@ th { position: sticky; top: 0; background: var(--card); }
 
 .hbar .hl { width: 7.5em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hbar .hv { flex: 0 0 6.8em; white-space: nowrap; font-size: .74rem; }
+
+.badge.v-common { color: var(--bar-common-ink); }
+.why-list { margin: 6px 0 0; padding-left: 18px; font-size: .84rem; color: var(--muted, inherit); }
+.why-list li { margin: 3px 0; }

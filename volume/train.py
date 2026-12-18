@@ -159,8 +159,14 @@ def judge(score, ratio, th):
     return "이상" if score <= th["alert"] else "주의" if score <= th["watch"] else "평소"
 
 
-def score_bars(cb, mem, bars, th, loo=False, with_bin=True):
-    """봉마다 정수 점수(본), 이진 점수(비교용), 판정을 붙인다. loo=True면 그 봉 자신을 빼고 잰다."""
+def similar_count(ref, slot, level):
+    """화면 설명용 단순 셈: 기준 기간에 같은 시간대, 단계 차이 1 이내인 봉 수(점수가 사실상 세는 것)."""
+    return sum(1 for r in ref if r["slot"] == slot and r.get("level") is not None and abs(r["level"] - level) <= 1)
+
+
+def score_bars(cb, mem, bars, th, loo=False, with_bin=True, ref=None):
+    """봉마다 정수 점수(본), 이진 점수(비교용), 판정을 붙인다. loo=True면 그 봉 자신을 빼고 잰다.
+    ref(기준 기간 봉 목록)를 주면 화면 설명용으로 '비슷한 크기가 같은 시간대에 몇 번 있었나'도 붙인다."""
     proto = None if loo or not with_bin else mem.to_vector()
     for b in bars:
         if b.get("level") is None:
@@ -171,6 +177,9 @@ def score_bars(cb, mem, bars, th, loo=False, with_bin=True):
         if with_bin:
             b["score_bin"] = round(model.score_leave_one_out(mem, v) if loo else similarity(v, proto), 4)
         b["verdict"] = judge(b["score"], b["ratio"], th)
+        if ref is not None:
+            b["similar"] = similar_count(ref, b["slot"], b["level"])
+            b["same_level"] = sum(1 for r in ref if r["slot"] == b["slot"] and r.get("level") == b["level"])
     return bars
 
 
@@ -428,12 +437,14 @@ def replay(stock_id):
         m, _, _ = build(stock_id, asof=prev_days[-1], store=store, write=False, with_bin=False, now=now)
         mem = Memory.from_json(m["memory"])
         bars = [dict(b) for b in allbars if b["date"] == d]
-        score_bars(cb, mem, bars, m["thresholds"])
+        score_bars(cb, mem, bars, m["thresholds"], ref=lv_prev)
         last_day = day_file(stock_id, d, bars, f"{d}T16:00+09:00", replay=True, model_asof=prev_days[-1])
         n += 1
         print(d, [b["verdict"] for b in bars if b.get("verdict") not in (None, "평소")])
     _write(os.path.join(stock_dir(stock_id), "live.json"), last_day)
-    build(stock_id, store=store, now=now)
+    mpath = os.path.join(stock_dir(stock_id), "model.json")
+    prev = json.load(open(mpath, encoding="utf-8")) if os.path.exists(mpath) else None
+    build(stock_id, store=store, prev_model=prev, now=now)
     write_days_index(stock_id)
     print(f"다시 채점한 날 {n}일")
 

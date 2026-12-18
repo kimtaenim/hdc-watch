@@ -145,7 +145,10 @@ def run(stock_id: str, at: dt.datetime | None = None, raw_path: str | None = Non
     cb = model.Codebook(sessions, levels, dim)
     mem = Memory.from_json(mj["memory"])
     th = mj["thresholds"]
-    train.score_bars(cb, mem, bars, th)
+    _, vc_, window_, min_days_ = train.settings()
+    ref, _ = train.leveled(train.load_store(stock_id), sessions, edges, window_, min_days_)
+    ref = [b for b in ref if b["date"] in set(mj["dates"]) and b["level"] is not None]
+    train.score_bars(cb, mem, bars, th, ref=ref)
     scored = [b for b in bars if b["score"] is not None]
     t.section("채점")
     t.step("봉 벡터를 만들어 프로토타입과 비교", "비교", [

@@ -7,8 +7,8 @@
   "code": "045510",
   "name": "정원엔시스"
  },
- "started_at": "2026-12-18T15:35:00+09:00",
- "finished_at": "2026-12-18T15:35:00+09:00",
+ "started_at": "2026-12-18T19:11:05+09:00",
+ "finished_at": "2026-12-18T19:11:05+09:00",
  "params": {
   "D": 10000,
   "levels": 12,
@@ -44,8 +44,8 @@
   "source": "야후 5분봉을 30분씩 합쳐 날마다 쌓은 봉"
  },
  "code": {
-  "commit": "f1b02dd4c4cd92d2d08b8bddd008d6c01165befa",
-  "dirty": false
+  "commit": "fa08ba1741f326b5d9ddbbeace1bb456efb2cd3c",
+  "dirty": true
  },
  "sections": [
   {
@@ -788,19 +788,19 @@
     },
     {
      "kind": "설계 선택",
-     "text": "앞선 기준에서 1일을 빼고 1일을 더했다. 처음부터 다시 더한 것과 칸마다 같은지 확인한다."
+     "text": "앞선 기준에서 0일을 빼고 0일을 더했다. 처음부터 다시 더한 것과 칸마다 같은지 확인한다."
     }
    ],
    "inputs": [
     {
      "type": "value",
      "name": "더한 날",
-     "value": "2026-12-18"
+     "value": ""
     },
     {
      "type": "value",
      "name": "뺀 날(잊기)",
-     "value": "2026-09-21"
+     "value": "없음"
     }
    ],
    "outputs": [
