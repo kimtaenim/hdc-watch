@@ -9967,5 +9967,26 @@
   "trace": "data/volume/045510.KQ/traces/live-20261218-150500.json",
   "delay_min": 0,
   "note": null
+ },
+ {
+  "at": "2026-12-18T15:35:00+09:00",
+  "kind": "volume.train",
+  "subject": "045510.KQ",
+  "fetched": {},
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/train-rolling.json",
+  "note": "기준 다시 세우기(2026-12-18까지 60일): 더한 날 12-18, 뺀 날 09-21"
+ },
+ {
+  "at": "2026-12-18T15:35:00+09:00",
+  "kind": "volume.close",
+  "subject": "045510.KQ",
+  "fetched": {
+   "오늘 5분봉": 56
+  },
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/close-20261218-153500.json",
+  "delay_min": 0,
+  "note": "오늘 봉 12개 더하고 기준 다시 세움"
  }
 ]
