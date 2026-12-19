@@ -1,0 +1,105 @@
+=== https://kind.krx.co.kr/robots.txt
+<br>
+<br>
+<center>
+<h2>
+The request / response that are contrary to the Web firewall security policies have been blocked.
+</h2>
+<table>
+<tr>
+<td>Detect time</td>
+<td></td>
+</tr>
+<tr>
+<td>Detect client IP</td>
+<td></td>
+</tr>
+<tr>
+<td>Detect URL</td>
+<td></td>
+</tr>
+</table>
+</center>
+<br>
+[HTTP 200]
+=== https://data.krx.co.kr/robots.txt
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE> 404 Not Found </TITLE>
+</HEAD><BODY>
+<H1>Not Found</H1>
+<HR>
+</BODY></HTML>
+
+[HTTP 404]
+=== https://openapi.krx.co.kr/robots.txt
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML><HEAD>
+<TITLE> 404 Not Found </TITLE>
+</HEAD><BODY>
+<H1>Not Found</H1>
+<HR>
+</BODY></HTML>
+
+[HTTP 404]
+=== https://www.krx.co.kr/robots.txt
+<HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access "http&#58;&#47;&#47;www&#46;krx&#46;co&#46;kr&#47;robots&#46;txt" on this server.<P>
+Reference&#32;&#35;18&#46;370c3417&#46;1797642206&#46;29edd40c
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;370c3417&#46;1797642206&#46;29edd40c</P>
+</BODY>
+</HTML>
+
+[HTTP 403]
+=== https://kind.krx.co.kr/investwarn/investattentwarnrisky.do?method=investattentwarnriskyMain
+[HTTP 200] 89421 bytes
+<title>대한민국 대표 기업공시채널 KIND</title>
+id="AKCArrow"
+id="AKCArrowTop"
+id="AKCDiv"
+id="AKCDivTop"
+id="AKCFrm"
+id="AKCIfrm"
+id="AKCIfrmTop"
+id="AKCKwd"
+id="AKCKwdCode"
+id="AKCKwdTop"
+id="currentPageSize"
+id="digitalIsuSrtCd"
+id="endDate"
+id="etsIsuSrtCd"
+id="forward"
+id="gnb"
+id="img"
+id="isurCd"
+id="marketSection"
+id="menuIndex"
+id="menuType"
+id="method"
+id="msg"
+id="myMenu"
+id="myMenuCorp"
+id="myMenuDisclosure"
+id="myMenuTop"
+id="orderMode"
+id="orderStat"
+id="pageIndex"
+id="rAll"
+id="rEts"
+id="rKonex"
+id="rKosdaq"
+id="rWertpapier"
+id="repIsuSrtCd"
+id="searchCodeType"
+id="searchCorpName"
+id="searchForm"
+id="searchFromDate"
+method="post"
+url = "/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain&repIsuSrtCd="
+=== https://kind.krx.co.kr/
+[HTTP 200] 2056 bytes
+<title>대한민국 대표 기업공시채널 KIND</title>
