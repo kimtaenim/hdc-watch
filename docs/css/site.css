@@ -270,3 +270,5 @@ th { position: sticky; top: 0; background: var(--card); }
 .bad { color: var(--status-critical); font-weight: 650; }
 .back { font-size: .85rem; }
 .rep-list li { margin: 6px 0; }
+.tabs .tab-link { margin-left: auto; padding: 6px 10px; font-size: .9rem; font-weight: 650; color: var(--series-1); text-decoration: none; white-space: nowrap; }
+.tabs .tab-link::after { content: " →"; }
