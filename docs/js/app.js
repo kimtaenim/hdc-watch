@@ -315,8 +315,8 @@ async function setupVol(trace, stockDir, model, today) {
   try {
     const reps = await getJSON(`${stockDir}/reports/index.json`);
     const md = (d) => `${+d.slice(5, 7)}/${+d.slice(8, 10)}`;
-    $("#vol-reports").replaceChildren("리포트: ", ...reps.map((r, i) =>
-      el("a", { href: `report.html?r=${encodeURIComponent(r.file)}`, style: i ? "margin-left:8px" : "" }, `${md(r.from)}-${md(r.to)}`)));
+    $("#vol-reports").replaceChildren(el("a", { href: "report/" }, "리포트"), ": ", ...reps.map((r, i) =>
+      el("a", { href: `report/${r.id}/`, style: i ? "margin-left:8px" : "" }, `${md(r.from)}-${md(r.to)}`)));
   } catch { /* 리포트가 없으면 링크도 없다 */ }
   await pickVolDay(V.days.at(-1).date);
 }

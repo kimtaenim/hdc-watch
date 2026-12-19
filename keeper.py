@@ -57,7 +57,7 @@ COMMIT = r'''
 for i in 1 2 3 4; do
   git fetch -q origin main && git reset -q --hard origin/main
   {cmd} || true
-  git add docs/data
+  git add docs/data docs/report
   git diff --cached --quiet && exit 0
   git commit -q -m "{msg} $(TZ=Asia/Seoul date +%Y-%m-%dT%H:%M)"
   git push -q origin HEAD:main && exit 0

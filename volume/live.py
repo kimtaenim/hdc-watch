@@ -201,6 +201,9 @@ def run(stock_id: str, at: dt.datetime | None = None, raw_path: str | None = Non
     return day
 
 
+FIXED = False  # 이번 실행에서 야후가 고친 지난 봉을 반영했나
+
+
 def catch_up(stock_id: str) -> str | None:
     """최근 5일 5분봉을 한 번 받아, 프로토타입에 아직 안 들어간 지난 장날을 날짜 순서로 마감 갱신한다.
 
@@ -215,7 +218,9 @@ def catch_up(stock_id: str) -> str | None:
         json.dump({"fivemin": five}, f, ensure_ascii=False)
     today = dt.datetime.now(data.KST).strftime("%Y-%m-%d")
     store, changes = train.refresh_store(train.load_store(stock_id), five, today)
+    global FIXED
     if changes:
+        FIXED = True
         # 야후가 지난 봉을 고쳤다: 쌓인 봉을 고치고, 지난 날 판정과 기준을 처음부터 다시 계산한다
         print("야후가 고친 봉:", changes)
         train.save_store(stock_id, store)
@@ -248,6 +253,10 @@ def main():
             if not at and not raw:
                 raw = catch_up(sid)
             day = run(sid, at, raw)
+            if not at and (FIXED or dt.datetime.now(data.KST).time() >= CLOSE_AFTER):
+                # 장 마감 갱신이나 지난 판정 고침 뒤: 이상이 난 묶음마다 리포트를 만들거나 늘린다
+                from volume import report
+                print("리포트:", report.auto(sid))
             if day:
                 for b in day["bars"]:
                     if b["status"] != "아직":

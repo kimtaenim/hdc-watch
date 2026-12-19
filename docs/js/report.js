@@ -14,9 +14,12 @@ const el = (tag, attrs = {}, ...kids) => {
 };
 const num = (v) => (v == null ? "-" : Math.round(v).toLocaleString("ko-KR"));
 const won = (v) => (v == null ? "-" : `${num(v)}원`);
+const DAILY0 = { open: null, close: null, volume: null };
 const pct = (a, b) => (a && b ? `${b >= a ? "+" : ""}${(((b - a) / a) * 100).toFixed(1)}%` : "-");
 const md = (d) => `${+d.slice(5, 7)}/${+d.slice(8, 10)}`;
-const DIR = "data/volume/045510.KQ/reports/";
+const CFG = window.REPORT || {};
+const BASE = CFG.base || "";
+const DIR = BASE + "data/volume/045510.KQ/reports/";
 
 function bitRows(rows, dim, n = 4, tail = 4) {
   const cols = [...Array(n).keys(), null, ...Array.from({ length: tail }, (_, i) => dim - tail + i)];
@@ -35,6 +38,9 @@ function table(cols, rows) {
 
 const panel = (title, ...kids) => el("section", { class: "panel" }, el("h2", {}, title), ...kids);
 const p = (text, cls = "lead") => el("p", { class: cls }, text);
+// 계산 부분은 접어 두고, 누르면 펼친다.
+const fold = (title, label, ...kids) => el("section", { class: "panel" }, el("h2", {}, title),
+  el("details", { class: "more" }, el("summary", {}, label), ...kids));
 
 // 정수 점수: 봉 벡터(1→+1, 0→-1)와 정수 프로토타입의 코사인.
 function score(counts, v) {
@@ -47,11 +53,23 @@ function judge(s, ratio, th) {
   return s <= th.alert ? "이상" : s <= th.watch ? "주의" : "평소";
 }
 
+async function list(idx) {
+  const root = document.getElementById("report");
+  document.getElementById("title").textContent = "거래량 리포트";
+  document.getElementById("sub").textContent = "HDC가 '이상'을 낸 날과, 그 앞뒤로 이상·주의가 이어진 날을 묶어 자동으로 만든 리포트입니다.";
+  root.replaceChildren(panel("리포트 목록", el("ul", { class: "rep-list lead" },
+    [...idx].reverse().map((r) => el("li", {}, el("a", { href: `${r.id}/` }, `${md(r.from)}-${md(r.to)}`),
+      ` ${r.name ?? ""} 이상 ${r.alert ?? "-"}, 주의 ${r.watch ?? "-"}`)))));
+}
+
 async function main() {
   const idx = await (await fetch(DIR + "index.json", { cache: "no-cache" })).json();
-  const want = new URLSearchParams(location.search).get("r");
-  const pick = idx.find((x) => x.file === want) || idx[idx.length - 1];
+  if (CFG.list) return list(idx);
+  const want = CFG.id || new URLSearchParams(location.search).get("r");
+  const pick = idx.find((x) => x.id === want || x.file === want) || idx[idx.length - 1];
   const R = await (await fetch(DIR + pick.file, { cache: "no-cache" })).json();
+  R.before.daily ||= DAILY0;
+  for (const d of R.days) d.daily ||= DAILY0;
   const root = document.getElementById("report");
   root.textContent = "";
 
@@ -93,7 +111,7 @@ async function main() {
   const rare = all.filter((x) => x.b.verdict === "이상").sort((a, b) => a.b.score - b.b.score)[0];
   const common = all.filter((x) => shown(x.b) === "큼·흔함").sort((a, b) => b.b.ratio - a.b.ratio)[0];
 
-  const steps = panel("③ HDC로 어떻게 판정했나",
+  const steps = fold("③ HDC로 어떻게 판정했나", "계산 과정 펼쳐 보기",
     p(`모든 계산은 ${num(R.dim)}개의 0과 1로 된 벡터로 합니다. 같은 이름은 언제 어디서 만들어도 같은 벡터가 나옵니다(이름을 해시 함수에 넣어 만듦). 아래 숫자는 이 브라우저가 지금 직접 다시 계산한 것입니다.`),
     el("ol", { class: "lead" }, el("li", {}, el("b", {}, "벡터 생성: "), `시간대 12개, 거래량 단계 ${R.levels}개에 벡터를 하나씩 만든다. 단계 벡터는 바로 옆 단계와만 절반이 같다.`), el("li", {}, el("b", {}, "묶기: "), "봉 하나 = 시간대 벡터와 단계 벡터를 칸마다 비교해 같으면 0, 다르면 1"), el("li", {}, el("b", {}, "더하기: "), `앞선 ${R.window_days}거래일의 봉 벡터를 모두 더해(1은 +1, 0은 -1) 정수 프로토타입 하나를 만든다`), el("li", {}, el("b", {}, "비교: "), "오늘 봉 벡터와 프로토타입의 코사인을 잰다. 흔했던 봉일수록 높다"), el("li", {}, el("b", {}, "판정: "), "점수가 앞선 기간 봉들의 하위 1% 이하면 이상, 5% 이하면 주의. 평소보다 많은 봉만 판정")));
   const ex = el("div", { class: "two" });
@@ -124,7 +142,7 @@ async function main() {
         `기준: 이상 ${d.thresholds.alert} 이하, 주의 ${d.thresholds.watch} 이하 → `, el("b", {}, shown({ ...b, verdict: v }))),
       p(why(b), "hint")));
   }
-  steps.append(ex);
+  steps.querySelector("details").append(ex);
   root.append(steps);
 
   // ---------- ④ 확인 ----------
@@ -135,7 +153,7 @@ async function main() {
     if (judge(s, b.ratio, d.thresholds) === b.verdict) verdictOk++;
   }
   const ok = maxDiff < 1e-4 && verdictOk === all.length;
-  root.append(panel("④ 브라우저에서 다시 계산해 맞춰 보기",
+  root.append(fold("④ 브라우저에서 다시 계산해 맞춰 보기", `결과: ${ok ? "모두 일치" : "어긋난 곳이 있습니다"} (펼쳐 보기)`,
     p(`서버(파이썬)가 GitHub에서 계산해 둔 ${all.length}개 봉의 점수와 판정을, 이 브라우저가 벡터를 처음부터 다시 만들어 계산한 값과 비교했습니다.`),
     table(["비교", "결과", "기준"], [
       ["점수 최대 차이", maxDiff.toExponential(1), "0.0001 미만"],
