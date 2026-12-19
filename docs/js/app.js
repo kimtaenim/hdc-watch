@@ -312,6 +312,12 @@ async function setupVol(trace, stockDir, model, today) {
   }
   if (today) V.byDate[today.date] = today.bars.filter((b) => b.status !== "아직");
   $("#vol-title").textContent = `거래량 이상: ${trace.subject.name}`;
+  try {
+    const reps = await getJSON(`${stockDir}/reports/index.json`);
+    const md = (d) => `${+d.slice(5, 7)}/${+d.slice(8, 10)}`;
+    $("#vol-reports").replaceChildren("리포트: ", ...reps.map((r, i) =>
+      el("a", { href: `report.html?r=${encodeURIComponent(r.file)}`, style: i ? "margin-left:8px" : "" }, `${md(r.from)}-${md(r.to)}`)));
+  } catch { /* 리포트가 없으면 링크도 없다 */ }
   await pickVolDay(V.days.at(-1).date);
 }
 

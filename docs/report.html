@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>거래량 리포트</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  .rep-head { padding: 16px 16px 0; }
+  .rep-head h1 { font-size: 1.25rem; margin: 0 0 4px; }
+  .rep-head p { margin: 0; }
+  .lead { font-size: .95rem; line-height: 1.6; margin: 8px 0; }
+  .two { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 720px) { .two { grid-template-columns: 1fr 1fr; } }
+  .ex { border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+  .ex h3 { font-size: .95rem; margin: 0 0 6px; }
+  .step-no { color: var(--muted); font-weight: 600; margin-right: 4px; }
+  .ok { color: var(--status-good, #2f7d32); font-weight: 650; }
+  .bad { color: var(--status-critical); font-weight: 650; }
+  .back { font-size: .85rem; }
+</style>
+</head>
+<body>
+<header class="rep-head">
+  <a class="back" href="./">← 김태의 HDC 공부 페이지</a>
+  <h1 id="title">거래량 리포트</h1>
+  <p class="hint" id="sub"></p>
+</header>
+<main id="report"><section class="panel"><p class="hint">불러오는 중...</p></section></main>
+<footer class="foot">HDC 학습용 실험이며 투자 판단 자료가 아님</footer>
+<script type="module" src="js/report.js"></script>
+</body>
+</html>

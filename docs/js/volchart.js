@@ -24,9 +24,9 @@ const pct = (a, b) => (a && b ? `${b >= a ? "+" : ""}${(((b - a) / a) * 100).toF
 const VERDICT_CLASS = { "이상": "v-alert", "주의": "v-watch", "평소": "v-normal", "큼·흔함": "v-common" };
 // 평소의 BIG배 이상인데 판정이 '평소'인 봉: 크지만 그 시간대엔 흔했던 것. 화면에서 따로 보인다(2026-12-18).
 export const BIG = 8;
-const shown = (b) => (b.verdict === "평소" && b.ratio != null && b.ratio >= BIG ? "큼·흔함" : b.verdict);
+export const shown = (b) => (b.verdict === "평소" && b.ratio != null && b.ratio >= BIG ? "큼·흔함" : b.verdict);
 const seen = (b) => `앞선 60거래일 같은 시간에 같은 크기 ${b.same_level}번, 한 단계 차이 ${b.similar - b.same_level}번`;
-const why = (b) => b.similar == null || b.same_level == null ? "" : shown(b) === "큼·흔함"
+export const why = (b) => b.similar == null || b.same_level == null ? "" : shown(b) === "큼·흔함"
   ? `평소의 ${b.ratio.toFixed(1)}배지만 ${seen(b)} 있어 드물지 않음`
   : (b.verdict === "이상" || b.verdict === "주의") ? `평소의 ${b.ratio.toFixed(1)}배, ${seen(b)}뿐` : "";
 

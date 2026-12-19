@@ -101,6 +101,24 @@ def save_store(stock_id, bars):
     _write(store_path(stock_id), {"stock": stock_id, "bars": bars}, compact=True)
 
 
+def refresh_store(store, fivemin, before):
+    """야후가 나중에 고친 5분봉으로 쌓인 봉을 고친다(before 날짜 앞의 날만).
+
+    장 마감 직후 받은 14:30 칸이 나중 값보다 크게 나온 적이 있다(12/17: 150,998주 → 10,829주).
+    그래서 실행마다 받은 최근 5일 5분봉과 쌓인 봉을 맞춰 보고, 다르면 나중 값으로 바꾼다.
+    돌려주는 값: (고친 쌓인 봉, [(날짜, 시간대, 전 거래량, 새 거래량), ...])."""
+    fresh = {(r["date"], r["slot"]): r for r in data.slots_from_5m(fivemin, 30)}
+    days = {r["date"] for r in fivemin if r["date"] < before}
+    changes, out = [], []
+    for b in store:
+        r = fresh.get((b["date"], b["slot"]))
+        if b["date"] in days and r is not None and r["volume"] != b["volume"]:
+            changes.append((b["date"], b["slot"], b["volume"], r["volume"]))
+            b = dict(b, volume=r["volume"], n5=r["n5"], open=r["open"], close=r["close"], status="확정")
+        out.append(b)
+    return out, changes
+
+
 def add_day(store, day_bars):
     """그날 봉(확정, 자료 없음)을 쌓인 봉에 넣는다. 같은 날이 있으면 바꾼다."""
     d = day_bars[0]["date"]

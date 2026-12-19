@@ -213,6 +213,17 @@ def catch_up(stock_id: str) -> str | None:
     path = os.path.join(tempfile.gettempdir(), f"hdc-5d-{stock_id}.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump({"fivemin": five}, f, ensure_ascii=False)
+    today = dt.datetime.now(data.KST).strftime("%Y-%m-%d")
+    store, changes = train.refresh_store(train.load_store(stock_id), five, today)
+    if changes:
+        # 야후가 지난 봉을 고쳤다: 쌓인 봉을 고치고, 지난 날 판정과 기준을 처음부터 다시 계산한다
+        print("야후가 고친 봉:", changes)
+        train.save_store(stock_id, store)
+        train.replay(stock_id)
+        append_run({"at": dt.datetime.now(data.KST).isoformat(timespec="seconds"), "kind": "volume.fix", "subject": stock_id,
+                    "fetched": {}, "failures": [],
+                    "note": "야후가 나중에 고친 30분 거래량으로 쌓인 봉을 바꾸고 지난 판정을 다시 계산함: "
+                            + ", ".join(f"{d[5:]} {s} {a:,}→{b:,}주" for d, s, a, b in changes)})
     mj = json.load(open(os.path.join(out, "model.json"), encoding="utf-8"))
     last = max(mj.get("dates", [""]))  # 기준에 들어간 마지막 날. 그 뒤 지난 장날은 마감 갱신이 빠진 날이다
     today = dt.datetime.now(data.KST).strftime("%Y-%m-%d")
