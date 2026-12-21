@@ -10514,5 +10514,17 @@
   "trace": "data/volume/045510.KQ/traces/live-20261221-110501.json",
   "delay_min": 0,
   "note": null
+ },
+ {
+  "at": "2026-12-21T11:35:01+09:00",
+  "kind": "volume.live",
+  "subject": "045510.KQ",
+  "fetched": {
+   "오늘 5분봉": 26
+  },
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/live-20261221-113501.json",
+  "delay_min": 0,
+  "note": null
  }
 ]
