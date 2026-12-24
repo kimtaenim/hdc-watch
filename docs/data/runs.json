@@ -11622,5 +11622,34 @@
   ],
   "trace": "data/trend/traces/trend-20261224.json",
   "note": "새 제목 519개"
+ },
+ {
+  "at": "2026-12-24T12:22:35+09:00",
+  "kind": "volume.train",
+  "subject": "045510.KQ",
+  "fetched": {},
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/train-rolling.json",
+  "note": "기준 다시 세우기(2026-12-23까지 60일)"
+ },
+ {
+  "at": "2026-12-24T12:22:37+09:00",
+  "kind": "volume.fix",
+  "subject": "045510.KQ",
+  "fetched": {},
+  "failures": [],
+  "note": "야후가 나중에 고친 30분 거래량으로 쌓인 봉을 바꾸고 지난 판정을 다시 계산함: 12-21 10:00 4,186→3,843주, 12-22 11:00 62,468→4,292주, 12-23 11:30 4,453→4,512주, 12-23 12:30 915→362주, 12-23 13:00 762→1,315주"
+ },
+ {
+  "at": "2026-12-24T12:22:37+09:00",
+  "kind": "volume.live",
+  "subject": "045510.KQ",
+  "fetched": {
+   "오늘 5분봉": 28
+  },
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/live-20261224-122237.json",
+  "delay_min": 17,
+  "note": null
  }
 ]
