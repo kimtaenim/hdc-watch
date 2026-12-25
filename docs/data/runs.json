@@ -12090,5 +12090,17 @@
   "trace": "data/volume/045510.KQ/traces/live-20261225-150500.json",
   "delay_min": 0,
   "note": "오늘 5분봉이 없다(휴장일이거나 아직 장 전이거나 야후 지연)."
+ },
+ {
+  "at": "2026-12-25T15:35:00+09:00",
+  "kind": "volume.close",
+  "subject": "045510.KQ",
+  "fetched": {
+   "오늘 5분봉": 0
+  },
+  "failures": [],
+  "trace": "data/volume/045510.KQ/traces/close-20261225-153500.json",
+  "delay_min": 0,
+  "note": "오늘 5분봉이 없다(휴장일이거나 아직 장 전이거나 야후 지연)."
  }
 ]
