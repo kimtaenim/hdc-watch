@@ -1,0 +1,11666 @@
+{
+ "format": "hdc-watch-trace/1",
+ "kind": "trend.analyze",
+ "subject": {
+  "type": "keywords",
+  "id": [
+   "physical-ai",
+   "ai-infra",
+   "robot",
+   "humanoid",
+   "quadruped",
+   "amr",
+   "battery",
+   "bess"
+  ]
+ },
+ "started_at": "2026-12-30T06:37:45+09:00",
+ "finished_at": "2026-12-30T06:39:20+09:00",
+ "params": {
+  "D": 10000,
+  "date": "2026-12-30",
+  "recent_days": 7,
+  "past_days": 28,
+  "min_recent": 2,
+  "noise_k": 3
+ },
+ "code": {
+  "commit": "e94644fdbd555698176edd5d05060f0d931be0dc",
+  "dirty": false
+ },
+ "sections": [
+  {
+   "title": "수집",
+   "text": "RSS 제목을 받아 링크로 중복을 거르고 날짜별로 쌓는다.",
+   "from_index": 1
+  },
+  {
+   "title": "키워드: 피지컬 AI",
+   "text": "표기: 피지컬 AI, 피지컬AI, Physical AI, PhysicalAI",
+   "from_index": 2
+  },
+  {
+   "title": "키워드: AI 인프라",
+   "text": "표기: AI 인프라, AI인프라, 인공지능 인프라, 인공지능인프라, AI infrastructure, AI infra",
+   "from_index": 6
+  },
+  {
+   "title": "키워드: 로봇",
+   "text": "표기: 로봇, 로보틱스, Robot, Robotics",
+   "from_index": 10
+  },
+  {
+   "title": "키워드: 휴머노이드",
+   "text": "표기: 휴머노이드, Humanoid, humanoid robot",
+   "from_index": 14
+  },
+  {
+   "title": "키워드: 사족보행 로봇",
+   "text": "표기: 사족보행 로봇, 사족보행로봇, 사족로봇, 4족 보행 로봇, 4족보행로봇, 로봇개, quadruped, quadruped robot, robot dog, robotic dog, legged robot",
+   "from_index": 18
+  },
+  {
+   "title": "키워드: AMR",
+   "text": "표기: AMR, 자율이동로봇, 자율 이동 로봇, autonomous mobile robot",
+   "from_index": 22
+  },
+  {
+   "title": "키워드: 배터리",
+   "text": "표기: 배터리, 이차전지, 2차전지, battery, batteries",
+   "from_index": 25
+  },
+  {
+   "title": "키워드: BESS",
+   "text": "표기: BESS, 배터리 에너지저장장치, 배터리에너지저장장치, battery energy storage, battery storage",
+   "from_index": 29
+  },
+  {
+   "title": "요약",
+   "text": "",
+   "from_index": 33
+  }
+ ],
+ "steps": [
+  {
+   "index": 1,
+   "section": "수집",
+   "name": "RSS 제목 받기",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "매체가 공식으로 내놓는 RSS의 제목, 링크, 날짜, 매체명만 저장한다. 본문은 저장하지 않는다. RSS는 최근 글만 주므로 하루 여러 번 받아 링크로 중복을 거른다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "이번 실행에서 받은 수",
+     "columns": [
+      "매체",
+      "받은 글"
+     ],
+     "rows": [
+      [
+       "한국경제",
+       100
+      ],
+      [
+       "매일경제",
+       50
+      ],
+      [
+       "이데일리",
+       50
+      ],
+      [
+       "지디넷코리아",
+       30
+      ],
+      [
+       "블로터",
+       50
+      ],
+      [
+       "전자신문",
+       30
+      ],
+      [
+       "뉴시스",
+       200
+      ],
+      [
+       "로봇신문",
+       50
+      ],
+      [
+       "디일렉",
+       50
+      ],
+      [
+       "에너지신문",
+       50
+      ],
+      [
+       "아이뉴스24",
+       100
+      ],
+      [
+       "테크엠",
+       50
+      ],
+      [
+       "조선비즈",
+       100
+      ],
+      [
+       "서울경제",
+       50
+      ],
+      [
+       "The Robot Report",
+       15
+      ],
+      [
+       "IEEE Spectrum",
+       30
+      ],
+      [
+       "TechCrunch",
+       20
+      ],
+      [
+       "Energy-Storage.news",
+       300
+      ],
+      [
+       "Electrek",
+       150
+      ],
+      [
+       "DCD",
+       20
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "새로 쌓은 제목",
+     "value": 354
+    },
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 10608
+    },
+    {
+     "type": "value",
+     "name": "과거(그 전 28일) 제목",
+     "value": 50551
+    },
+    {
+     "type": "value",
+     "name": "과거 중 자료가 있는 날",
+     "value": 28
+    },
+    {
+     "type": "table",
+     "name": "최근 제목 예시",
+     "columns": [
+      "날짜",
+      "시각",
+      "매체",
+      "제목"
+     ],
+     "rows": [
+      [
+       "2026-12-30",
+       "06:16",
+       "Electrek",
+       "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid"
+      ],
+      [
+       "2026-12-30",
+       "04:02",
+       "Electrek",
+       "Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027"
+      ],
+      [
+       "2026-12-30",
+       "04:00",
+       "Electrek",
+       "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more"
+      ],
+      [
+       "2026-12-30",
+       "02:25",
+       "Electrek",
+       "BMW may have a luxury EV hit on its hands, and the sales numbers back it up"
+      ],
+      [
+       "2026-12-30",
+       "00:00",
+       "Electrek",
+       "Tesla bans Cybercab resale without its OK, but can buy it back anytime"
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/collect.py",
+    "line": 72,
+    "function": "collect"
+   }
+  },
+  {
+   "index": 2,
+   "section": "키워드: 피지컬 AI",
+   "name": "키워드가 든 제목과 같이 나온 명사",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드는 제목 원문에서 표기 사전으로 찾고, 명사는 kiwipiepy로 뽑는다. 띄어쓰기 없이 붙은 조각은 합치고, 그 키워드의 표기 부분만 뺀다. 같은 제목 안에서 같은 명사는 한 번만 센다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 24
+    },
+    {
+     "type": "value",
+     "name": "과거 제목",
+     "value": 187
+    },
+    {
+     "type": "table",
+     "name": "최근 7일 제목과 명사",
+     "columns": [
+      "매체",
+      "제목",
+      "명사"
+     ],
+     "rows": [
+      [
+       "이데일리",
+       "“답하는 AI에서 행동하는 AI 시대 온다···피지컬AI로 미래 승부수”",
+       [
+        "ai",
+        "행동",
+        "시대",
+        "온다",
+        "미래",
+        "승부수"
+       ]
+      ],
+      [
+       "로봇신문",
+       "에스오에스랩, CES 2027 참가… 엔비디아 연동 자율주행•피지컬 AI 경쟁력 부각",
+       [
+        "에스오에스랩",
+        "ces",
+        "참가",
+        "엔비디아",
+        "연동",
+        "자율주행",
+        "경쟁력",
+        "부각"
+       ]
+      ],
+      [
+       "로봇신문",
+       "엑스와이지, 1분기 대비 4분기 로봇 판매 매출 198% 증가…피지컬 AI 사업 확대",
+       [
+        "로봇",
+        "엑스와이지",
+        "판매",
+        "매출",
+        "증가",
+        "사업",
+        "확대"
+       ]
+      ],
+      [
+       "한국경제",
+       "\"피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다\" [2027 증시를 묻다]",
+       [
+        "로봇",
+        "시작",
+        "메모리",
+        "수요",
+        "폭발",
+        "증시"
+       ]
+      ],
+      [
+       "아이뉴스24",
+       "피지컬 AI, 공장 투입 전 검증부터⋯설문 응답자 96.6% '사전 실증 필요'",
+       [
+        "공장",
+        "투입",
+        "검증",
+        "설문",
+        "응답자",
+        "사전",
+        "실증",
+        "필요"
+       ]
+      ],
+      [
+       "서울경제",
+       "日, 반도체·피지컬AI 등 전략사업에 5년간 1320조원 투자",
+       [
+        "반도체",
+        "전략사업",
+        "투자"
+       ]
+      ],
+      [
+       "서울경제",
+       "500만원으로 시작한 조명기업…18년 만에 피지컬AI 영토 확장 [빛이 나는 비즈]",
+       [
+        "시작",
+        "조명기업",
+        "영토",
+        "확장",
+        "비즈"
+       ]
+      ],
+      [
+       "전자신문",
+       "[ET시선]피지컬 AI 원년에 부쳐",
+       [
+        "ET시선",
+        "원년"
+       ]
+      ],
+      [
+       "이데일리",
+       "추경호, 산업장관에 ‘2조원 피지컬 AI 거점’ 지원 요청",
+       [
+        "추경호",
+        "산업장관",
+        "거점",
+        "지원",
+        "요청"
+       ]
+      ],
+      [
+       "테크엠",
+       "10년 전 접었던 로봇의 꿈 다시 꺼낸 서수길…SOOP, 피지컬 AI로 방송 혁신 나선다",
+       [
+        "로봇",
+        "서수길",
+        "soop",
+        "방송",
+        "혁신"
+       ]
+      ],
+      [
+       "블로터",
+       "김민교 빅웨이브로보틱스 대표, 피지컬 AI 승부수…기술 내재화 시험대",
+       [
+        "로봇",
+        "김민교",
+        "대표",
+        "승부수",
+        "기술",
+        "내재",
+        "시험대"
+       ]
+      ],
+      [
+       "한국경제",
+       "튀김 요리 로봇, 커피 주문 車…미리 본 '피지컬AI 시대'",
+       [
+        "로봇",
+        "튀김",
+        "요리",
+        "커피",
+        "주문",
+        "시대"
+       ]
+      ],
+      [
+       "뉴시스",
+       "네이버, 엔비디아 협력사 '오픈그래프랩스' 투자…피지컬 AI 데이터 확보",
+       [
+        "네이버",
+        "엔비디아",
+        "협력사",
+        "오픈그래프랩스",
+        "투자",
+        "데이터",
+        "확보"
+       ]
+      ],
+      [
+       "서울경제",
+       "반도체만 빛난 ‘K자형 노동생산성’…피지컬AI 시대 오면 자영업 붕괴",
+       [
+        "반도체",
+        "K자형",
+        "노동생산",
+        "시대",
+        "자영업",
+        "붕괴"
+       ]
+      ],
+      [
+       "로봇신문",
+       "울산대·인천대 앵커사업단, ‘초광역 피지컬 AI 해커톤’ 성료",
+       [
+        "울산대",
+        "인천대",
+        "앵커사업단",
+        "광역",
+        "해커톤",
+        "성료"
+       ]
+      ],
+      [
+       "이데일리",
+       "\"범용 AI모델은 이미 美·中 주도…韓, 제조역량 활용해 피지컬AI 선점해야\"[만났습니다]②",
+       [
+        "범용",
+        "AI모델",
+        "주도",
+        "제조역량",
+        "활용",
+        "선점"
+       ]
+      ],
+      [
+       "로봇신문",
+       "나우로보틱스, 국산 AI 반도체 기반 피지컬 AI 개발 성과 공개… 산업용 휴머노이드 상용화 추진",
+       [
+        "로봇",
+        "휴머노이드",
+        "국산",
+        "ai",
+        "반도체",
+        "기반",
+        "개발",
+        "성과",
+        "공개",
+        "산업",
+        "상용",
+        "추진"
+       ]
+      ],
+      [
+       "로봇신문",
+       "코윈로보틱스, 피지컬 AI로 보폭 넓힌다",
+       [
+        "로봇",
+        "보폭"
+       ]
+      ],
+      [
+       "서울경제",
+       "현대위아, ‘피지컬 AI’ 기술 내재화…스마트 팩토리 시장 공략 속도 [biz-플러스]",
+       [
+        "현대위아",
+        "기술",
+        "내재",
+        "스마트",
+        "팩토리",
+        "시장",
+        "공략",
+        "속도",
+        "biz",
+        "플러스"
+       ]
+      ],
+      [
+       "아이뉴스24",
+       "네이버, 피지컬 AI 데이터·업무 자동화 스타트업에 투자",
+       [
+        "네이버",
+        "데이터",
+        "업무",
+        "자동",
+        "스타트업",
+        "투자"
+       ]
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/text.py",
+    "line": 67,
+    "function": "nouns"
+   }
+  },
+  {
+   "index": 3,
+   "section": "키워드: 피지컬 AI",
+   "name": "키워드 ⊕ 단어로 묶어 더하기",
+   "op": "묶기",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "같이 나온 명사마다 '키워드 ⊕ 단어'를 최근 7일 또는 과거 정수 프로토타입에 더한다. 둘은 따로 둔다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "같은 키워드로 묶었으므로, 정수 프로토타입을 키워드로 다시 풀면 단어 벡터들의 합이 남는다. 0을 -1, 1을 +1로 볼 때 두 벡터의 XOR은 칸끼리 곱에 -1을 곱한 것이라, 풀 때 -1을 곱해 맞춘다."
+    }
+   ],
+   "inputs": [
+    {
+     "type": "vector",
+     "name": "키워드:physical-ai",
+     "dim": 10000,
+     "ones": 4981,
+     "head": "1001011110100000101110100100010111011100011011010100100011000110",
+     "bits_b64": "l6C6RdxtSMZJBRUxadND8sLO/eGrLuOQbmllc27RAZtbjiHXYoZpkBjNDr6Xinun1AX9Wc1kZ7jMgnmZeIKem1V9lEZewJJ4z197w3NCwUsSN/lOWpwwLbDxIG1YKli2uxjpvir5wLaVJPuJlEq9AYtspABPA569JmRFBonJMmS3XzDjA0Vzr/guLcMNlhjxxoA4AxtS7uiJjwc+OPaF5zKnu3F7ErTuaRvSpJTLPlb0rR2Q5LCyyNdtEcaUzJjaFQKd6a0CwxS7UZ8g7F7Pi8zili/X6QdXc48BAd5f4QFQfP8P9vzPlixagwxB9J5YzQwlJuujXYw/RI45b7xFMw0S1BH4JLLy/U/wDtFUYN9lJAnFR9vZ2H0zXT0W2Rmedx2a2bVTPKnB1dQCEcZOx+xHTz4lPbZE02pskSuCWHpR7n3CjfP60kzO7i+jTCw4FqOwnURjDyaqu8Uh1FXI6Q5hQBQjpwa1gIAQLib92820bqsQTnOwotZg8j+LK+okfsh6wUp/d6pZAzjIWfX1hTKg6u3veQRvOCd/ydRFoLWtVtpg7tH0PI+++wR1QiRkJguNcHs/cUz+5YqJV0jtVeWYogFCMXyWJ43Xas5VAAXU6KbVPBvVer7tv8mlKHIiXxiJ/pn3Crj7SGYlebCM56RBypBxHXwDxF0XM/tj+Vg5ewjbx+r+iPOjKUQnUtNTaxeAiu84/8UPl9Ek+/UP7K576iEkpSV24ts855q8juBXD3BeF3WoDWFPuSJdfyTRNLyOBJnpslWAAoKhX2ZKz2xZfXVH9pqdi4UYFSwqCUtyF1w4+HCPPCahsL3ssIwcqwFN5kQ1qZlDJqGI07d7yyTv9thFFV7q26Y7Fwf+AL9zZZ1Sl5S8pB6E2HeK4BR31o6Fb7Gow48h2QUfiha41F34i/pCChGrSIPYt+tFo9CF/VnuRJMMTX9pevIcNRY3DlyYoiYBYEpkW37UrqvJv2rMcAzb4En0WDkWlV2oC8uGekJLo9FRZyIjUX3B7KB9R08Ldzqkj1aUiUDl9gMBXrGy5k/hb9d3Ki071C5iL3G56lR5+60+QlAMuA68Mz+9pkrJYYr1ngAOYYuujg7LBGXtV49XCZqftvSfJmfaQCwWejjCw/gBE+YlzLwsBhD4sCkUSnO33ZQsAwxbVbRXpU+cATZy4C2if2jj2ivx9F1BJor3BYHNhM7TdGIsVvVqHsoKkTksVSsrK7gVzgty4tlfqTvafXhhIyFX091sqFS5NddiplP0uQe4Zr0E2/ijkR+XNfwrVX3lVrO1dc19lHmIcpcVGNpR3UZo5BTNhx7hLC7b/TjqVWIfQRTw6YwHANJoTkZNdKTiNXj80tAc+bS69zGE7lyNMNJzksYJ0/pTdRWcnkX9Q0K6LgAyx0fdPjHpoBuRAMjXyQDhCT9pp3ckO9hFeqykV4iP8R4BmlNc7AQEo7TNB3vpiCzfJHBmNKfwNtcRLuGMyyCY4Rj4BFtzExAA/gK0jrhXKotveJITu/q8vwo1DrEoeLGfJjXiYgc58sY2mI7QZH8iHYyf8v+ZzbCjuyDEtkw/VkzXAa6Tr77vw376S5X6IpthjGggXVLk8vuIKZhw54iWF1ud1SZ/0gLNf655fXjOnVOvJURatbC2LZ6c3B3EeBJzhkls7jI="
+    },
+    {
+     "type": "vector",
+     "name": "단어:로봇",
+     "dim": 10000,
+     "ones": 5055,
+     "head": "1100001011011101110100011110100001111101010101110001010010110011",
+     "bits_b64": "wt3R6H1XFLMrBMMAzQjuUphsUCnavKCGYMVn/ydD9F0gSiS+4Kq29XaodL3uFwO4iq+iUeanmD3gGc/gijT/teRuwed2BgbeBsoPH5bwk1sI+rbGJw4hzoEzI3TZeWkGEHr1rHY4Ja81DlAXYiyQO821nonE5VrZ4oVVxGA9RrgEP6Kx9n0eidjDUWyJbL+PgqGJ2F5gcP06jD7bcVH70ct+8Eht+uzFDq4ejBsAb+e33ZqWbRZsrNv/qz6GHuTm/0BMwLDBulxNMMEVfiX+z0SqR7DvSy5Z2/jNdLxrPeramer6nWmBHhDws5djDqErpNgo2F1f7L1zO1nGwLwEjfzwflCHE9XPitANXwo7z4e3cPyaDzIqTeNHz+S2tAMHYUQLVlWNi0kk9tw+m9DpWt+sptvZE95+2lqw5bGDZcmu6nBuvmX1qKr2Yi77byYW9h8bi7v7VWM2EeeO9Mo1UtfQ+NYBnH0Hdsc6H+a2RbsIWOy/OMZd8YhgdrCoO+D4bt3GoduAk5qr4lurF02VXee2RmMM0h30edQNtglLpfYEmYnSqjTOuXXkiF0fTHA7yXEOhWcOKBbDnJGGvB6kHsyHgIClEp2Smc53DH9WN4yqOEr2y+q7bP+n8XQQx2FEoI0L6riBUds+b/ZrNZvfGEglc8PFOJ0nG/MmtCl3njWC6VPEU/2Kcv1jdXj7RUjFgszjBpENY2BcMtpZa5WIPjhNHf/jgN5k4hXKrnNdOa7/Nqx0dsJenDc1y4lsEif+xoczsvINTTcX3ksVvq8MfrJ+fcQ7ITETpVjksvI/4B34SzFzcQRvN3iZNnUXxPBH5BqiHMt8dw94R9ZcXufAFiGQDotDxRUScyn7MwOMTa+81FqwnQq7G/pD2KvqM5upG/zospZFAuLQa3Pj01U/8mvtHjFrMKLCu6Y/YRvyhtqOzp2jSSgf/VK4B7dcKJw15S0SO/i5iWFszfzc0pr2Qz7B1KWlf4s5x9qjCqCk1fQgLOqVxO/tl9qjdArzssb6dpWiUw41uBtj/DLUA4KllqWw1BQaqCoQtmA+R31laxGAgJgs3rvQMbbW04d4AEIpgb1pAGZVL5ADvrjsixhdCfJTnuEkH0JXcsUpr8Ykpu1sHBhiWFrpEGht336w/lgZ5fr03vHFDE4Qj6VvoVpMLopX7b9vbNksM9xYioXt2zL6kPlAcu/gglIyNQqHsDbdm76eftDWhgRg2ZaYiGs3Y9hUn2VzDCTuCJp+swWgqZgMl7OrUallDKfMO207Y5DTWaU+VK6wd6nFfQYp4hAjpGsx3GrR31n189bv2+Ur9YAhoJUE0vAMlegV+jpKX4yKf3/Ovp/JyCjXd5B4/iQFMvDjSRaUzIJPXQuuijpq/lpYcgYtYHQBFNZOlI99e8dUGgah9uNjd2bXVOG8x7pXTVYC++jWb3zyquGDxNLI/1Lx6Ee3HFwXe8SeSa99Ew3FE8B18EAOQIXE35zAX0KwE3cbdClyU8cWbRkVJJbk1h8H2XDT6bd0m0tuIAnupBNwrHAG1rHR7BR8MVbEFwP66D6qbJmWhARSUJiRolDI8xM+JixJOAvBKhGCxkKfL5iyyE0eAtHoVWSSzNac3w73SKhV8RerR/Jm69ZjxVklYrdXj1fsds07l3ETiqTuj3nTUsg="
+    }
+   ],
+   "outputs": [
+    {
+     "type": "vector",
+     "name": "키워드:physical-ai ⊕ 단어:로봇",
+     "dim": 10000,
+     "ones": 5052,
+     "head": "0101010101111101011010111010110110100001001110100101110001110101",
+     "bits_b64": "VX1rraE6XHViAdYxpNutoFqirchxkkMWDqwCjEmS9cZ7xAVpgizfZW5legN5nXgfXqpfCCvD/4Usm7Z58rZhLrETVaEoxpSmyZV03OWyUhAazU+IfZIR4zHCAxmBUzGwq2IcElzB5RmgKque9mYtOkbZOomL5sRkxOEQwun0dNyzYJJS9ThtJiDtfK+E+qd+RCGx20UynhWzAznlSad+NvnZSzkW6FgrZ7XMKI/LUbFDcIcGiabeZAySuvgS0nw86kLRKR3DeUj2YV41knsxRIhI0Z84oikOqHfMdWI03OuK5RX1a5VOiDyqMJsi+j9zadQN/rb8sTFMf9f/rwBBvvHiqkF/N2c9d5/9Udtvr1jSVPVfSOnzlZ50ktmgbRqZFlmRj+Det+DlIwg8ihannTPr6eX8Lmg6CTDcdJoBPbP/BA2sM5YPeuY4jAFYIwou4LyrFv+YWkWcqiKvIJ/9u9mxuMIiO3uy9kcqMcBLnna8NkevdrXtU14AhI8jEArcEBW8YJH/5DDy4WNjTrhg2NUWrI7jqxmbQfNyf90OBUOpz1OyROU6hfpac1lqDlRf73qD9RwxWVo9eRsP61ZJSykfIoHnI+EEvkOgZrEDN4l+0Owj9/FuFkFKTr217xNm/5WCFCF2W2PFJ5BOTCtT/+xkuVO0JeEk364xh9IUZ227klsflBd0+g7AXDzcF5uW6dtjjH41nKVTpQt9kGCH0pY2997HJfsSAM72Senht06oOdwqYbf2kVZ6cqsxbQMv8ju9tmvk/2KX3Mm04clGsd4nALF816uOLt38p94V6VaKXG1LiXTgC144hsj7dHxbTxvv+o9J3pY7YXfUjVC73QV/+FMG0Ev4qI/AJARyTRDPscfiCp4Hv+THANxg04/ezXJt3SftwW3xsnb8WUOHJjYVlcspOrNp8yXn1vC3JQoLM8RNDbsTsC3RfUVAHYoC63GKmd646SsIloIIfDE//FQNpKl+n8LNn+O1n/0M3j+mVqjeZz688PiAJXcyXmaHMdqpJDSRN033dXIx9YGkyBQCMlv7x/1nnE0Fk1MHRGA5asxVJRbuc+baa4nEM32UJ/egYeygsZAN3zNCBRaWDZe+yW5zFtjIxDG2iaH+5sF6ZiCgm6LoA45IE8Kc+EjhVdPglIJy0do8jKk09O4bi8XL7IkdjPSOTLS7UK4cL2+7tnO3d24tBpzhQWir5sO3hXSU7+n60y9L8i6NRmBFgQELNl6pcVyPK7spYNjMAcy1omTJ9/qRtaB0XdA/uGhwyLqpYVKbItQgK7Wcl91eMBK5rv3Ex4OkLpCHP/Hmcp7AjLvfL8jmwIoKuy66tgCNf62m8NmEvIw1QuiELPQZy0RZvicQIt7CbdndGPxjLaALBxOx/jH8V5T0uo9PvICJJDdIVvjyd64AneFdzoU+6iEmwDCTFdBW/WkMNczJZQGtBEOzv+jafL93wYOiN32jJ2eFxpcfbmRIFLxYvlpIFyxoZzlyrcWi46FCDh2Lro0UYopvVr1BlfpGWLhxgiaSznc/JHfndJqsVSnmCo9lGsEzoSk1PySW5tSu9Bwf8r2tiZKm+3U7YYR45Nn+o/CSlR/68CpgfPziK14KyFVqnY4qIxVmOFwflq6tWAqKR/MNOudaW1OnS2zX8radCTC/vPo="
+    },
+    {
+     "type": "value",
+     "name": "최근 7일 더한 조합 수",
+     "value": 153
+    },
+    {
+     "type": "value",
+     "name": "과거 더한 조합 수",
+     "value": 1172
+    }
+   ],
+   "check": {
+    "question": "묶은 벡터 ⊕ 키워드 = 단어 벡터인가",
+    "count_answer": true,
+    "hdc_answer": true,
+    "agree": true
+   },
+   "source": {
+    "file": "hdc/ops.py",
+    "line": 16,
+    "function": "bind"
+   }
+  },
+  {
+   "index": 4,
+   "section": "키워드: 피지컬 AI",
+   "name": "과거 프로토타입에 물어보기: 최근 7일 단어가 과거에도 있었나",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "과거 점수 = 과거 정수 프로토타입을 키워드로 풀어 단어 벡터와 잰 코사인. 최근 7일에 2번 이상 나왔고 과거 점수가 잡음 수준(3 × 1/√D = 0.030) 아래면 새 조합이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "과거에 없던 단어의 점수는 0 근처에서 약 1/√D 흔들린다(근사). 과거에 c번 나온 단어의 점수는 대략 c / √(과거 단어별 횟수의 제곱합)이다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거에 한 번 나온 단어의 점수는 약 0.011로, 잡음 수준 0.030보다 작다. 과거가 쌓여 한 번 나온 단어는 잡음에 묻힌다(용량의 한계). 그래서 과거를 최근 며칠로 나눠 둔다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "최근 7일 단어",
+     "columns": [
+      "단어",
+      "최근 횟수",
+      "최근 점수",
+      "과거 횟수",
+      "과거 점수",
+      "HDC 판정",
+      "카운트 판정"
+     ],
+     "rows": [
+      [
+       "로봇",
+       9,
+       0.5247,
+       66,
+       0.7195,
+       "",
+       ""
+      ],
+      [
+       "반도체",
+       4,
+       0.2492,
+       11,
+       0.1387,
+       "",
+       ""
+      ],
+      [
+       "투자",
+       4,
+       0.2496,
+       10,
+       0.1274,
+       "",
+       ""
+      ],
+      [
+       "ai",
+       3,
+       0.1702,
+       16,
+       0.1777,
+       "",
+       ""
+      ],
+      [
+       "시대",
+       3,
+       0.1609,
+       8,
+       0.0885,
+       "",
+       ""
+      ],
+      [
+       "네이버",
+       3,
+       0.1683,
+       0,
+       0.0085,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "승부수",
+       2,
+       0.0991,
+       2,
+       0.0074,
+       "새 조합",
+       ""
+      ],
+      [
+       "ces",
+       2,
+       0.1135,
+       5,
+       0.0498,
+       "",
+       ""
+      ],
+      [
+       "엔비디아",
+       2,
+       0.1124,
+       3,
+       0.0297,
+       "새 조합",
+       ""
+      ],
+      [
+       "사업",
+       2,
+       0.1217,
+       8,
+       0.0937,
+       "",
+       ""
+      ],
+      [
+       "확대",
+       2,
+       0.1143,
+       18,
+       0.1963,
+       "",
+       ""
+      ],
+      [
+       "시작",
+       2,
+       0.0996,
+       0,
+       -0.0055,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "확장",
+       2,
+       0.1187,
+       3,
+       0.0567,
+       "",
+       ""
+      ],
+      [
+       "기술",
+       2,
+       0.116,
+       7,
+       0.0796,
+       "",
+       ""
+      ],
+      [
+       "내재",
+       2,
+       0.1199,
+       0,
+       -0.0016,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "데이터",
+       2,
+       0.1229,
+       7,
+       0.0776,
+       "",
+       ""
+      ],
+      [
+       "휴머노이드",
+       2,
+       0.1251,
+       7,
+       0.0793,
+       "",
+       ""
+      ],
+      [
+       "개발",
+       2,
+       0.1153,
+       9,
+       0.1195,
+       "",
+       ""
+      ],
+      [
+       "보폭",
+       2,
+       0.1186,
+       0,
+       -0.0076,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "공략",
+       2,
+       0.1163,
+       7,
+       0.0751,
+       "",
+       ""
+      ],
+      [
+       "행동",
+       1,
+       0.0505,
+       2,
+       0.0134,
+       "",
+       ""
+      ],
+      [
+       "온다",
+       1,
+       0.0771,
+       0,
+       0.013,
+       "",
+       ""
+      ],
+      [
+       "미래",
+       1,
+       0.0638,
+       4,
+       0.0487,
+       "",
+       ""
+      ],
+      [
+       "에스오에스랩",
+       1,
+       0.0581,
+       0,
+       0.0023,
+       "",
+       ""
+      ],
+      [
+       "참가",
+       1,
+       0.0558,
+       0,
+       -0.0088,
+       "",
+       ""
+      ],
+      [
+       "연동",
+       1,
+       0.0397,
+       0,
+       -0.0192,
+       "",
+       ""
+      ],
+      [
+       "자율주행",
+       1,
+       0.0567,
+       4,
+       0.037,
+       "",
+       ""
+      ],
+      [
+       "경쟁력",
+       1,
+       0.048,
+       4,
+       0.0297,
+       "",
+       ""
+      ],
+      [
+       "부각",
+       1,
+       0.0621,
+       0,
+       -0.0011,
+       "",
+       ""
+      ],
+      [
+       "엑스와이지",
+       1,
+       0.0427,
+       0,
+       -0.0081,
+       "",
+       ""
+      ],
+      [
+       "판매",
+       1,
+       0.0508,
+       0,
+       0.0106,
+       "",
+       ""
+      ],
+      [
+       "매출",
+       1,
+       0.0801,
+       0,
+       0.0157,
+       "",
+       ""
+      ],
+      [
+       "증가",
+       1,
+       0.0425,
+       0,
+       -0.0047,
+       "",
+       ""
+      ],
+      [
+       "메모리",
+       1,
+       0.0536,
+       0,
+       -0.0078,
+       "",
+       ""
+      ],
+      [
+       "수요",
+       1,
+       0.0517,
+       0,
+       0.0064,
+       "",
+       ""
+      ],
+      [
+       "폭발",
+       1,
+       0.0472,
+       1,
+       0.006,
+       "",
+       ""
+      ],
+      [
+       "증시",
+       1,
+       0.0644,
+       0,
+       -0.0023,
+       "",
+       ""
+      ],
+      [
+       "공장",
+       1,
+       0.0684,
+       3,
+       0.0473,
+       "",
+       ""
+      ],
+      [
+       "투입",
+       1,
+       0.0561,
+       1,
+       -0.0023,
+       "",
+       ""
+      ],
+      [
+       "검증",
+       1,
+       0.053,
+       1,
+       0.0088,
+       "",
+       ""
+      ],
+      [
+       "설문",
+       1,
+       0.0647,
+       0,
+       -0.011,
+       "",
+       ""
+      ],
+      [
+       "응답자",
+       1,
+       0.0649,
+       0,
+       0.0079,
+       "",
+       ""
+      ],
+      [
+       "사전",
+       1,
+       0.0594,
+       0,
+       -0.0124,
+       "",
+       ""
+      ],
+      [
+       "실증",
+       1,
+       0.0576,
+       12,
+       0.1331,
+       "",
+       ""
+      ],
+      [
+       "필요",
+       1,
+       0.0558,
+       0,
+       -0.0032,
+       "",
+       ""
+      ],
+      [
+       "전략사업",
+       1,
+       0.0438,
+       0,
+       -0.0183,
+       "",
+       ""
+      ],
+      [
+       "조명기업",
+       1,
+       0.077,
+       0,
+       0.0126,
+       "",
+       ""
+      ],
+      [
+       "영토",
+       1,
+       0.0809,
+       1,
+       0.018,
+       "",
+       ""
+      ],
+      [
+       "비즈",
+       1,
+       0.053,
+       0,
+       -0.0172,
+       "",
+       ""
+      ],
+      [
+       "ET시선",
+       1,
+       0.0539,
+       0,
+       -0.0056,
+       "",
+       ""
+      ],
+      [
+       "원년",
+       1,
+       0.059,
+       0,
+       0.0026,
+       "",
+       ""
+      ],
+      [
+       "추경호",
+       1,
+       0.066,
+       0,
+       0.003,
+       "",
+       ""
+      ],
+      [
+       "산업장관",
+       1,
+       0.067,
+       0,
+       -0.0089,
+       "",
+       ""
+      ],
+      [
+       "거점",
+       1,
+       0.0474,
+       5,
+       0.0651,
+       "",
+       ""
+      ],
+      [
+       "지원",
+       1,
+       0.0655,
+       2,
+       0.03,
+       "",
+       ""
+      ],
+      [
+       "요청",
+       1,
+       0.0632,
+       0,
+       0.0018,
+       "",
+       ""
+      ],
+      [
+       "서수길",
+       1,
+       0.0436,
+       0,
+       -0.0085,
+       "",
+       ""
+      ],
+      [
+       "soop",
+       1,
+       0.0602,
+       0,
+       -0.0014,
+       "",
+       ""
+      ],
+      [
+       "방송",
+       1,
+       0.0646,
+       0,
+       0.0096,
+       "",
+       ""
+      ],
+      [
+       "혁신",
+       1,
+       0.0544,
+       4,
+       0.0478,
+       "",
+       ""
+      ],
+      [
+       "김민교",
+       1,
+       0.0585,
+       0,
+       0.0054,
+       "",
+       ""
+      ],
+      [
+       "대표",
+       1,
+       0.0566,
+       1,
+       0.0138,
+       "",
+       ""
+      ],
+      [
+       "시험대",
+       1,
+       0.0581,
+       0,
+       0.002,
+       "",
+       ""
+      ],
+      [
+       "튀김",
+       1,
+       0.0695,
+       0,
+       0.0038,
+       "",
+       ""
+      ],
+      [
+       "요리",
+       1,
+       0.0568,
+       0,
+       -0.0061,
+       "",
+       ""
+      ],
+      [
+       "커피",
+       1,
+       0.0581,
+       0,
+       -0.004,
+       "",
+       ""
+      ],
+      [
+       "주문",
+       1,
+       0.062,
+       0,
+       -0.0007,
+       "",
+       ""
+      ],
+      [
+       "협력사",
+       1,
+       0.0571,
+       1,
+       0.0087,
+       "",
+       ""
+      ],
+      [
+       "오픈그래프랩스",
+       1,
+       0.0507,
+       0,
+       0.0026,
+       "",
+       ""
+      ],
+      [
+       "확보",
+       1,
+       0.0469,
+       3,
+       0.0121,
+       "",
+       ""
+      ],
+      [
+       "K자형",
+       1,
+       0.0562,
+       0,
+       -0.0078,
+       "",
+       ""
+      ],
+      [
+       "노동생산",
+       1,
+       0.0519,
+       0,
+       0.0048,
+       "",
+       ""
+      ],
+      [
+       "자영업",
+       1,
+       0.0578,
+       0,
+       0.0127,
+       "",
+       ""
+      ],
+      [
+       "붕괴",
+       1,
+       0.0682,
+       0,
+       0.0151,
+       "",
+       ""
+      ],
+      [
+       "울산대",
+       1,
+       0.0523,
+       0,
+       0.0039,
+       "",
+       ""
+      ],
+      [
+       "인천대",
+       1,
+       0.0452,
+       0,
+       -0.0244,
+       "",
+       ""
+      ],
+      [
+       "앵커사업단",
+       1,
+       0.0744,
+       2,
+       0.0244,
+       "",
+       ""
+      ],
+      [
+       "광역",
+       1,
+       0.0446,
+       0,
+       -0.0023,
+       "",
+       ""
+      ],
+      [
+       "해커톤",
+       1,
+       0.0524,
+       0,
+       -0.003,
+       "",
+       ""
+      ],
+      [
+       "성료",
+       1,
+       0.0547,
+       0,
+       -0.0083,
+       "",
+       ""
+      ],
+      [
+       "범용",
+       1,
+       0.0417,
+       0,
+       -0.0135,
+       "",
+       ""
+      ],
+      [
+       "AI모델",
+       1,
+       0.0722,
+       0,
+       0.0007,
+       "",
+       ""
+      ],
+      [
+       "주도",
+       1,
+       0.063,
+       0,
+       -0.0124,
+       "",
+       ""
+      ],
+      [
+       "제조역량",
+       1,
+       0.037,
+       0,
+       -0.0148,
+       "",
+       ""
+      ],
+      [
+       "활용",
+       1,
+       0.06,
+       3,
+       0.0315,
+       "",
+       ""
+      ],
+      [
+       "선점",
+       1,
+       0.0554,
+       4,
+       0.0356,
+       "",
+       ""
+      ],
+      [
+       "국산",
+       1,
+       0.0553,
+       1,
+       0.0001,
+       "",
+       ""
+      ],
+      [
+       "기반",
+       1,
+       0.04,
+       5,
+       0.0296,
+       "",
+       ""
+      ],
+      [
+       "성과",
+       1,
+       0.0583,
+       0,
+       0.0031,
+       "",
+       ""
+      ],
+      [
+       "공개",
+       1,
+       0.072,
+       5,
+       0.0554,
+       "",
+       ""
+      ],
+      [
+       "산업",
+       1,
+       0.0873,
+       11,
+       0.1377,
+       "",
+       ""
+      ],
+      [
+       "상용",
+       1,
+       0.0609,
+       3,
+       0.0266,
+       "",
+       ""
+      ],
+      [
+       "추진",
+       1,
+       0.058,
+       3,
+       0.0189,
+       "",
+       ""
+      ],
+      [
+       "현대위아",
+       1,
+       0.0545,
+       0,
+       -0.0091,
+       "",
+       ""
+      ],
+      [
+       "스마트",
+       1,
+       0.0584,
+       0,
+       -0.004,
+       "",
+       ""
+      ],
+      [
+       "팩토리",
+       1,
+       0.0561,
+       1,
+       0.02,
+       "",
+       ""
+      ],
+      [
+       "시장",
+       1,
+       0.0555,
+       5,
+       0.067,
+       "",
+       ""
+      ],
+      [
+       "속도",
+       1,
+       0.0378,
+       3,
+       0.0041,
+       "",
+       ""
+      ],
+      [
+       "biz",
+       1,
+       0.0508,
+       1,
+       0.0096,
+       "",
+       ""
+      ],
+      [
+       "플러스",
+       1,
+       0.0408,
+       1,
+       -0.0049,
+       "",
+       ""
+      ],
+      [
+       "업무",
+       1,
+       0.0562,
+       0,
+       -0.0001,
+       "",
+       ""
+      ],
+      [
+       "자동",
+       1,
+       0.0575,
+       2,
+       0.0195,
+       "",
+       ""
+      ],
+      [
+       "스타트업",
+       1,
+       0.067,
+       0,
+       0.0064,
+       "",
+       ""
+      ],
+      [
+       "맥락",
+       1,
+       0.0551,
+       0,
+       -0.0127,
+       "",
+       ""
+      ],
+      [
+       "파악",
+       1,
+       0.06,
+       0,
+       0.0048,
+       "",
+       ""
+      ],
+      [
+       "텍스트",
+       1,
+       0.0686,
+       1,
+       0.0156,
+       "",
+       ""
+      ],
+      [
+       "이미지",
+       1,
+       0.053,
+       0,
+       -0.0002,
+       "",
+       ""
+      ],
+      [
+       "현장",
+       1,
+       0.0543,
+       11,
+       0.1119,
+       "",
+       ""
+      ],
+      [
+       "ax",
+       1,
+       0.0582,
+       3,
+       0.0532,
+       "",
+       ""
+      ],
+      [
+       "이카리스크",
+       1,
+       0.0623,
+       0,
+       0.0076,
+       "",
+       ""
+      ],
+      [
+       "랩스",
+       1,
+       0.0638,
+       0,
+       -0.003,
+       "",
+       ""
+      ],
+      [
+       "드론",
+       1,
+       0.0574,
+       3,
+       0.0232,
+       "",
+       ""
+      ],
+      [
+       "전력",
+       1,
+       0.0592,
+       0,
+       0.0116,
+       "",
+       ""
+      ],
+      [
+       "관절",
+       1,
+       0.0568,
+       0,
+       -0.0004,
+       "",
+       ""
+      ],
+      [
+       "부품사",
+       1,
+       0.0623,
+       0,
+       0.0056,
+       "",
+       ""
+      ],
+      [
+       "얼굴",
+       1,
+       0.0591,
+       0,
+       -0.0052,
+       "",
+       ""
+      ],
+      [
+       "디스플레이",
+       1,
+       0.0439,
+       0,
+       -0.0085,
+       "",
+       ""
+      ],
+      [
+       "업체",
+       1,
+       0.0481,
+       0,
+       -0.0094,
+       "",
+       ""
+      ],
+      [
+       "수주전",
+       1,
+       0.0513,
+       0,
+       -0.0038,
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "잡음 수준(판정선)",
+     "value": 0.03
+    },
+    {
+     "type": "value",
+     "name": "과거에 한 번 나온 단어의 점수(약)",
+     "value": 0.011
+    }
+   ],
+   "check": {
+    "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
+    "count_answer": 119,
+    "hdc_answer": 117,
+    "agree": false
+   },
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 42,
+    "function": "ask"
+   }
+  },
+  {
+   "index": 5,
+   "section": "키워드: 피지컬 AI",
+   "name": "최근 7일 문맥과 과거 문맥 전체 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "최근 7일 정수 프로토타입과 과거 정수 프로토타입의 코사인. 낮으면 키워드 옆 단어들이 통째로 바뀌었다는 뜻이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "둘 다 같은 키워드로 묶였으므로, 이 코사인은 최근과 과거의 단어 묶음(BoW) 코사인을 근사한다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "HDC 코사인",
+     "value": 0.6514
+    },
+    {
+     "type": "value",
+     "name": "단어 횟수(BoW) 코사인",
+     "value": 0.6497
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 53,
+    "function": "cosine"
+   }
+  },
+  {
+   "index": 6,
+   "section": "키워드: AI 인프라",
+   "name": "키워드가 든 제목과 같이 나온 명사",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드는 제목 원문에서 표기 사전으로 찾고, 명사는 kiwipiepy로 뽑는다. 띄어쓰기 없이 붙은 조각은 합치고, 그 키워드의 표기 부분만 뺀다. 같은 제목 안에서 같은 명사는 한 번만 센다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 6
+    },
+    {
+     "type": "value",
+     "name": "과거 제목",
+     "value": 62
+    },
+    {
+     "type": "table",
+     "name": "최근 7일 제목과 명사",
+     "columns": [
+      "매체",
+      "제목",
+      "명사"
+     ],
+     "rows": [
+      [
+       "한국경제",
+       "삼성전자 180조 투자…AI 인프라 수주 쓸어담을 '이곳' 뜬다",
+       [
+        "삼성전자",
+        "투자",
+        "수주"
+       ]
+      ],
+      [
+       "DCD",
+       "Sponsored: Data center safety: AI infrastructure risks",
+       [
+        "sponsored",
+        "data",
+        "center",
+        "safety",
+        "risks"
+       ]
+      ],
+      [
+       "DCD",
+       "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+       [
+        "megaport",
+        "talks",
+        "supply",
+        "worth",
+        "latitude",
+        "sh"
+       ]
+      ],
+      [
+       "블로터",
+       "엔비디아 신용등급 '강등'…韓 AI 인프라 기업 자금조달 시험대",
+       [
+        "엔비디아",
+        "신용등급",
+        "강등",
+        "기업",
+        "자금조달",
+        "시험대"
+       ]
+      ],
+      [
+       "이데일리",
+       "[마켓톡스]2027년 투자 잣대 까다로워진다…AI 인프라보다 활용 기업 주목",
+       [
+        "마켓톡스",
+        "투자",
+        "잣대",
+        "활용",
+        "기업",
+        "주목"
+       ]
+      ],
+      [
+       "뉴시스",
+       "[단독] 테슬라, 모듈형 데이터센터 '메가포드' 韓서 상표 출원…\"AI 인프라로 사업 확장\"",
+       [
+        "테슬라",
+        "모듈",
+        "데이터센터",
+        "메가포드",
+        "상표",
+        "출원",
+        "사업",
+        "확장"
+       ]
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/text.py",
+    "line": 67,
+    "function": "nouns"
+   }
+  },
+  {
+   "index": 7,
+   "section": "키워드: AI 인프라",
+   "name": "키워드 ⊕ 단어로 묶어 더하기",
+   "op": "묶기",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "같이 나온 명사마다 '키워드 ⊕ 단어'를 최근 7일 또는 과거 정수 프로토타입에 더한다. 둘은 따로 둔다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "같은 키워드로 묶었으므로, 정수 프로토타입을 키워드로 다시 풀면 단어 벡터들의 합이 남는다. 0을 -1, 1을 +1로 볼 때 두 벡터의 XOR은 칸끼리 곱에 -1을 곱한 것이라, 풀 때 -1을 곱해 맞춘다."
+    }
+   ],
+   "inputs": [
+    {
+     "type": "vector",
+     "name": "키워드:ai-infra",
+     "dim": 10000,
+     "ones": 4965,
+     "head": "1101001111101100001110111000111110100000100011110101101100101000",
+     "bits_b64": "0+w7j6CPWyjQthqoaixVdvyV429L0e1i+Xu03Zpa8kxxKLFl7lDFaLrpPRUBaoPJK/TH5jq4s2g7VYAEoXriutt5/uLrK+eBTQAUgRASCHBGJ+9OS6Xhf/kMyEg2XNkEOLbl3ceuNE9/KE7bLyjHFnGiCrQ2msuDr99T7Av6yYotjr/FES4cvBCv919Z8HuDqfQ2ZMUvvKfoLCmz23G6YC8xkIBqIWvMZVWODvTsKsjq3xQSCCMoq3zeG4VGFERocgBFUDt90hpEEgRhPE+OjSBeGGXGqC9OKjT3dJxsMtvsYqr8CjxYzobXiLxFAQyMoPOsKVRFSZ/QLdd52NwPZEqiBKL3/krgSj6bDzcWrDM67tJTr1/LzDsJUrpRXu+AY2jdf+g7ghBFXDXOHa450dwnbF3AiCKuDxwDsvmliuWQym5L9M1JjrI3bSVmfCjaIaV+xKcE4gqhf5MfXhlWery4yk/+gkKREHimk7R06b50YLfTivnMGaPS9rARM4xZvEJL5gKKbDD3EaWJGeDNjusUbYKTi77cUY1MFHtKKW5NLp7qATT7AtgmcL4uCPquE9/3RtL1mEXQYWaJA8Iivqyckf2q/a3XH6YDULYXKJX7PMF25Xdw27YzIuuvz0p98AVvkAsCkNzlaF0bJXyIGSz9JctCM+3rF18EW5gP6jT86LVEoYgcYUz8vvu4I+Tycygt+9C+z2FcmEFIzhh6iYOKOSqE1ov6FPAxhvshnvWthOGc1xkpGm5E+B/76DbbWIFeI76QkYWasDC+rO7do2shxX4EE5Jar7EQYSvmhY2TUvtYUKrlnfLgJD7xMYTa5D7hALjMYdduGAEtowcXaHWSzlPB4UXWJN8yS/Uzbs7Ep7fUxHvmI/iqDREgdJviScIjU9IrySOZfgW5W0FJxP2M9K+R0/SBKVxEzBkAeYx05b61lx3NemA8HMuW9lN1Raz2cRXOCA74hKAlcf3BOQHBUcujjto23h1BrvGxFoM+idWKGq0MDPKG9cVeWxA7KU65S1I8v76rWM8AwMSgnpJH8Nl25XkrLTQ2878JJzUiFW6l4JSS3OvrUfvoqCCKWQUSe+GGyg6liJZi/YXKHnS+/gnYaj13YrcxRr1PULSBU1Phd3mHZK9bcxhZS+zidi6oqmuXuqmNNtA7KuuvIahxQcKHpVORJY/SlYFv9EWtPBUKE947nrLIt9DtfMhaXWY0OT8J1haw97Sknx9nBF1MRGbWRUvhq/jITAlBxREOpEKllMOeGJ5eVNbrcBrVZbyOZ/dukVSIHJf5bRmNrqV3eKnqpQPgUV01bxFS+hvyjTsZhjeM6vh7HWtLjE9AqsoNJz4DRR90MzPQgF13uQWiPYeaKab8okhlQnZACj6fWfuNiZeiSY2zvyvwgK3DaHD2qM7+QQ7fvB52Cyd/bkh0ryCp+2aDZhXOfHEaXfpuotpes2JOn8fqCloDauwRZw7bdCBQTLQHGWjLW0Qi0m2n1hhVelGIeSXgw39f/g9OIcDdrzv+Nql4hTtB9HRnzOqnjMWQNa1ZUZr1JUMEsglnnuJLGsigwLDxqRkqFUfw+xZ8rxgkyIK4OsVtYtxXKddWSAQmx/Q6ccTkXmgvbB0QdnC76B3jtuNi4z9GUKb9V+/ka8QfCbfcBFNfXlb7b8o="
+    },
+    {
+     "type": "vector",
+     "name": "단어:투자",
+     "dim": 10000,
+     "ones": 4989,
+     "head": "0000001001001000111101001001101000100000110000011000111000001010",
+     "bits_b64": "Akj0miDBjgo4qSzwd9u8g3KsH1LQx6Zwsc0XrqbZBGQjiK3G6tIKn9WQRS5qw0uZ8uaHR8tzPzt1/W/x9QGnTkq6G79Z/0NJRiov4ddDx5BhDJwrnyp0jjm9WIhKTCD9EoNNPwGR9LJxDuUgDrLArP9V+8TaZbzM49dPMsh+NGJcK8QwdiGtuW+sgu9/qpjS9t7k+RaFXDdn7SjS9yO+d9colXPCiBm0MRZ7Ss4wpUR6aDqCFAdDICmuiuoAwuDDFjUHwNcxmoti2vOD/oSAnZte8cM9+Py6wN3+2IvT5Lo0aobJMdDlJjruHfJPNIHaL+OaZAc+4+zrGr74wuaz4lT2oRS/AJBqBA8PSs4hSZQA3rhO9OprZR2a9TsWAUA1xfns2SMBTQLuhf3YYiaoBGvocix3fBEIKTFLTgl9z3a5xdQBuLXILTp3e3tc/VE7pWLaXh86BUByfPgdQR8E+MVldW4YsjNDbFrRG3JDk3uX9eywfWqemAoocwzyd5NooXSowZ+CfGCgEfzoEb2kLSAQ1zHX+sEiolnOnuVZsiOnvaKMG9L+4WIBv23eNERzsnl/IcmyoDK5ujdWp/doosL7GGxJW6nuTt5NjGMW10cwXTTfim1/XuHGcTe80IL5WhmgfRmvJcUrNGe06w0dlXlN/KT/OhZpn9DCSf41NxhZYj/Sua4SJa8FUJDE6XPiRVNk3mDTi5iEv9/Co613CEwLgfY8Zpl8s+yRY7S+I2x360i+ipovb3i1skh13E18RaF6/qH+NCaLNv7z5+AJ4mVzn/NK3xJRN0s5NcZDFizf1ah5oA3rs1gaw/d0hsdwpkVT3MgR4kGNGWHaCxtsKHylr12vi0kKqC+iPrFQIEOI05gpvCpDTIRYmLiWOYFqTaSLqwlL4y6duKBj08QBsjUNXec/leFBU8XamLmPSQEn+j0ZnFIOJ9aKBgfaxXm/UCEL/rIrI0KTt1Bdl5uRGY8yd+BukAtk/ZUqmXtE63DjuVcCddQPzAktRWCL6qpRrfEYpvpN/SzIPDvm8ZW934LiekO66ZwABFM6hBN0NPevW84dNNKyogC2hUnkfWxQVy5TjhmN84vxapQWOwB6Mg8QDOhcuhzjoxTePGJCY+6ai8nlWtSBq3xappDjD+spH3bplIIEF5jIvmrxTejSfZMsMQgObn1Wv5jSVpgS+MtmfBGmOM4ZWeBj8GlcfMl3GPo2WALqlSOUL0+DOaaxbDk0W1jmegsYFxWa3nQAiZE5l4nACusTA1Jhj8f4Ep5F0Z3YibYxogwbkQ7chx/mTqEXY7/rRJeY5+NDmtlMxGvDiVXvTwj3+lLDglAnVVIB0sEd/saaIvKoZXfw5UM7F8q9Zg8a05EG7ACh+Or8rxAHUFUMdfWVkZUTu1Wpj4UjPkoboUIiNlyXt/sfxKURyfp8LVXsV9e5N4euXQQqrg79jrKrNj+mltS8iq0+nglVEvIx8QjABSvMK/KN347Qt0WIsXv4R1zOwHxw+8pN7mfUv3DoZ3Uj3qWTk6+KAuTCNa3WQFvxPpb+6DAY9Rg/sIZEN7DCjBGc6If4k8+gBIa4J85tKTT23GpSsGPdZ4wDt9VflcSvAvJu6UJAhW7hcRuc8yTjk7r48Mzoo6CX8DHdjD/9YVXmH29V2d3TKnPS1uA="
+    }
+   ],
+   "outputs": [
+    {
+     "type": "vector",
+     "name": "키워드:ai-infra ⊕ 단어:투자",
+     "dim": 10000,
+     "ones": 4838,
+     "head": "1101000110100100110011110001010110000000010011101101010100100010",
+     "bits_b64": "0aTPFYBO1SLoHzZYHffp9Y45/D2bFksSSLajczyD9ihSoByjBILP9295eDtrqchQ2RJAofHLjFNOqO/1VHtF9JHD5V2y1KTICyo7YMdRz+AnK3Nl1I+V8cCxkMB8EPn5KjWo4sY/wP0OJqv7IZoHuo738XDs/3dPTAgc3sOE/ehxpXv1Zw+xBX8DdbAmWuNRXyrSndOq4JCPwQFhLFIEF/gZBfOoqXJ4VEP1RDrcj4yQty6QHCRri1VwkW9G1qSrZDVCkOxMSJEmyPfiwssOELsA6ab7UNP06ukJrBe/1mHYCCw1O+y96Lw5lU4KNY1WjxA2TVN7qnM7N2mBGjq8hh5UpbZI/tqKTjGURfk35ac6MGodW7WgqSaTp4FHX6+1ppExpss6zxKr2cgWf4iR1bfPHnG39DOmJi1I/PDYRZMpD7pKTHiBo4hAFl46gXnhhMekmrg+50rTA2sCHwZSgnndvyHmMHHSfCJ3iMY3esXjlVtj95NSgan6hbzjRB8xHTbjJ50IEFBXAFlhCF1po8sEurNEcX/+89SCip4Tm03qkzxmGuYF47onz9PwPL7doaaIZxtHOHdp21HfpDVKHG5niZHjpgQ5UXhO3NUB/9LLYfWpbxoPhVf1U9wTH8iEqhzP7RKttRnOXDqvznGVjFWw2W+9CfuCiI/GEmY63SylioqWGCYOROP57mt8ypcQNntJJbBtRPnYJ56KbbUNgc+BuNy4sBKGpxyg5U+fvZnab6kiXYMGdRbxSleONHunHSAk3R9upaMRhs5NSw7UQQ5SWo1OzIALmPopVO2lk6FMh1Mh8KcOLqr658mFt0OqQnuy3HDdg5bjAWD3qBx7QAk3YQ5uagzcjPCQdURjTo1MdC/9eFGlb3zylam2TRqIBGao+NtgKg0ExqXaiIVIdsiBqUiuRhXAepmeVKCPMI1TH4OsC0/DXba2GsxMMyrKFY39j6flK0xrM/B45mZQII7zJivNHtFSI4hrN4r1/fPdMIKIb3kDwPursKXVsbpqhL+h7ahxQpJjZPTmMVEdQRCliprMDOUrKWcMd6x9E8KNTqC41EYgfutd1LIM1UzaDitB9fgLOYVU4gJ0xoWwLHuu8uGE0CGUwaPvet8NM1ob2JoELa0Gz9MB1Yi6RAfLaVhBPumTrTFFiLrKZwN9XDtdcMqJyy7HmhcAwxl9DI7LQASsKxAix1KrR7mxAAEtRZwCYT3jQzUk2PsnprnWaGR4Hz4wP0D5vO1Skn1BTIA3M8tlniiNG8w/2xETYoSQtCFW7kFfM1iTjZkl6gZr4ARgGxYB4ZR4tr529cgePnAxBG72yT97EKq4nzts2R1BeAsQ2fiZZ+3cVkQgZR5Mrs8fW4iA+jf6TkjEupy8pS6YCa6B/GI32BigBH5ZDyjgVjrtCYzcd1JIC+Vpz4Jup7IIgnVFrLE6UZJgIXUw8/STLGj1hV3oCRNWgPc99OVEdfzqhSiQSZ/LMppGhMryZSgvZ2OtPQ1GuVmQOLUSEGianrA1yE7d6AzrFpTL9pCl+UdxzJ5hCzunuart0Fs7Ao8jqVKJltk8KDcJOtaKEcFI3NgRhizSFOjqiqawBVBUngIJ3cCJxQZUmIak2wbOHQaMhVRYe6cbRi+KQJ/RoJcg29AZCpH5FtiJ3Y6MdCUpuSo="
+    },
+    {
+     "type": "value",
+     "name": "최근 7일 더한 조합 수",
+     "value": 34
+    },
+    {
+     "type": "value",
+     "name": "과거 더한 조합 수",
+     "value": 389
+    }
+   ],
+   "check": {
+    "question": "묶은 벡터 ⊕ 키워드 = 단어 벡터인가",
+    "count_answer": true,
+    "hdc_answer": true,
+    "agree": true
+   },
+   "source": {
+    "file": "hdc/ops.py",
+    "line": 16,
+    "function": "bind"
+   }
+  },
+  {
+   "index": 8,
+   "section": "키워드: AI 인프라",
+   "name": "과거 프로토타입에 물어보기: 최근 7일 단어가 과거에도 있었나",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "과거 점수 = 과거 정수 프로토타입을 키워드로 풀어 단어 벡터와 잰 코사인. 최근 7일에 2번 이상 나왔고 과거 점수가 잡음 수준(3 × 1/√D = 0.030) 아래면 새 조합이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "과거에 없던 단어의 점수는 0 근처에서 약 1/√D 흔들린다(근사). 과거에 c번 나온 단어의 점수는 대략 c / √(과거 단어별 횟수의 제곱합)이다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거에 한 번 나온 단어의 점수는 약 0.033로, 잡음 수준 0.030보다 크다. 한 번 나온 것도 구별된다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "최근 7일 단어",
+     "columns": [
+      "단어",
+      "최근 횟수",
+      "최근 점수",
+      "과거 횟수",
+      "과거 점수",
+      "HDC 판정",
+      "카운트 판정"
+     ],
+     "rows": [
+      [
+       "투자",
+       2,
+       0.331,
+       9,
+       0.3184,
+       "",
+       ""
+      ],
+      [
+       "기업",
+       2,
+       0.3284,
+       2,
+       0.0763,
+       "",
+       ""
+      ],
+      [
+       "삼성전자",
+       1,
+       0.1648,
+       1,
+       0.0519,
+       "",
+       ""
+      ],
+      [
+       "수주",
+       1,
+       0.1732,
+       2,
+       0.0754,
+       "",
+       ""
+      ],
+      [
+       "sponsored",
+       1,
+       0.1628,
+       4,
+       0.1291,
+       "",
+       ""
+      ],
+      [
+       "data",
+       1,
+       0.1659,
+       0,
+       0.0149,
+       "",
+       ""
+      ],
+      [
+       "center",
+       1,
+       0.1549,
+       0,
+       0.0004,
+       "",
+       ""
+      ],
+      [
+       "safety",
+       1,
+       0.1569,
+       0,
+       -0.0165,
+       "",
+       ""
+      ],
+      [
+       "risks",
+       1,
+       0.149,
+       0,
+       -0.0067,
+       "",
+       ""
+      ],
+      [
+       "megaport",
+       1,
+       0.1556,
+       0,
+       -0.0097,
+       "",
+       ""
+      ],
+      [
+       "talks",
+       1,
+       0.1549,
+       0,
+       -0.0086,
+       "",
+       ""
+      ],
+      [
+       "supply",
+       1,
+       0.1598,
+       0,
+       -0.0096,
+       "",
+       ""
+      ],
+      [
+       "worth",
+       1,
+       0.1721,
+       0,
+       0.0024,
+       "",
+       ""
+      ],
+      [
+       "latitude",
+       1,
+       0.1743,
+       0,
+       0.0138,
+       "",
+       ""
+      ],
+      [
+       "sh",
+       1,
+       0.1536,
+       0,
+       0.0063,
+       "",
+       ""
+      ],
+      [
+       "엔비디아",
+       1,
+       0.1653,
+       4,
+       0.1177,
+       "",
+       ""
+      ],
+      [
+       "신용등급",
+       1,
+       0.151,
+       0,
+       -0.0167,
+       "",
+       ""
+      ],
+      [
+       "강등",
+       1,
+       0.1621,
+       0,
+       0.0006,
+       "",
+       ""
+      ],
+      [
+       "자금조달",
+       1,
+       0.1667,
+       0,
+       -0.0014,
+       "",
+       ""
+      ],
+      [
+       "시험대",
+       1,
+       0.1507,
+       0,
+       -0.0064,
+       "",
+       ""
+      ],
+      [
+       "마켓톡스",
+       1,
+       0.1728,
+       1,
+       0.0448,
+       "",
+       ""
+      ],
+      [
+       "잣대",
+       1,
+       0.1719,
+       0,
+       -0.003,
+       "",
+       ""
+      ],
+      [
+       "활용",
+       1,
+       0.1655,
+       3,
+       0.1009,
+       "",
+       ""
+      ],
+      [
+       "주목",
+       1,
+       0.1518,
+       1,
+       0.0202,
+       "",
+       ""
+      ],
+      [
+       "테슬라",
+       1,
+       0.1546,
+       0,
+       0.0044,
+       "",
+       ""
+      ],
+      [
+       "모듈",
+       1,
+       0.1746,
+       0,
+       0.0062,
+       "",
+       ""
+      ],
+      [
+       "데이터센터",
+       1,
+       0.1697,
+       7,
+       0.2241,
+       "",
+       ""
+      ],
+      [
+       "메가포드",
+       1,
+       0.1477,
+       0,
+       0.0036,
+       "",
+       ""
+      ],
+      [
+       "상표",
+       1,
+       0.1745,
+       0,
+       0.0015,
+       "",
+       ""
+      ],
+      [
+       "출원",
+       1,
+       0.1679,
+       0,
+       -0.0026,
+       "",
+       ""
+      ],
+      [
+       "사업",
+       1,
+       0.165,
+       5,
+       0.175,
+       "",
+       ""
+      ],
+      [
+       "확장",
+       1,
+       0.1613,
+       2,
+       0.0701,
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "잡음 수준(판정선)",
+     "value": 0.03
+    },
+    {
+     "type": "value",
+     "name": "과거에 한 번 나온 단어의 점수(약)",
+     "value": 0.0331
+    }
+   ],
+   "check": {
+    "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
+    "count_answer": 32,
+    "hdc_answer": 32,
+    "agree": true
+   },
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 42,
+    "function": "ask"
+   }
+  },
+  {
+   "index": 9,
+   "section": "키워드: AI 인프라",
+   "name": "최근 7일 문맥과 과거 문맥 전체 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "최근 7일 정수 프로토타입과 과거 정수 프로토타입의 코사인. 낮으면 키워드 옆 단어들이 통째로 바뀌었다는 뜻이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "둘 다 같은 키워드로 묶였으므로, 이 코사인은 최근과 과거의 단어 묶음(BoW) 코사인을 근사한다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "HDC 코사인",
+     "value": 0.2862
+    },
+    {
+     "type": "value",
+     "name": "단어 횟수(BoW) 코사인",
+     "value": 0.2795
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 53,
+    "function": "cosine"
+   }
+  },
+  {
+   "index": 10,
+   "section": "키워드: 로봇",
+   "name": "키워드가 든 제목과 같이 나온 명사",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드는 제목 원문에서 표기 사전으로 찾고, 명사는 kiwipiepy로 뽑는다. 띄어쓰기 없이 붙은 조각은 합치고, 그 키워드의 표기 부분만 뺀다. 같은 제목 안에서 같은 명사는 한 번만 센다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 135
+    },
+    {
+     "type": "value",
+     "name": "과거 제목",
+     "value": 736
+    },
+    {
+     "type": "table",
+     "name": "최근 7일 제목과 명사",
+     "columns": [
+      "매체",
+      "제목",
+      "명사"
+     ],
+     "rows": [
+      [
+       "이데일리",
+       "\"두께 줄이고 토크 4배…로봇 모터 판 바꾼다\"",
+       [
+        "두께",
+        "토크",
+        "모터"
+       ]
+      ],
+      [
+       "전자신문",
+       "로봇 400대가 함께 배운다…24시간 설거지하는 '훈련시설'",
+       [
+        "설거지",
+        "훈련시설"
+       ]
+      ],
+      [
+       "로봇신문",
+       "브릴스, ‘2026 올해의 대한민국 로봇기업’ 선정··· 3년 연속 수상",
+       [
+        "브릴스",
+        "대한민국",
+        "선정",
+        "연속",
+        "수상"
+       ]
+      ],
+      [
+       "로봇신문",
+       "中 AI2로보틱스, HKC와 1000억 규모 공급 계약 체결",
+       [
+        "ai",
+        "hkc",
+        "규모",
+        "공급",
+        "계약",
+        "체결"
+       ]
+      ],
+      [
+       "로봇신문",
+       "中 휴머노이드 로봇 표준 '국제화' 추진 조직 출범",
+       [
+        "휴머노이드",
+        "표준",
+        "국제",
+        "추진",
+        "조직",
+        "출범"
+       ]
+      ],
+      [
+       "로봇신문",
+       "\"내년도 로봇 R&D의 주요 방향은?\"... 박일우 로봇 PD, '올해의 대한민국 로봇 기업' 시상식에서 밝혀",
+       [
+        "내년도",
+        "주요",
+        "방향",
+        "박일우",
+        "pd",
+        "대한민국",
+        "기업",
+        "시상식"
+       ]
+      ],
+      [
+       "로봇신문",
+       "로봇기업 CEO들 “산업 경쟁력 강화 위해 협력 생태계 구축해야”",
+       [
+        "ceo",
+        "산업",
+        "경쟁력",
+        "강화",
+        "협력",
+        "생태",
+        "구축"
+       ]
+      ],
+      [
+       "로봇신문",
+       "‘2026 올해의 대한민국 로봇기업’ 시상식 개최...뉴로메카, '명예의 전당'에 올라",
+       [
+        "대한민국",
+        "시상식",
+        "개최",
+        "뉴로메카",
+        "명예",
+        "전당"
+       ]
+      ],
+      [
+       "로봇신문",
+       "티엑스알로보틱스, 고출력·고내구성 로봇핸드 '티-렉시온' 개발…2028년 상용화 목표로 휴머노이드 로봇 사업 확장",
+       [
+        "휴머노이드",
+        "출력",
+        "내구",
+        "렉시온",
+        "개발",
+        "상용",
+        "목표",
+        "사업",
+        "확장"
+       ]
+      ],
+      [
+       "로봇신문",
+       "엑스와이지, 1분기 대비 4분기 로봇 판매 매출 198% 증가…피지컬 AI 사업 확대",
+       [
+        "피지컬 AI",
+        "엑스와이지",
+        "판매",
+        "매출",
+        "증가",
+        "사업",
+        "확대"
+       ]
+      ],
+      [
+       "조선비즈",
+       "누리호에 환호하고, 로봇개 마라톤 완주에 감탄",
+       [
+        "사족보행 로봇",
+        "누리호",
+        "환호",
+        "마라톤",
+        "완주",
+        "감탄"
+       ]
+      ],
+      [
+       "IEEE Spectrum",
+       "The Top 5 Robotics Stories of 2026",
+       [
+        "stories"
+       ]
+      ],
+      [
+       "한국경제",
+       "\"피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다\" [2027 증시를 묻다]",
+       [
+        "피지컬 AI",
+        "시작",
+        "메모리",
+        "수요",
+        "폭발",
+        "증시"
+       ]
+      ],
+      [
+       "매일경제",
+       "현대차, 자동차도 로봇도 선두에 선다...아틀라스로 ‘로봇리더십’ 각인",
+       [
+        "현대차",
+        "자동차",
+        "선두",
+        "아틀라스"
+       ]
+      ],
+      [
+       "지디넷코리아",
+       "티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대",
+       [
+        "ai",
+        "피킹",
+        "출시",
+        "부가",
+        "사업",
+        "확대"
+       ]
+      ],
+      [
+       "지디넷코리아",
+       "배달 오토바이 막고 해결책 요구한 청담르엘, '로봇배달' 보류",
+       [
+        "배달",
+        "오토바이",
+        "해결책",
+        "요구",
+        "청담르엘",
+        "보류"
+       ]
+      ],
+      [
+       "전자신문",
+       "테슬라, 獨 공작기계사 EMAG 자산 인수 승인…로봇 부품 내재화 속도",
+       [
+        "테슬라",
+        "공작기계사",
+        "emag",
+        "자산",
+        "인수",
+        "승인",
+        "부품",
+        "내재",
+        "속도"
+       ]
+      ],
+      [
+       "뉴시스",
+       "알에스오토메이션, '올해의 대한민국 로봇기업' 선정",
+       [
+        "알에스오토메이션",
+        "대한민국",
+        "선정"
+       ]
+      ],
+      [
+       "로봇신문",
+       "주간 로봇 기업 주가 동향(12/21 ~ 12/24)",
+       [
+        "주간",
+        "기업",
+        "주가",
+        "동향"
+       ]
+      ],
+      [
+       "로봇신문",
+       "오늘의 로봇 기업 주식 시세(2026-12-24)",
+       [
+        "기업",
+        "주식",
+        "시세"
+       ]
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/text.py",
+    "line": 67,
+    "function": "nouns"
+   }
+  },
+  {
+   "index": 11,
+   "section": "키워드: 로봇",
+   "name": "키워드 ⊕ 단어로 묶어 더하기",
+   "op": "묶기",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "같이 나온 명사마다 '키워드 ⊕ 단어'를 최근 7일 또는 과거 정수 프로토타입에 더한다. 둘은 따로 둔다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "같은 키워드로 묶었으므로, 정수 프로토타입을 키워드로 다시 풀면 단어 벡터들의 합이 남는다. 0을 -1, 1을 +1로 볼 때 두 벡터의 XOR은 칸끼리 곱에 -1을 곱한 것이라, 풀 때 -1을 곱해 맞춘다."
+    }
+   ],
+   "inputs": [
+    {
+     "type": "vector",
+     "name": "키워드:robot",
+     "dim": 10000,
+     "ones": 4944,
+     "head": "0000010011011100101111111101111001010110000111011100011100011001",
+     "bits_b64": "BNy/3lYdxxkha5by2cDsAejcbAsuzeOTAi+Wgg1BwYP647cbrTWLyYdKOo7yG8tqm9mxszbiRe2j1V+9K8CKUWQUM+jSIOApGguV0bI8ED5hhVu9n39OX8gvIQqGjpvc7fkt1AiAqRmJUsw5dw0Z18erJzNzXaoNi1Kz+RUEpzvbKMu/uUEVmQyjdI9FFIb1O9TDq3G4KpD0/IdrWhKbUbM3Gji2kV6bPUD1+1VTNyBUTSBiiIHc6LJs3smH7vdWr/t9JG3Uu0FCDxenHqRS1V1FITJlUyp1zpHcj8gF63zd/pOHK6XlwmDfziVYgDDjxo23osGMKFv3XfY+HUU1Utv8j8JYhwujMwbfmydHlMBwL6JdnaYTFlCQH5TVlF7hvndhx49oGhu7YAuxl+Xqyybe0HCykqYgyww7Trt2tGFQUHaFNTQKHQVYaulSnZ97uX2tZ4sIPe6IorCYmtJr8kv/KHxPI9uI2oQmQLuNFOmYW8GOdPAfa7gkKTVKRVaXnVkq2woKZ9786YC3OsazIzBFtXIat8Q9OjNUiEqpsqpcEKSCRbVwQU3nVQp/70lLyGgosHEGnVWNc1fID8PlbdEu0FoaK55r+I5w2aFFVtLjrAw+fEGzkfllRmpIGmxXUR5EgnWCqAyihy+7IVCo2DE2XDHYrMy0thPN2Wys0i/gn5gh8wMVPC2Ly7if+FKW3uE1Mzrf36Gh1LlXAB4ehRxr24Hx5vpIo9y42gFF5hRY/5YPv8xvv2W+VJspd6VLNqIRQgCQnlTmkgZ7zkTVqiXbwzDtGaysCcyyKS4ors0dRdRY/jfq5VF5nIKL7/SlbddbQ1tg5cnCQjyaDLYjWpVM02K5qDd3t6gQ1WpDhUjFB4ECqp5TbxA1s6NXiGTMjEKd0vM9EcJpnfT43S4Gb38nMc1gvLELDsO/1mzI7vxXn9zvWzzlYNKAWuASs1x9hK/csu7L/z9Hnm1/x0dHYCybwziElnhwNKt+0DeG17rGpUVuH06jGwYSd8nKpkczKPKM0Mze3ruCwYBjaB0GtDx4bbkP6e+p5YHLx4EtTWwAXlZTyF3Vaqvej/CnC0rYf1MVR7ocVwpNTGDjilLKnnMvu4u+2styQIheOaUEM3FoqjEYuLCmkm7Ukf1pdWwfPSAbu4EH7SBuFlr9b2zL9UU9W89z0k9asc4AFpxZLbXH4FuYkjAFkREV7uLrrmpQZ6iJJhHjlljNzD2HhvLiPJUF0vxtVctXHpNqNvSSHdKe+SK9tklKYc+EfVAR1ZqD4ooKSI05W0hUkDqv3i/KnODE4oZVCFClND02dOtkuVh3SMYY8yP7O8YixCqcSYSe0hizYGYqCtFEU7wsDr/V/8askBEE1CJq/MhShMVJ43qE3OgMbnkMJIHsQudc3HnYk4MxJ++a5bdWHLEBs7yBt0hMIJWhja2JP5Mux+2ls3JbD+Ae8+tegF0UGfEDjNnwx4cf1pIyr/xhlDluiy1+elKMFGIf74d1VxYD83D5YNYT5d0X6zpZ1RVT5BSalpb0SW73kMYPIMQ3Ysh21UJ3DRmB4MaPYRTBO1TB+YPJSRYsFfoRtAZaYoTCfpPfWV4EnynHh+xRALq2BALwbGhk0nkE2vF0jATiMk1JKAzWQvKGh2vgfwBh5tPJXiHRQzyXfcU="
+    },
+    {
+     "type": "vector",
+     "name": "단어:ai",
+     "dim": 10000,
+     "ones": 5033,
+     "head": "0010010001010100010111011011000101000000111111001010010110010101",
+     "bits_b64": "JFRdsUD8pZWg6dJfQj4TA3xMhbxJaSodQyNDm5dG3A81ohLyJWGoYBQ6JCRgEY/1gxLONqjLEhpa8rbREKGcqiTIkUXdna1iZ5awwYGU/Xgr/vlBhozwKXJurFE2N12e3wMdg9H+U4kqW3D8M4ZLtASEN6jFoP8qtNKJeVP9yJDZgSJ6jDxN/BjMSflEpta5+fUkLAU2Inr/8fvhPnz9Br1lbodEFm+xeJFDmu/vTS4k6OWA6RUPtdwfhT0OSIDVrYNWeEoOLZgpV/+LaoXtw1QhEPnmJiWwmLpbCmWgBHWebX42Vx0U0mDfl+SfOLkm54BW/Hv7xeBebjX5WQpaYWq1tzPCG5jnEliAo2M4qdDRReMne3X19qsX2HH/ZJP7xb/fa3JY9sceRUu7nlE8MMmUjXP2lFSF53RwaZEZKt4YVT9DVcJPVsPFFDxCgS/pqIBHbmjzfXA9Up/3xG0TDsKU0OWYpc3ct24W+rJycxrQ5J+tq9lBlK7G2V6m4OpoJRS3+xO+azF/rZ0kcVEl1JUzEnXdeRY38P72DmaO6zbwTRj5mBsxZX9t2Tr/d8mxKY4XnkX9zzH7wi662/1YMLKOYQydsvKSIJQ6jHZaP4VbDL6IJ8bOG0RWjrywJnO4mVZLJbpx6dXh5aL3Xx50Q0EBzdOpkF7lOk0XtcfBF8K/3Dx47suTzjsBWTRYZGB56opqoXZ9RuYU0oc8vjOef16Tz1Fcky+zmKGVk5KLnNYoIdT81cA9E+fuO77CQvw+SXcSPKnN6crywKiK2nqSCFQHR1yTskEnlcIQhJ0biSLuPFvUKDG6qKcDGyfPolMaMx7B+ylpZ5K8IiOaaSY4APAP/ZXGtH7WFNfgEEuhhWUlwoYWWc5dd55kZlU8RHJCOmaq7k99Q2C0KqPbelN6JsEIwbMrO67NStUnOzzmGZn9tHVuxp8v+3Hk75sbhrs3aJuZuNawFsXUkj7AVDzPmq0eIzPs5XHP+0XWj+1LlFna+dc3Nx2xSLw5NUj4b3HM9F4SNhViGhjN3+jnAYnAFUxYulfNT9DGWHJS16EXkWZiR24UWXWVtYgFUbLLsPDcm3K2Tv1idGq6qQLNKQMGbNxwui04mI8lexoSVQ9E1JabN2CChoaIxcFXVrOSRHRstM9YQd6Xv6MtMs1urW0KXhAWaPSIQTVG3JCxBu5LCmL0QJgruP+sv4G5s/dBK00pXG+sN5ojDlD5PyBLcomO0QZT6C7WC+l8qHBaWD9HBy/H95Q7AtapKeUW0xVOpW76mnbfIYZJw9Gsd69TILEwOOp/5jCap9qbYVwl0kgXvQnO/WT1ahBqJ+XPj6I9Bzy8q1AJmeSPTaUQ+mEMJ3zctBUwtoa+bZ+0xV0cC8/nCkVF6rn2EHrqLh9jdRutg1fBl1m2d0FTO9fh1FesGZi/P+aA8iuVzm6V9N+C5/1pvp7FLM1uvNQOz1W6DA8Vjfrw2ZnfmurVown2ucar8s6i3jHfEoM426o3HMnsE9RiVLjzhBepzaVudZINoEzYRN2FkGxN9gB5b+ozzlu52JJJFf7nvnSGoMinGTcDXEdKzUbK/ZAQKzbF9WLZXB/QCCYBBjHGSkow3JHv5g6FPFhTsDH+WgtA6sdZTMQrDkQcMfZwyq60kPAEgO+Dw3XTwLfph5I="
+    }
+   ],
+   "outputs": [
+    {
+     "type": "vector",
+     "name": "키워드:robot ⊕ 단어:ai",
+     "dim": 10000,
+     "ones": 5017,
+     "head": "0010000010001000111000100110111100010110111000010110001010001100",
+     "bits_b64": "IIjibxbhYoyBgkStm/7/ApSQ6bdnpMmOQQzVGZoHHYzPQaXpiFQjqZNwHqqSCkSfGMt/hZ4pV/f5J+lsO2EW+0Dcoq0PvU1LfZ0lEDOo7UZKe6L8GfO+drpBjVuwucZCMvowV9l++pCjCbzFRItSY8MvEJu2/VUnP4A6gEb5b6sCqenFNX1YZRRvPXYBslBMwiHnh3SOCOoLDXyKZG5mVw5SdL/yhzEqRdG2Ybq8eg5wpcXiYZTTXW5zW/SJpneDAngrXCfaltlrWOgsdCG/FglkMcuDdQ/FViuHha2l7wlDk+2xfLjxEAAAWcHHuInFIQ3hXrp37bupM8PHRE9vM7FJOPGanJNEIV5fOER/PRChakF65tPm4PuHx+Uq8M0ae8i+rP0w7NylJUAKCbTW++9KXQNEBvKlLHhLJypvnr9IBUnGYPZFS8adftUQHLCSEf3qCeP7QJ618C9vXr94/Ilr+JnXhhZUbeowugn/Z/NIv14j3yle/xbi8Gvspbz/uE2dIBm0DO+DRB2TS5eW96V2pwfHztIKys2ihiwnWZysXbx73a5BJDKKjDCAmID64eY/LjT7UmR2sXly1D69XWOgsVaHmWz52BpKVdcfaVe4oLK2W4d9ir0zyNb4PB/vyEgPp8/zQdlDYo1Mfk7cm3A3keJxPJJRjF7abKttxe1fQ6RZHciG8haKkozHnDLvNGtfkkyimUe1Bj5rvi2A+kL4FNCtddX7O30tSZPOesJw3kLzagxSrIJQbyXrNVl1f9UDfqldd54UUq7xFD5HonHchGx+q+2LnA6irbMzJ+/zeY+M1gZQTfZ6h6VETae/XsmauHIJglt+YB8AZZAbWmVDLvd/HEmho3/wxSHiAC3gxQcU81AOGI5R1fZrzBaOtiQ3PLxAUqLdt1cjp318Sb4v8H5Lhx/GRBaY7VAu92WqK6mBnaPKm6NktXsJNedK7DRFCjh76fqTDFO/k3uI+oGF4Atocwm/z+6oX9rNQ+McXJJZKFMSU7orQoEyyTb/3Kye5tm8xKNPHmiEaZTGoXAg1+7Cpj9vvfOZECA63ApiGThHkShA3yPb3kJsu7oE5CGjCUd+I2D35WIuo1HM8q9fAaaGQkRXO5JMbKpA5+fznVGaPjYuV6+Dx077MRhzie9D+l+QUoNDJJeTwgHBq1UrMzv7k3ocbV6xEHISJ9czoMOzKs+pLpCsXRWqhSd5O8clEYvAmAg08x3M9Hts7ZNWOtK7XiIrtuMwbsvVGv1ZDraGtJ/jSCqSrkVfcPR5ePzVaQtwmJn455X8/p76pAq7BLbPr4o+VWETpqNzBFG5taLtmTORHCPtS4ihTrgieUi6+YKlR3RUqd0gKcMJS9OcJpe6ub3eOZVOjwqu6T/BNlH6fgPmCp6PN/zxXy4ZBNqHUK7J3mC3yOatqiQ+iK7M0r40Q8Mcy0ysIBDMDeyeIy1wTz9QTwiuFf4WASMAHh7ATHjnDPWXLf/FeePcpGNTBuEnNC1CS9/v4KSbNG7gYcq+Jp83oIdeRFhC0ktx2QK6ZsZ2Ty4ErJPPDdA+GOdmXrIJwdxmImPCpcSDhFDm6GoBnzCfl+YbIowPUXgFmRgBzaZh3CtZ4gx1UDA3Ykj6gPo0ZsO7foliJkjKcwT2TcVU7/BlZjxKnVQCg4t++lc="
+    },
+    {
+     "type": "value",
+     "name": "최근 7일 더한 조합 수",
+     "value": 764
+    },
+    {
+     "type": "value",
+     "name": "과거 더한 조합 수",
+     "value": 4326
+    }
+   ],
+   "check": {
+    "question": "묶은 벡터 ⊕ 키워드 = 단어 벡터인가",
+    "count_answer": true,
+    "hdc_answer": true,
+    "agree": true
+   },
+   "source": {
+    "file": "hdc/ops.py",
+    "line": 16,
+    "function": "bind"
+   }
+  },
+  {
+   "index": 12,
+   "section": "키워드: 로봇",
+   "name": "과거 프로토타입에 물어보기: 최근 7일 단어가 과거에도 있었나",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "과거 점수 = 과거 정수 프로토타입을 키워드로 풀어 단어 벡터와 잰 코사인. 최근 7일에 2번 이상 나왔고 과거 점수가 잡음 수준(3 × 1/√D = 0.030) 아래면 새 조합이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "과거에 없던 단어의 점수는 0 근처에서 약 1/√D 흔들린다(근사). 과거에 c번 나온 단어의 점수는 대략 c / √(과거 단어별 횟수의 제곱합)이다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거에 한 번 나온 단어의 점수는 약 0.004로, 잡음 수준 0.030보다 작다. 과거가 쌓여 한 번 나온 단어는 잡음에 묻힌다(용량의 한계). 그래서 과거를 최근 며칠로 나눠 둔다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "최근 7일 단어",
+     "columns": [
+      "단어",
+      "최근 횟수",
+      "최근 점수",
+      "과거 횟수",
+      "과거 점수",
+      "HDC 판정",
+      "카운트 판정"
+     ],
+     "rows": [
+      [
+       "ai",
+       24,
+       0.4363,
+       98,
+       0.4375,
+       "",
+       ""
+      ],
+      [
+       "휴머노이드",
+       21,
+       0.3895,
+       92,
+       0.3989,
+       "",
+       ""
+      ],
+      [
+       "ces",
+       16,
+       0.2837,
+       38,
+       0.1648,
+       "",
+       ""
+      ],
+      [
+       "공개",
+       14,
+       0.2501,
+       51,
+       0.221,
+       "",
+       ""
+      ],
+      [
+       "기업",
+       9,
+       0.1796,
+       41,
+       0.1894,
+       "",
+       ""
+      ],
+      [
+       "피지컬 AI",
+       9,
+       0.1569,
+       66,
+       0.2873,
+       "",
+       ""
+      ],
+      [
+       "반도체",
+       8,
+       0.1561,
+       14,
+       0.0724,
+       "",
+       ""
+      ],
+      [
+       "선정",
+       7,
+       0.1372,
+       7,
+       0.0397,
+       "",
+       ""
+      ],
+      [
+       "개발",
+       7,
+       0.1211,
+       52,
+       0.2191,
+       "",
+       ""
+      ],
+      [
+       "사업",
+       7,
+       0.1265,
+       27,
+       0.1252,
+       "",
+       ""
+      ],
+      [
+       "부품",
+       7,
+       0.1228,
+       11,
+       0.0593,
+       "",
+       ""
+      ],
+      [
+       "기술",
+       6,
+       0.1009,
+       40,
+       0.1672,
+       "",
+       ""
+      ],
+      [
+       "대한민국",
+       5,
+       0.0948,
+       2,
+       0.0125,
+       "새 조합",
+       ""
+      ],
+      [
+       "추진",
+       5,
+       0.0948,
+       17,
+       0.0802,
+       "",
+       ""
+      ],
+      [
+       "산업",
+       5,
+       0.1087,
+       25,
+       0.1232,
+       "",
+       ""
+      ],
+      [
+       "현대차",
+       5,
+       0.0978,
+       8,
+       0.05,
+       "",
+       ""
+      ],
+      [
+       "미래",
+       5,
+       0.0933,
+       15,
+       0.0688,
+       "",
+       ""
+      ],
+      [
+       "관절",
+       5,
+       0.0923,
+       7,
+       0.0272,
+       "새 조합",
+       ""
+      ],
+      [
+       "협력",
+       4,
+       0.0484,
+       15,
+       0.0468,
+       "",
+       ""
+      ],
+      [
+       "확대",
+       4,
+       0.0743,
+       20,
+       0.0939,
+       "",
+       ""
+      ],
+      [
+       "자동차",
+       4,
+       0.0826,
+       3,
+       0.0226,
+       "새 조합",
+       ""
+      ],
+      [
+       "경쟁",
+       4,
+       0.0656,
+       6,
+       0.0131,
+       "새 조합",
+       ""
+      ],
+      [
+       "통합",
+       4,
+       0.0783,
+       8,
+       0.0353,
+       "",
+       ""
+      ],
+      [
+       "플랫폼",
+       4,
+       0.0649,
+       19,
+       0.0792,
+       "",
+       ""
+      ],
+      [
+       "공급",
+       3,
+       0.0598,
+       9,
+       0.0444,
+       "",
+       ""
+      ],
+      [
+       "상용",
+       3,
+       0.0481,
+       13,
+       0.0395,
+       "",
+       ""
+      ],
+      [
+       "확장",
+       3,
+       0.0669,
+       8,
+       0.0529,
+       "",
+       ""
+      ],
+      [
+       "사족보행 로봇",
+       3,
+       0.0602,
+       25,
+       0.123,
+       "",
+       ""
+      ],
+      [
+       "승인",
+       3,
+       0.0623,
+       1,
+       0.011,
+       "새 조합",
+       ""
+      ],
+      [
+       "주식",
+       3,
+       0.0676,
+       21,
+       0.0982,
+       "",
+       ""
+      ],
+      [
+       "시세",
+       3,
+       0.0588,
+       20,
+       0.0849,
+       "",
+       ""
+      ],
+      [
+       "투입",
+       3,
+       0.0429,
+       13,
+       0.0402,
+       "",
+       ""
+      ],
+      [
+       "북미",
+       3,
+       0.0581,
+       3,
+       0.0128,
+       "새 조합",
+       ""
+      ],
+      [
+       "시장",
+       3,
+       0.0566,
+       26,
+       0.1185,
+       "",
+       ""
+      ],
+      [
+       "공략",
+       3,
+       0.0587,
+       15,
+       0.0645,
+       "",
+       ""
+      ],
+      [
+       "soop",
+       3,
+       0.0528,
+       0,
+       0.0048,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "승부수",
+       3,
+       0.0507,
+       6,
+       0.0159,
+       "새 조합",
+       ""
+      ],
+      [
+       "이재용",
+       3,
+       0.0573,
+       1,
+       0.0062,
+       "새 조합",
+       ""
+      ],
+      [
+       "새해",
+       3,
+       0.0524,
+       0,
+       -0.0061,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "사장단",
+       3,
+       0.052,
+       0,
+       -0.0127,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "국내",
+       3,
+       0.045,
+       3,
+       0.0042,
+       "새 조합",
+       ""
+      ],
+      [
+       "바퀴",
+       3,
+       0.0453,
+       4,
+       0.007,
+       "새 조합",
+       ""
+      ],
+      [
+       "다리",
+       3,
+       0.0579,
+       2,
+       0.0162,
+       "새 조합",
+       ""
+      ],
+      [
+       "삼성SDS",
+       3,
+       0.053,
+       1,
+       0.0066,
+       "새 조합",
+       ""
+      ],
+      [
+       "설거지",
+       2,
+       0.0259,
+       0,
+       -0.0112,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "연속",
+       2,
+       0.0455,
+       5,
+       0.0255,
+       "새 조합",
+       ""
+      ],
+      [
+       "수상",
+       2,
+       0.0347,
+       9,
+       0.0296,
+       "새 조합",
+       ""
+      ],
+      [
+       "표준",
+       2,
+       0.0184,
+       4,
+       0.003,
+       "새 조합",
+       ""
+      ],
+      [
+       "시상식",
+       2,
+       0.0318,
+       0,
+       0.0023,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "ceo",
+       2,
+       0.0227,
+       3,
+       0.0008,
+       "새 조합",
+       ""
+      ],
+      [
+       "강화",
+       2,
+       0.0278,
+       10,
+       0.0364,
+       "",
+       ""
+      ],
+      [
+       "개최",
+       2,
+       0.036,
+       5,
+       0.0317,
+       "",
+       ""
+      ],
+      [
+       "뉴로메카",
+       2,
+       0.0336,
+       0,
+       0.0042,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "명예",
+       2,
+       0.0223,
+       0,
+       -0.0078,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "전당",
+       2,
+       0.0363,
+       0,
+       0.0036,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "증가",
+       2,
+       0.0375,
+       0,
+       0.0005,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "stories",
+       2,
+       0.0517,
+       1,
+       0.014,
+       "새 조합",
+       ""
+      ],
+      [
+       "아틀라스",
+       2,
+       0.0379,
+       1,
+       0.0117,
+       "새 조합",
+       ""
+      ],
+      [
+       "출시",
+       2,
+       0.0145,
+       12,
+       0.0378,
+       "",
+       ""
+      ],
+      [
+       "배달",
+       2,
+       0.037,
+       4,
+       0.0169,
+       "새 조합",
+       ""
+      ],
+      [
+       "오토바이",
+       2,
+       0.0417,
+       0,
+       0.0048,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "청담르엘",
+       2,
+       0.0579,
+       0,
+       0.0081,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "내재",
+       2,
+       0.033,
+       0,
+       -0.0053,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "속도",
+       2,
+       0.0435,
+       14,
+       0.0617,
+       "",
+       ""
+      ],
+      [
+       "자율주행",
+       2,
+       0.0279,
+       18,
+       0.0714,
+       "",
+       ""
+      ],
+      [
+       "현장",
+       2,
+       0.0554,
+       12,
+       0.0727,
+       "",
+       ""
+      ],
+      [
+       "시설",
+       2,
+       0.0507,
+       1,
+       0.015,
+       "새 조합",
+       ""
+      ],
+      [
+       "시연",
+       2,
+       0.0377,
+       0,
+       0.0026,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "수출",
+       2,
+       0.0292,
+       11,
+       0.0359,
+       "",
+       ""
+      ],
+      [
+       "유럽",
+       2,
+       0.0254,
+       4,
+       0.0115,
+       "새 조합",
+       ""
+      ],
+      [
+       "본격",
+       2,
+       0.0574,
+       11,
+       0.0755,
+       "",
+       ""
+      ],
+      [
+       "삼성",
+       2,
+       0.0273,
+       13,
+       0.0479,
+       "",
+       ""
+      ],
+      [
+       "동맹",
+       2,
+       0.0413,
+       0,
+       0.0099,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "수출길",
+       2,
+       0.0322,
+       1,
+       -0.0057,
+       "새 조합",
+       ""
+      ],
+      [
+       "조건",
+       2,
+       0.0526,
+       0,
+       0.0086,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "액추에이터",
+       2,
+       0.0393,
+       3,
+       0.0161,
+       "새 조합",
+       ""
+      ],
+      [
+       "고객",
+       2,
+       0.0383,
+       2,
+       0.0025,
+       "새 조합",
+       ""
+      ],
+      [
+       "공급망",
+       2,
+       0.0274,
+       2,
+       0.0023,
+       "새 조합",
+       ""
+      ],
+      [
+       "확보",
+       2,
+       0.0388,
+       2,
+       0.0103,
+       "새 조합",
+       ""
+      ],
+      [
+       "기대",
+       2,
+       0.0396,
+       6,
+       0.0389,
+       "",
+       ""
+      ],
+      [
+       "수술",
+       2,
+       0.0253,
+       7,
+       0.0255,
+       "새 조합",
+       ""
+      ],
+      [
+       "의사",
+       2,
+       0.034,
+       1,
+       0.0047,
+       "새 조합",
+       ""
+      ],
+      [
+       "별풍선",
+       2,
+       0.0356,
+       0,
+       0.0115,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "만찬",
+       2,
+       0.0363,
+       0,
+       0.0092,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "논의",
+       2,
+       0.0367,
+       0,
+       -0.0062,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "호텔",
+       2,
+       0.0158,
+       0,
+       -0.0193,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "청소",
+       2,
+       0.027,
+       0,
+       -0.009,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "시대",
+       2,
+       0.0247,
+       7,
+       0.0392,
+       "",
+       ""
+      ],
+      [
+       "다음",
+       2,
+       0.0514,
+       1,
+       0.0145,
+       "새 조합",
+       ""
+      ],
+      [
+       "제조",
+       2,
+       0.0357,
+       12,
+       0.0559,
+       "",
+       ""
+      ],
+      [
+       "누적",
+       2,
+       0.0259,
+       1,
+       -0.0078,
+       "새 조합",
+       ""
+      ],
+      [
+       "대만",
+       2,
+       0.03,
+       1,
+       0.0033,
+       "새 조합",
+       ""
+      ],
+      [
+       "실적",
+       2,
+       0.0467,
+       4,
+       0.0253,
+       "새 조합",
+       ""
+      ],
+      [
+       "엔비디아",
+       2,
+       0.0496,
+       3,
+       0.0286,
+       "새 조합",
+       ""
+      ],
+      [
+       "솔루션",
+       2,
+       0.0341,
+       4,
+       0.0101,
+       "새 조합",
+       ""
+      ],
+      [
+       "MH머트리얼즈",
+       2,
+       0.052,
+       0,
+       0.014,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "자석",
+       2,
+       0.0466,
+       0,
+       0.0021,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "특허",
+       2,
+       0.0258,
+       2,
+       0.008,
+       "새 조합",
+       ""
+      ],
+      [
+       "출원",
+       2,
+       0.0442,
+       0,
+       0.0057,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "보스턴다이내믹스",
+       2,
+       0.0201,
+       1,
+       -0.0195,
+       "새 조합",
+       ""
+      ],
+      [
+       "파트너",
+       2,
+       0.0343,
+       2,
+       0.0013,
+       "새 조합",
+       ""
+      ],
+      [
+       "진출",
+       2,
+       0.0434,
+       11,
+       0.0517,
+       "",
+       ""
+      ],
+      [
+       "서비스",
+       2,
+       0.0251,
+       5,
+       0.0044,
+       "새 조합",
+       ""
+      ],
+      [
+       "bmr",
+       2,
+       0.0512,
+       0,
+       0.0139,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "마련",
+       2,
+       0.048,
+       1,
+       0.0176,
+       "새 조합",
+       ""
+      ],
+      [
+       "기반",
+       2,
+       0.0311,
+       12,
+       0.0529,
+       "",
+       ""
+      ],
+      [
+       "보안",
+       2,
+       0.0255,
+       4,
+       0.0107,
+       "새 조합",
+       ""
+      ],
+      [
+       "드론",
+       2,
+       0.0541,
+       9,
+       0.0524,
+       "",
+       ""
+      ],
+      [
+       "성능",
+       2,
+       0.0361,
+       7,
+       0.0266,
+       "새 조합",
+       ""
+      ],
+      [
+       "두께",
+       1,
+       0.0136,
+       0,
+       -0.0044,
+       "",
+       ""
+      ],
+      [
+       "토크",
+       1,
+       0.0304,
+       0,
+       0.0159,
+       "",
+       ""
+      ],
+      [
+       "모터",
+       1,
+       0.0093,
+       0,
+       -0.0106,
+       "",
+       ""
+      ],
+      [
+       "훈련시설",
+       1,
+       0.0361,
+       0,
+       0.0147,
+       "",
+       ""
+      ],
+      [
+       "브릴스",
+       1,
+       0.0198,
+       6,
+       0.0227,
+       "",
+       ""
+      ],
+      [
+       "hkc",
+       1,
+       0.0122,
+       0,
+       -0.0049,
+       "",
+       ""
+      ],
+      [
+       "규모",
+       1,
+       0.0094,
+       10,
+       0.0304,
+       "",
+       ""
+      ],
+      [
+       "계약",
+       1,
+       0.0117,
+       3,
+       0.0187,
+       "",
+       ""
+      ],
+      [
+       "체결",
+       1,
+       0.0221,
+       7,
+       0.0399,
+       "",
+       ""
+      ],
+      [
+       "국제",
+       1,
+       0.0292,
+       1,
+       0.0324,
+       "",
+       ""
+      ],
+      [
+       "조직",
+       1,
+       0.0233,
+       2,
+       0.0142,
+       "",
+       ""
+      ],
+      [
+       "출범",
+       1,
+       0.0228,
+       2,
+       0.0144,
+       "",
+       ""
+      ],
+      [
+       "내년도",
+       1,
+       0.0168,
+       0,
+       -0.0072,
+       "",
+       ""
+      ],
+      [
+       "주요",
+       1,
+       0.0197,
+       0,
+       0.0047,
+       "",
+       ""
+      ],
+      [
+       "방향",
+       1,
+       0.0106,
+       1,
+       0.0004,
+       "",
+       ""
+      ],
+      [
+       "박일우",
+       1,
+       -0.0102,
+       0,
+       -0.0274,
+       "",
+       ""
+      ],
+      [
+       "pd",
+       1,
+       0.0206,
+       0,
+       0.0088,
+       "",
+       ""
+      ],
+      [
+       "경쟁력",
+       1,
+       0.0164,
+       6,
+       0.0278,
+       "",
+       ""
+      ],
+      [
+       "생태",
+       1,
+       0.0127,
+       5,
+       0.0131,
+       "",
+       ""
+      ],
+      [
+       "구축",
+       1,
+       0.0253,
+       13,
+       0.0637,
+       "",
+       ""
+      ],
+      [
+       "출력",
+       1,
+       0.0271,
+       0,
+       0.0079,
+       "",
+       ""
+      ],
+      [
+       "내구",
+       1,
+       0.0126,
+       0,
+       -0.0054,
+       "",
+       ""
+      ],
+      [
+       "렉시온",
+       1,
+       0.0168,
+       0,
+       0.0014,
+       "",
+       ""
+      ],
+      [
+       "목표",
+       1,
+       0.0207,
+       4,
+       0.0258,
+       "",
+       ""
+      ],
+      [
+       "엑스와이지",
+       1,
+       0.0153,
+       2,
+       0.0037,
+       "",
+       ""
+      ],
+      [
+       "판매",
+       1,
+       0.0058,
+       3,
+       0.005,
+       "",
+       ""
+      ],
+      [
+       "매출",
+       1,
+       0.0321,
+       6,
+       0.0339,
+       "",
+       ""
+      ],
+      [
+       "누리호",
+       1,
+       0.0207,
+       1,
+       0.001,
+       "",
+       ""
+      ],
+      [
+       "환호",
+       1,
+       0.019,
+       0,
+       -0.0028,
+       "",
+       ""
+      ],
+      [
+       "마라톤",
+       1,
+       0.0234,
+       1,
+       0.0017,
+       "",
+       ""
+      ],
+      [
+       "완주",
+       1,
+       0.0223,
+       1,
+       0.0111,
+       "",
+       ""
+      ],
+      [
+       "감탄",
+       1,
+       0.0304,
+       0,
+       0.017,
+       "",
+       ""
+      ],
+      [
+       "시작",
+       1,
+       0.0102,
+       3,
+       0.0075,
+       "",
+       ""
+      ],
+      [
+       "메모리",
+       1,
+       0.0281,
+       0,
+       0.0157,
+       "",
+       ""
+      ],
+      [
+       "수요",
+       1,
+       0.0194,
+       1,
+       -0.0015,
+       "",
+       ""
+      ],
+      [
+       "폭발",
+       1,
+       0.0012,
+       2,
+       -0.0052,
+       "",
+       ""
+      ],
+      [
+       "증시",
+       1,
+       0.0268,
+       4,
+       0.0218,
+       "",
+       ""
+      ],
+      [
+       "선두",
+       1,
+       0.0132,
+       2,
+       0.0019,
+       "",
+       ""
+      ],
+      [
+       "피킹",
+       1,
+       0.0276,
+       1,
+       -0.0031,
+       "",
+       ""
+      ],
+      [
+       "부가",
+       1,
+       0.0296,
+       0,
+       0.009,
+       "",
+       ""
+      ],
+      [
+       "해결책",
+       1,
+       0.0256,
+       0,
+       0.01,
+       "",
+       ""
+      ],
+      [
+       "요구",
+       1,
+       0.0292,
+       0,
+       0.0125,
+       "",
+       ""
+      ],
+      [
+       "보류",
+       1,
+       0.0333,
+       0,
+       0.0065,
+       "",
+       ""
+      ],
+      [
+       "테슬라",
+       1,
+       0.0223,
+       4,
+       0.0169,
+       "",
+       ""
+      ],
+      [
+       "공작기계사",
+       1,
+       0.0147,
+       0,
+       0.0095,
+       "",
+       ""
+      ],
+      [
+       "emag",
+       1,
+       0.0152,
+       0,
+       -0.006,
+       "",
+       ""
+      ],
+      [
+       "자산",
+       1,
+       0.0393,
+       0,
+       0.0157,
+       "",
+       ""
+      ],
+      [
+       "인수",
+       1,
+       0.0101,
+       5,
+       0.0146,
+       "",
+       ""
+      ],
+      [
+       "알에스오토메이션",
+       1,
+       0.0147,
+       1,
+       -0.0013,
+       "",
+       ""
+      ],
+      [
+       "주간",
+       1,
+       0.0215,
+       4,
+       0.0141,
+       "",
+       ""
+      ],
+      [
+       "주가",
+       1,
+       0.0152,
+       4,
+       0.0142,
+       "",
+       ""
+      ],
+      [
+       "동향",
+       1,
+       0.0253,
+       4,
+       0.0284,
+       "",
+       ""
+      ],
+      [
+       "한화투자증권",
+       1,
+       0.0073,
+       0,
+       -0.0081,
+       "",
+       ""
+      ],
+      [
+       "부각",
+       1,
+       0.0139,
+       0,
+       0.0002,
+       "",
+       ""
+      ],
+      [
+       "가스안전",
+       1,
+       0.0159,
+       0,
+       -0.0062,
+       "",
+       ""
+      ],
+      [
+       "전환",
+       1,
+       0.0187,
+       7,
+       0.0162,
+       "",
+       ""
+      ],
+      [
+       "위험",
+       1,
+       0.0157,
+       4,
+       0.0155,
+       "",
+       ""
+      ],
+      [
+       "배달기사",
+       1,
+       0.0289,
+       1,
+       0.0114,
+       "",
+       ""
+      ],
+      [
+       "왕복",
+       1,
+       0.0332,
+       0,
+       0.0092,
+       "",
+       ""
+      ],
+      [
+       "step",
+       1,
+       0.0179,
+       0,
+       0.0074,
+       "",
+       ""
+      ],
+      [
+       "back",
+       1,
+       0.0425,
+       0,
+       0.028,
+       "",
+       ""
+      ],
+      [
+       "legs",
+       1,
+       0.0178,
+       0,
+       -0.006,
+       "",
+       ""
+      ],
+      [
+       "SS이노베이션즈",
+       1,
+       0.0254,
+       0,
+       0.0012,
+       "",
+       ""
+      ],
+      [
+       "우타르",
+       1,
+       0.0286,
+       0,
+       0.013,
+       "",
+       ""
+      ],
+      [
+       "프라데시",
+       1,
+       0.0354,
+       0,
+       0.0054,
+       "",
+       ""
+      ],
+      [
+       "생산라인",
+       1,
+       0.0286,
+       3,
+       0.0081,
+       "",
+       ""
+      ],
+      [
+       "애실론",
+       1,
+       0.0115,
+       0,
+       -0.0061,
+       "",
+       ""
+      ],
+      [
+       "해군",
+       1,
+       0.0158,
+       0,
+       0.0075,
+       "",
+       ""
+      ],
+      [
+       "자금",
+       1,
+       0.011,
+       0,
+       -0.0142,
+       "",
+       ""
+      ],
+      [
+       "유치",
+       1,
+       0.0219,
+       6,
+       0.0363,
+       "",
+       ""
+      ],
+      [
+       "제이엔제이테크",
+       1,
+       0.0212,
+       0,
+       -0.0065,
+       "",
+       ""
+      ],
+      [
+       "루드다이나믹스",
+       1,
+       0.004,
+       0,
+       -0.0136,
+       "",
+       ""
+      ],
+      [
+       "약국",
+       1,
+       0.026,
+       2,
+       0.0154,
+       "",
+       ""
+      ],
+      [
+       "약매니저봇",
+       1,
+       0.0241,
+       0,
+       0.0069,
+       "",
+       ""
+      ],
+      [
+       "finding",
+       1,
+       0.0297,
+       1,
+       0.0223,
+       "",
+       ""
+      ],
+      [
+       "tiny",
+       1,
+       0.0186,
+       0,
+       0.0049,
+       "",
+       ""
+      ],
+      [
+       "lung",
+       1,
+       0.0105,
+       0,
+       -0.0075,
+       "",
+       ""
+      ],
+      [
+       "tumors",
+       1,
+       0.018,
+       0,
+       0.0148,
+       "",
+       ""
+      ],
+      [
+       "intuitive",
+       1,
+       0.0342,
+       0,
+       0.019,
+       "",
+       ""
+      ],
+      [
+       "ion",
+       1,
+       0.0054,
+       0,
+       -0.0139,
+       "",
+       ""
+      ],
+      [
+       "독일",
+       1,
+       0.0163,
+       2,
+       0.0072,
+       "",
+       ""
+      ],
+      [
+       "음파",
+       1,
+       0.0166,
+       0,
+       -0.0059,
+       "",
+       ""
+      ],
+      [
+       "검사",
+       1,
+       -0.0005,
+       2,
+       -0.0089,
+       "",
+       ""
+      ],
+      [
+       "장기",
+       1,
+       0.0147,
+       0,
+       0.0172,
+       "",
+       ""
+      ],
+      [
+       "기대감",
+       1,
+       0.0332,
+       4,
+       0.0357,
+       "",
+       ""
+      ],
+      [
+       "강경주의",
+       1,
+       0.0049,
+       0,
+       -0.001,
+       "",
+       ""
+      ],
+      [
+       "테크X",
+       1,
+       0.0058,
+       0,
+       -0.0145,
+       "",
+       ""
+      ],
+      [
+       "rb",
+       1,
+       0.0207,
+       0,
+       -0.003,
+       "",
+       ""
+      ],
+      [
+       "획득",
+       1,
+       0.0205,
+       2,
+       0.0196,
+       "",
+       ""
+      ],
+      [
+       "안보",
+       1,
+       0.032,
+       0,
+       0.0102,
+       "",
+       ""
+      ],
+      [
+       "심사",
+       1,
+       -0.002,
+       0,
+       -0.0074,
+       "",
+       ""
+      ],
+      [
+       "통과",
+       1,
+       0.0236,
+       1,
+       0.0055,
+       "",
+       ""
+      ],
+      [
+       "몸값",
+       1,
+       0.0255,
+       1,
+       0.0108,
+       "",
+       ""
+      ],
+      [
+       "퓨트로닉",
+       1,
+       0.0319,
+       1,
+       0.0187,
+       "",
+       ""
+      ],
+      [
+       "피규어",
+       1,
+       0.0176,
+       0,
+       0.0004,
+       "",
+       ""
+      ],
+      [
+       "루프",
+       1,
+       0.0237,
+       0,
+       -0.0046,
+       "",
+       ""
+      ],
+      [
+       "로모다이내믹스",
+       1,
+       0.0093,
+       0,
+       -0.0189,
+       "",
+       ""
+      ],
+      [
+       "분야",
+       1,
+       0.0223,
+       4,
+       0.0326,
+       "",
+       ""
+      ],
+      [
+       "참가기업",
+       1,
+       0.0046,
+       0,
+       -0.0163,
+       "",
+       ""
+      ],
+      [
+       "양산",
+       1,
+       0.0325,
+       5,
+       0.0305,
+       "",
+       ""
+      ],
+      [
+       "확산",
+       1,
+       0.0241,
+       4,
+       0.0257,
+       "",
+       ""
+      ],
+      [
+       "비에이치",
+       1,
+       0.0063,
+       0,
+       -0.0055,
+       "",
+       ""
+      ],
+      [
+       "삼성전자",
+       1,
+       0.0252,
+       11,
+       0.0665,
+       "",
+       ""
+      ],
+      [
+       "뇌혈전",
+       1,
+       0.0205,
+       0,
+       0.0048,
+       "",
+       ""
+      ],
+      [
+       "제거",
+       1,
+       0.0205,
+       2,
+       0.0095,
+       "",
+       ""
+      ],
+      [
+       "골든타임",
+       1,
+       0.0191,
+       0,
+       0.0001,
+       "",
+       ""
+      ],
+      [
+       "원격",
+       1,
+       0.0181,
+       1,
+       -0.0015,
+       "",
+       ""
+      ],
+      [
+       "쇼핑",
+       1,
+       0.0217,
+       0,
+       -0.0031,
+       "",
+       ""
+      ],
+      [
+       "여행",
+       1,
+       0.0213,
+       0,
+       0.0117,
+       "",
+       ""
+      ],
+      [
+       "한국인",
+       1,
+       0.02,
+       0,
+       -0.0053,
+       "",
+       ""
+      ],
+      [
+       "개인정보",
+       1,
+       0.0382,
+       0,
+       0.0261,
+       "",
+       ""
+      ],
+      [
+       "video",
+       1,
+       0.0208,
+       1,
+       -0.0007,
+       "",
+       ""
+      ],
+      [
+       "friday",
+       1,
+       0.0294,
+       1,
+       0.0165,
+       "",
+       ""
+      ],
+      [
+       "happy",
+       1,
+       0.0267,
+       0,
+       0.0072,
+       "",
+       ""
+      ],
+      [
+       "holidays",
+       1,
+       0.0205,
+       1,
+       0.0095,
+       "",
+       ""
+      ],
+      [
+       "선물",
+       1,
+       0.0238,
+       0,
+       0.0045,
+       "",
+       ""
+      ],
+      [
+       "사이",
+       1,
+       -0.0052,
+       0,
+       -0.0188,
+       "",
+       ""
+      ],
+      [
+       "성탄절",
+       1,
+       0.0159,
+       0,
+       -0.0032,
+       "",
+       ""
+      ],
+      [
+       "장흥",
+       1,
+       0.015,
+       0,
+       -0.0029,
+       "",
+       ""
+      ],
+      [
+       "남매",
+       1,
+       0.0097,
+       0,
+       -0.0055,
+       "",
+       ""
+      ],
+      [
+       "참변",
+       1,
+       0.0133,
+       0,
+       0.0003,
+       "",
+       ""
+      ],
+      [
+       "대학병원서",
+       1,
+       0.0292,
+       0,
+       0.0173,
+       "",
+       ""
+      ],
+      [
+       "연수",
+       1,
+       0.0126,
+       0,
+       -0.0077,
+       "",
+       ""
+      ],
+      [
+       "콘텐츠",
+       1,
+       0.0092,
+       1,
+       -0.0012,
+       "",
+       ""
+      ],
+      [
+       "이벤트",
+       1,
+       0.0301,
+       0,
+       0.0106,
+       "",
+       ""
+      ],
+      [
+       "러시아",
+       1,
+       0.0191,
+       0,
+       0.012,
+       "",
+       ""
+      ],
+      [
+       "보건의료",
+       1,
+       0.0265,
+       2,
+       0.0188,
+       "",
+       ""
+      ],
+      [
+       "매니저",
+       1,
+       0.0256,
+       0,
+       0.0069,
+       "",
+       ""
+      ],
+      [
+       "수퍼스",
+       1,
+       0.0264,
+       0,
+       0.0085,
+       "",
+       ""
+      ],
+      [
+       "서수길",
+       1,
+       0.0089,
+       0,
+       -0.0015,
+       "",
+       ""
+      ],
+      [
+       "방송",
+       1,
+       0.0231,
+       0,
+       0.0056,
+       "",
+       ""
+      ],
+      [
+       "혁신",
+       1,
+       0.0098,
+       8,
+       0.015,
+       "",
+       ""
+      ],
+      [
+       "김민교",
+       1,
+       0.0171,
+       0,
+       0.0014,
+       "",
+       ""
+      ],
+      [
+       "대표",
+       1,
+       0.013,
+       8,
+       0.0279,
+       "",
+       ""
+      ],
+      [
+       "시험대",
+       1,
+       0.0129,
+       0,
+       -0.0132,
+       "",
+       ""
+      ],
+      [
+       "경영",
+       1,
+       0.0212,
+       0,
+       -0.0034,
+       "",
+       ""
+      ],
+      [
+       "행보",
+       1,
+       0.019,
+       0,
+       0.0036,
+       "",
+       ""
+      ],
+      [
+       "전략",
+       1,
+       0.0038,
+       6,
+       0.0234,
+       "",
+       ""
+      ],
+      [
+       "전망",
+       1,
+       0.0249,
+       7,
+       0.0349,
+       "",
+       ""
+      ],
+      [
+       "회의",
+       1,
+       0.0184,
+       1,
+       0.0213,
+       "",
+       ""
+      ],
+      [
+       "미래전략",
+       1,
+       0.0159,
+       0,
+       -0.0049,
+       "",
+       ""
+      ],
+      [
+       "머리",
+       1,
+       0.0212,
+       0,
+       -0.0024,
+       "",
+       ""
+      ],
+      [
+       "강남",
+       1,
+       0.0221,
+       0,
+       -0.0107,
+       "",
+       ""
+      ],
+      [
+       "세탁",
+       1,
+       0.023,
+       0,
+       0.0172,
+       "",
+       ""
+      ],
+      [
+       "직원",
+       1,
+       0.0123,
+       0,
+       0.0024,
+       "",
+       ""
+      ],
+      [
+       "등장",
+       1,
+       0.012,
+       3,
+       0.0159,
+       "",
+       ""
+      ],
+      [
+       "튀김",
+       1,
+       0.0062,
+       0,
+       -0.0099,
+       "",
+       ""
+      ],
+      [
+       "요리",
+       1,
+       0.02,
+       1,
+       0.007,
+       "",
+       ""
+      ],
+      [
+       "커피",
+       1,
+       0.0151,
+       1,
+       0.0035,
+       "",
+       ""
+      ],
+      [
+       "주문",
+       1,
+       0.0208,
+       0,
+       0.0088,
+       "",
+       ""
+      ],
+      [
+       "공조",
+       1,
+       0.0242,
+       2,
+       0.0164,
+       "",
+       ""
+      ],
+      [
+       "손맛",
+       1,
+       0.0208,
+       0,
+       0.0064,
+       "",
+       ""
+      ],
+      [
+       "촉각데이터",
+       1,
+       0.0434,
+       0,
+       0.0142,
+       "",
+       ""
+      ],
+      [
+       "눈독",
+       1,
+       0.0229,
+       0,
+       0.013,
+       "",
+       ""
+      ],
+      [
+       "노하우",
+       1,
+       -0.0012,
+       0,
+       -0.0104,
+       "",
+       ""
+      ],
+      [
+       "추격",
+       1,
+       0.0161,
+       2,
+       0.0116,
+       "",
+       ""
+      ],
+      [
+       "애지봇",
+       1,
+       0.019,
+       0,
+       0.0077,
+       "",
+       ""
+      ],
+      [
+       "테마파크",
+       1,
+       0.0086,
+       1,
+       -0.0041,
+       "",
+       ""
+      ],
+      [
+       "동시",
+       1,
+       0.021,
+       1,
+       0.0085,
+       "",
+       ""
+      ],
+      [
+       "군무",
+       1,
+       0.0187,
+       0,
+       -0.0033,
+       "",
+       ""
+      ],
+      [
+       "유비테크",
+       1,
+       0.008,
+       1,
+       0.0047,
+       "",
+       ""
+      ],
+      [
+       "생산",
+       1,
+       0.0061,
+       2,
+       0.0023,
+       "",
+       ""
+      ],
+      [
+       "돌파",
+       1,
+       0.0079,
+       6,
+       0.0201,
+       "",
+       ""
+      ],
+      [
+       "연말결산",
+       1,
+       0.0085,
+       0,
+       -0.0047,
+       "",
+       ""
+      ],
+      [
+       "독자",
+       1,
+       0.0272,
+       0,
+       0.0066,
+       "",
+       ""
+      ],
+      [
+       "기사",
+       1,
+       0.0001,
+       0,
+       -0.0255,
+       "",
+       ""
+      ],
+      [
+       "기획",
+       1,
+       0.0315,
+       0,
+       0.0238,
+       "",
+       ""
+      ],
+      [
+       "모빌리티",
+       1,
+       0.0168,
+       5,
+       0.0337,
+       "",
+       ""
+      ],
+      [
+       "르네사스",
+       1,
+       0.0175,
+       0,
+       0.0033,
+       "",
+       ""
+      ],
+      [
+       "스타트업",
+       1,
+       0.0225,
+       2,
+       0.0128,
+       "",
+       ""
+      ],
+      [
+       "아톰",
+       1,
+       0.0225,
+       1,
+       0.0141,
+       "",
+       ""
+      ],
+      [
+       "화낙",
+       1,
+       0.025,
+       1,
+       0.0165,
+       "",
+       ""
+      ],
+      [
+       "정밀",
+       1,
+       0.0269,
+       3,
+       0.0199,
+       "",
+       ""
+      ],
+      [
+       "가공",
+       1,
+       0.0123,
+       3,
+       0.0098,
+       "",
+       ""
+      ],
+      [
+       "유니트리",
+       1,
+       0.0238,
+       2,
+       0.0195,
+       "",
+       ""
+      ],
+      [
+       "진화",
+       1,
+       0.0139,
+       3,
+       0.0194,
+       "",
+       ""
+      ],
+      [
+       "공장",
+       1,
+       0.0122,
+       17,
+       0.0756,
+       "",
+       ""
+      ],
+      [
+       "적용",
+       1,
+       0.0126,
+       6,
+       0.0133,
+       "",
+       ""
+      ],
+      [
+       "세레스",
+       1,
+       0.0186,
+       1,
+       0.0038,
+       "",
+       ""
+      ],
+      [
+       "소비자",
+       1,
+       0.0039,
+       0,
+       -0.0115,
+       "",
+       ""
+      ],
+      [
+       "브리오",
+       1,
+       0.0358,
+       0,
+       0.0189,
+       "",
+       ""
+      ],
+      [
+       "가와사키 중공업",
+       1,
+       0.0196,
+       1,
+       -0.0027,
+       "",
+       ""
+      ],
+      [
+       "폭스콘",
+       1,
+       0.025,
+       1,
+       -0.004,
+       "",
+       ""
+      ],
+      [
+       "합작법인",
+       1,
+       0.0086,
+       0,
+       -0.009,
+       "",
+       ""
+      ],
+      [
+       "설립",
+       1,
+       0.0055,
+       4,
+       0.0056,
+       "",
+       ""
+      ],
+      [
+       "기아",
+       1,
+       0.0011,
+       1,
+       -0.0058,
+       "",
+       ""
+      ],
+      [
+       "하이브리드",
+       1,
+       0.0287,
+       0,
+       0.0127,
+       "",
+       ""
+      ],
+      [
+       "인기",
+       1,
+       0.0007,
+       0,
+       -0.0132,
+       "",
+       ""
+      ],
+      [
+       "회복",
+       1,
+       0.0183,
+       2,
+       0.0056,
+       "",
+       ""
+      ],
+      [
+       "동력",
+       1,
+       0.0039,
+       0,
+       -0.0113,
+       "",
+       ""
+      ],
+      [
+       "인재",
+       1,
+       0.0119,
+       6,
+       0.0173,
+       "",
+       ""
+      ],
+      [
+       "특성",
+       1,
+       0.0068,
+       1,
+       0.002,
+       "",
+       ""
+      ],
+      [
+       "대학원",
+       1,
+       0.0409,
+       0,
+       0.0175,
+       "",
+       ""
+      ],
+      [
+       "중기부",
+       1,
+       0.0113,
+       2,
+       0.0027,
+       "",
+       ""
+      ],
+      [
+       "주관",
+       1,
+       0.013,
+       0,
+       0.0011,
+       "",
+       ""
+      ],
+      [
+       "강남구",
+       1,
+       0.0208,
+       1,
+       0.0144,
+       "",
+       ""
+      ],
+      [
+       "천문",
+       1,
+       0.0133,
+       0,
+       -0.003,
+       "",
+       ""
+      ],
+      [
+       "겨울방학",
+       1,
+       0.0308,
+       0,
+       0.0038,
+       "",
+       ""
+      ],
+      [
+       "특강",
+       1,
+       0.0213,
+       0,
+       -0.0064,
+       "",
+       ""
+      ],
+      [
+       "연마",
+       1,
+       0.0228,
+       1,
+       0.0129,
+       "",
+       ""
+      ],
+      [
+       "라이더",
+       1,
+       0.0022,
+       1,
+       -0.0132,
+       "",
+       ""
+      ],
+      [
+       "출입",
+       1,
+       0.025,
+       0,
+       0.0047,
+       "",
+       ""
+      ],
+      [
+       "거부",
+       1,
+       0.0244,
+       0,
+       0.0033,
+       "",
+       ""
+      ],
+      [
+       "청담르엘에",
+       1,
+       0.0076,
+       0,
+       -0.0099,
+       "",
+       ""
+      ],
+      [
+       "단체",
+       1,
+       0.0013,
+       0,
+       -0.0182,
+       "",
+       ""
+      ],
+      [
+       "차별",
+       1,
+       0.0286,
+       0,
+       0.0062,
+       "",
+       ""
+      ],
+      [
+       "중단",
+       1,
+       0.0034,
+       1,
+       -0.0009,
+       "",
+       ""
+      ],
+      [
+       "성형",
+       1,
+       0.0361,
+       0,
+       0.0016,
+       "",
+       ""
+      ],
+      [
+       "탈형장치",
+       1,
+       0.02,
+       0,
+       0.0008,
+       "",
+       ""
+      ],
+      [
+       "핵심",
+       1,
+       0.0087,
+       4,
+       0.0007,
+       "",
+       ""
+      ],
+      [
+       "입지",
+       1,
+       0.0144,
+       1,
+       0.0076,
+       "",
+       ""
+      ],
+      [
+       "시스템",
+       1,
+       0.0142,
+       3,
+       0.0157,
+       "",
+       ""
+      ],
+      [
+       "인증",
+       1,
+       0.0203,
+       4,
+       0.0187,
+       "",
+       ""
+      ],
+      [
+       "부품업",
+       1,
+       0.0105,
+       0,
+       -0.0078,
+       "",
+       ""
+      ],
+      [
+       "주목",
+       1,
+       0.0164,
+       6,
+       0.0163,
+       "",
+       ""
+      ],
+      [
+       "큐렉소",
+       1,
+       0.0087,
+       2,
+       -0.006,
+       "",
+       ""
+      ],
+      [
+       "이라크",
+       1,
+       0.0232,
+       0,
+       -0.0039,
+       "",
+       ""
+      ],
+      [
+       "아르메니아",
+       1,
+       0.0187,
+       0,
+       -0.0061,
+       "",
+       ""
+      ],
+      [
+       "수출국",
+       1,
+       0.0378,
+       0,
+       0.0209,
+       "",
+       ""
+      ],
+      [
+       "도시가스",
+       1,
+       0.0204,
+       0,
+       -0.0032,
+       "",
+       ""
+      ],
+      [
+       "안전점검",
+       1,
+       0.0233,
+       0,
+       -0.0045,
+       "",
+       ""
+      ],
+      [
+       "실증사업",
+       1,
+       0.0106,
+       0,
+       -0.0072,
+       "",
+       ""
+      ],
+      [
+       "원형",
+       1,
+       0.0202,
+       0,
+       -0.0026,
+       "",
+       ""
+      ],
+      [
+       "먼지",
+       1,
+       0.0292,
+       0,
+       0.0168,
+       "",
+       ""
+      ],
+      [
+       "kaist",
+       1,
+       0.0155,
+       1,
+       -0.0037,
+       "",
+       ""
+      ],
+      [
+       "창업기업",
+       1,
+       0.0332,
+       1,
+       0.0138,
+       "",
+       ""
+      ],
+      [
+       "최고혁신",
+       1,
+       0.0144,
+       1,
+       0.0037,
+       "",
+       ""
+      ],
+      [
+       "특화",
+       1,
+       0.0203,
+       2,
+       0.0157,
+       "",
+       ""
+      ],
+      [
+       "속도전",
+       1,
+       0.0358,
+       0,
+       0.019,
+       "",
+       ""
+      ],
+      [
+       "스팟",
+       1,
+       0.0074,
+       2,
+       0.0013,
+       "",
+       ""
+      ],
+      [
+       "자격",
+       1,
+       0.0163,
+       0,
+       0.0001,
+       "",
+       ""
+      ],
+      [
+       "갱신",
+       1,
+       0.0184,
+       1,
+       0.0058,
+       "",
+       ""
+      ],
+      [
+       "현대위아",
+       1,
+       0.0263,
+       2,
+       0.0155,
+       "",
+       ""
+      ],
+      [
+       "자율이동",
+       1,
+       0.0011,
+       0,
+       -0.0142,
+       "",
+       ""
+      ],
+      [
+       "pdf",
+       1,
+       0.0246,
+       0,
+       0.0032,
+       "",
+       ""
+      ],
+      [
+       "양팔",
+       1,
+       0.0038,
+       1,
+       -0.0006,
+       "",
+       ""
+      ],
+      [
+       "우려",
+       1,
+       0.0241,
+       0,
+       0.0109,
+       "",
+       ""
+      ],
+      [
+       "열쇠",
+       1,
+       0.0176,
+       0,
+       -0.0076,
+       "",
+       ""
+      ],
+      [
+       "sdv",
+       1,
+       0.0299,
+       0,
+       0.0066,
+       "",
+       ""
+      ],
+      [
+       "사용",
+       1,
+       -0.0099,
+       1,
+       -0.0112,
+       "",
+       ""
+      ],
+      [
+       "정부",
+       1,
+       0.0084,
+       3,
+       0.0112,
+       "",
+       ""
+      ],
+      [
+       "안전가이드",
+       1,
+       0.0286,
+       0,
+       0.0082,
+       "",
+       ""
+      ],
+      [
+       "원자로",
+       1,
+       0.0241,
+       0,
+       0.0062,
+       "",
+       ""
+      ],
+      [
+       "중견기업",
+       1,
+       0.0146,
+       0,
+       -0.0027,
+       "",
+       ""
+      ],
+      [
+       "X스퀘어",
+       1,
+       0.0289,
+       0,
+       0.0133,
+       "",
+       ""
+      ],
+      [
+       "요양원",
+       1,
+       0.0454,
+       0,
+       0.0226,
+       "",
+       ""
+      ],
+      [
+       "엑스코코봇",
+       1,
+       0.0125,
+       0,
+       -0.0132,
+       "",
+       ""
+      ],
+      [
+       "국산",
+       1,
+       0.0016,
+       2,
+       -0.0048,
+       "",
+       ""
+      ],
+      [
+       "성과",
+       1,
+       0.0081,
+       5,
+       0.0214,
+       "",
+       ""
+      ],
+      [
+       "보폭",
+       1,
+       0.027,
+       0,
+       0.0016,
+       "",
+       ""
+      ],
+      [
+       "밤비니",
+       1,
+       0.0195,
+       0,
+       0.0046,
+       "",
+       ""
+      ],
+      [
+       "키즈",
+       1,
+       0.0326,
+       0,
+       0.0133,
+       "",
+       ""
+      ],
+      [
+       "복지관",
+       1,
+       0.0392,
+       0,
+       0.0231,
+       "",
+       ""
+      ],
+      [
+       "보급",
+       1,
+       0.0116,
+       1,
+       0.0001,
+       "",
+       ""
+      ],
+      [
+       "전문",
+       1,
+       0.0169,
+       2,
+       0.002,
+       "",
+       ""
+      ],
+      [
+       "매장",
+       1,
+       0.0036,
+       1,
+       -0.0114,
+       "",
+       ""
+      ],
+      [
+       "뉴테크",
+       1,
+       0.0138,
+       1,
+       -0.0057,
+       "",
+       ""
+      ],
+      [
+       "대신",
+       1,
+       0.0147,
+       4,
+       -0.0015,
+       "",
+       ""
+      ],
+      [
+       "참전",
+       1,
+       0.0353,
+       0,
+       0.0099,
+       "",
+       ""
+      ],
+      [
+       "가전",
+       1,
+       0.0145,
+       1,
+       -0.0021,
+       "",
+       ""
+      ],
+      [
+       "popular",
+       1,
+       0.0329,
+       0,
+       0.0111,
+       "",
+       ""
+      ],
+      [
+       "실물",
+       1,
+       0.0081,
+       0,
+       -0.0074,
+       "",
+       ""
+      ],
+      [
+       "아이돌",
+       1,
+       0.0217,
+       1,
+       0.0016,
+       "",
+       ""
+      ],
+      [
+       "무대",
+       1,
+       0.0409,
+       2,
+       0.0247,
+       "",
+       ""
+      ],
+      [
+       "힘찬병원",
+       1,
+       0.0225,
+       0,
+       -0.0003,
+       "",
+       ""
+      ],
+      [
+       "로사",
+       1,
+       0.006,
+       0,
+       -0.0164,
+       "",
+       ""
+      ],
+      [
+       "무릎",
+       1,
+       -0.0129,
+       1,
+       -0.0253,
+       "",
+       ""
+      ],
+      [
+       "인공관절수술",
+       1,
+       0.0212,
+       1,
+       0.0107,
+       "",
+       ""
+      ],
+      [
+       "달성",
+       1,
+       0.0274,
+       5,
+       0.0317,
+       "",
+       ""
+      ],
+      [
+       "오케스트레",
+       1,
+       0.0258,
+       0,
+       0.0037,
+       "",
+       ""
+      ],
+      [
+       "브랜드",
+       1,
+       -0.0012,
+       1,
+       -0.0089,
+       "",
+       ""
+      ],
+      [
+       "상륙훈련",
+       1,
+       0.0202,
+       0,
+       0.003,
+       "",
+       ""
+      ],
+      [
+       "로켓",
+       1,
+       0.0147,
+       0,
+       -0.004,
+       "",
+       ""
+      ],
+      [
+       "시진핑",
+       1,
+       0.0386,
+       0,
+       0.0127,
+       "",
+       ""
+      ],
+      [
+       "침공",
+       1,
+       0.0096,
+       0,
+       -0.0096,
+       "",
+       ""
+      ],
+      [
+       "결심",
+       1,
+       0.0251,
+       0,
+       0.0092,
+       "",
+       ""
+      ],
+      [
+       "인재양성",
+       1,
+       0.0215,
+       0,
+       -0.005,
+       "",
+       ""
+      ],
+      [
+       "국가직무능력표준",
+       1,
+       0.0166,
+       0,
+       0.0048,
+       "",
+       ""
+      ],
+      [
+       "상장기업",
+       1,
+       0.0131,
+       1,
+       -0.001,
+       "",
+       ""
+      ],
+      [
+       "브랜드평판",
+       1,
+       0.0116,
+       1,
+       0.0046,
+       "",
+       ""
+      ],
+      [
+       "두산",
+       1,
+       0.0221,
+       1,
+       0.0014,
+       "",
+       ""
+      ],
+      [
+       "lig",
+       1,
+       0.0148,
+       4,
+       0.0076,
+       "",
+       ""
+      ],
+      [
+       "로보락",
+       1,
+       0.0178,
+       1,
+       0.005,
+       "",
+       ""
+      ],
+      [
+       "자신감",
+       1,
+       -0.0005,
+       0,
+       -0.0126,
+       "",
+       ""
+      ],
+      [
+       "계단",
+       1,
+       0.0154,
+       2,
+       0.0042,
+       "",
+       ""
+      ],
+      [
+       "왕좌",
+       1,
+       0.0146,
+       0,
+       -0.0047,
+       "",
+       ""
+      ],
+      [
+       "피규어AI",
+       1,
+       0.0172,
+       0,
+       -0.0104,
+       "",
+       ""
+      ],
+      [
+       "수석",
+       1,
+       0.0328,
+       0,
+       0.0122,
+       "",
+       ""
+      ],
+      [
+       "엔지니어",
+       1,
+       0.0032,
+       0,
+       -0.0028,
+       "",
+       ""
+      ],
+      [
+       "카일",
+       1,
+       0.0233,
+       0,
+       0.001,
+       "",
+       ""
+      ],
+      [
+       "에델버그",
+       1,
+       -0.0056,
+       0,
+       -0.0271,
+       "",
+       ""
+      ],
+      [
+       "아마존",
+       1,
+       0.0169,
+       4,
+       0.0159,
+       "",
+       ""
+      ],
+      [
+       "최고책임자",
+       1,
+       -0.0112,
+       0,
+       -0.0273,
+       "",
+       ""
+      ],
+      [
+       "합류",
+       1,
+       0.0074,
+       2,
+       0.0017,
+       "",
+       ""
+      ],
+      [
+       "막스 플랑크",
+       1,
+       0.0074,
+       0,
+       -0.0055,
+       "",
+       ""
+      ],
+      [
+       "지능시스템연구소",
+       1,
+       0.0152,
+       0,
+       0.0042,
+       "",
+       ""
+      ],
+      [
+       "충격",
+       1,
+       0.0248,
+       0,
+       0.012,
+       "",
+       ""
+      ],
+      [
+       "흡수",
+       1,
+       0.0325,
+       0,
+       0.0074,
+       "",
+       ""
+      ],
+      [
+       "모티브",
+       1,
+       0.0104,
+       0,
+       -0.0077,
+       "",
+       ""
+      ],
+      [
+       "도넛",
+       1,
+       0.0187,
+       0,
+       0.0004,
+       "",
+       ""
+      ],
+      [
+       "뇌파",
+       1,
+       0.0139,
+       0,
+       -0.0067,
+       "",
+       ""
+      ],
+      [
+       "한국피아이엠",
+       1,
+       0.023,
+       0,
+       0.0104,
+       "",
+       ""
+      ],
+      [
+       "mim",
+       1,
+       0.0164,
+       0,
+       -0.0013,
+       "",
+       ""
+      ],
+      [
+       "이스라엘군",
+       1,
+       0.0133,
+       0,
+       -0.0061,
+       "",
+       ""
+      ],
+      [
+       "전담",
+       1,
+       0.0228,
+       0,
+       -0.0124,
+       "",
+       ""
+      ],
+      [
+       "사령부",
+       1,
+       0.032,
+       0,
+       0.0128,
+       "",
+       ""
+      ],
+      [
+       "창설",
+       1,
+       -0.0036,
+       0,
+       -0.0141,
+       "",
+       ""
+      ],
+      [
+       "산업단지",
+       1,
+       0.0352,
+       0,
+       0.0066,
+       "",
+       ""
+      ],
+      [
+       "광역형",
+       1,
+       0.0203,
+       0,
+       0.0015,
+       "",
+       ""
+      ],
+      [
+       "산학연협의체",
+       1,
+       -0.0005,
+       0,
+       -0.0144,
+       "",
+       ""
+      ],
+      [
+       "공모사업",
+       1,
+       0.0291,
+       0,
+       0.0134,
+       "",
+       ""
+      ],
+      [
+       "주관기관",
+       1,
+       0.016,
+       0,
+       0.0071,
+       "",
+       ""
+      ],
+      [
+       "취급",
+       1,
+       0.0121,
+       0,
+       -0.0186,
+       "",
+       ""
+      ],
+      [
+       "배터리",
+       1,
+       0.014,
+       8,
+       0.0281,
+       "",
+       ""
+      ],
+      [
+       "장비",
+       1,
+       0.0343,
+       0,
+       0.0085,
+       "",
+       ""
+      ],
+      [
+       "엠플러스",
+       1,
+       0.0253,
+       0,
+       0.0011,
+       "",
+       ""
+      ],
+      [
+       "제어",
+       1,
+       0.0142,
+       8,
+       0.0425,
+       "",
+       ""
+      ],
+      [
+       "영화",
+       1,
+       0.0277,
+       1,
+       0.0151,
+       "",
+       ""
+      ],
+      [
+       "모래벌레",
+       1,
+       0.0158,
+       0,
+       -0.0118,
+       "",
+       ""
+      ],
+      [
+       "땅속",
+       1,
+       0.0045,
+       0,
+       -0.0009,
+       "",
+       ""
+      ],
+      [
+       "해저",
+       1,
+       0.0177,
+       0,
+       -0.0046,
+       "",
+       ""
+      ],
+      [
+       "탐사",
+       1,
+       0.0147,
+       4,
+       0.0256,
+       "",
+       ""
+      ],
+      [
+       "섬유산업",
+       1,
+       -0.003,
+       0,
+       -0.0199,
+       "",
+       ""
+      ],
+      [
+       "통합운영",
+       1,
+       0.0172,
+       0,
+       -0.0023,
+       "",
+       ""
+      ],
+      [
+       "lg",
+       1,
+       0.0173,
+       6,
+       0.0265,
+       "",
+       ""
+      ],
+      [
+       "cns",
+       1,
+       0.0211,
+       0,
+       -0.0002,
+       "",
+       ""
+      ],
+      [
+       "rx",
+       1,
+       0.0276,
+       1,
+       -0.004,
+       "",
+       ""
+      ],
+      [
+       "조지연",
+       1,
+       0.0106,
+       0,
+       -0.0046,
+       "",
+       ""
+      ],
+      [
+       "부품기업",
+       1,
+       0.0187,
+       0,
+       0.0075,
+       "",
+       ""
+      ],
+      [
+       "지원법",
+       1,
+       0.0367,
+       0,
+       0.0143,
+       "",
+       ""
+      ],
+      [
+       "발의",
+       1,
+       0.0302,
+       0,
+       0.0106,
+       "",
+       ""
+      ],
+      [
+       "냉전",
+       1,
+       0.0504,
+       0,
+       0.034,
+       "",
+       ""
+      ],
+      [
+       "최대",
+       1,
+       0.0381,
+       8,
+       0.0467,
+       "",
+       ""
+      ],
+      [
+       "비중",
+       1,
+       0.0156,
+       0,
+       -0.0051,
+       "",
+       ""
+      ],
+      [
+       "스킬",
+       1,
+       0.0077,
+       2,
+       -0.0002,
+       "",
+       ""
+      ],
+      [
+       "대전",
+       1,
+       0.0303,
+       3,
+       0.0228,
+       "",
+       ""
+      ],
+      [
+       "실제",
+       1,
+       0.0169,
+       0,
+       -0.0054,
+       "",
+       ""
+      ],
+      [
+       "현장서",
+       1,
+       0.0191,
+       1,
+       0.0077,
+       "",
+       ""
+      ],
+      [
+       "국가",
+       1,
+       0.0148,
+       1,
+       0.0045,
+       "",
+       ""
+      ],
+      [
+       "발표",
+       1,
+       0.0203,
+       5,
+       0.017,
+       "",
+       ""
+      ],
+      [
+       "평가",
+       1,
+       0.029,
+       1,
+       0.0138,
+       "",
+       ""
+      ],
+      [
+       "통일",
+       1,
+       0.021,
+       0,
+       0.0039,
+       "",
+       ""
+      ],
+      [
+       "지원사업",
+       1,
+       0.0239,
+       1,
+       0.0231,
+       "",
+       ""
+      ],
+      [
+       "최종성과보고회",
+       1,
+       0.0282,
+       0,
+       0.001,
+       "",
+       ""
+      ],
+      [
+       "중국",
+       1,
+       0.015,
+       15,
+       0.0595,
+       "",
+       ""
+      ],
+      [
+       "통제",
+       1,
+       0.0128,
+       6,
+       0.0283,
+       "",
+       ""
+      ],
+      [
+       "시행",
+       1,
+       0.01,
+       2,
+       -0.0014,
+       "",
+       ""
+      ],
+      [
+       "유망주",
+       1,
+       0.0078,
+       0,
+       -0.0095,
+       "",
+       ""
+      ],
+      [
+       "투자",
+       1,
+       0.0208,
+       15,
+       0.0622,
+       "",
+       ""
+      ],
+      [
+       "대가",
+       1,
+       0.0133,
+       0,
+       0.0027,
+       "",
+       ""
+      ],
+      [
+       "증권",
+       1,
+       0.0172,
+       1,
+       -0.0008,
+       "",
+       ""
+      ],
+      [
+       "이어",
+       1,
+       0.0085,
+       2,
+       -0.0006,
+       "",
+       ""
+      ],
+      [
+       "현대모비스",
+       1,
+       0.0058,
+       11,
+       0.0331,
+       "",
+       ""
+      ],
+      [
+       "배선",
+       1,
+       0.0377,
+       0,
+       0.018,
+       "",
+       ""
+      ],
+      [
+       "사업재편",
+       1,
+       0.026,
+       0,
+       -0.0043,
+       "",
+       ""
+      ],
+      [
+       "이카리스크",
+       1,
+       0.0245,
+       0,
+       0.003,
+       "",
+       ""
+      ],
+      [
+       "랩스",
+       1,
+       0.0079,
+       0,
+       -0.0064,
+       "",
+       ""
+      ],
+      [
+       "전력",
+       1,
+       0.0334,
+       4,
+       0.031,
+       "",
+       ""
+      ],
+      [
+       "애니웨어",
+       1,
+       0.0343,
+       0,
+       0.021,
+       "",
+       ""
+      ],
+      [
+       "새들크리크",
+       1,
+       0.0258,
+       0,
+       0.0022,
+       "",
+       ""
+      ],
+      [
+       "모데나",
+       1,
+       0.0206,
+       0,
+       -0.0001,
+       "",
+       ""
+      ],
+      [
+       "픽스모",
+       1,
+       0.0176,
+       0,
+       0.0028,
+       "",
+       ""
+      ],
+      [
+       "배치",
+       1,
+       -0.0012,
+       2,
+       -0.0077,
+       "",
+       ""
+      ],
+      [
+       "혁신기술",
+       1,
+       0.0145,
+       0,
+       0.0015,
+       "",
+       ""
+      ],
+      [
+       "우수기업",
+       1,
+       0.0313,
+       0,
+       0.0015,
+       "",
+       ""
+      ],
+      [
+       "인천광역시장",
+       1,
+       0.0225,
+       0,
+       0.0066,
+       "",
+       ""
+      ],
+      [
+       "표창",
+       1,
+       0.0094,
+       5,
+       0.0134,
+       "",
+       ""
+      ],
+      [
+       "협업",
+       1,
+       0.0124,
+       1,
+       -0.0063,
+       "",
+       ""
+      ],
+      [
+       "에이전트",
+       1,
+       0.0152,
+       1,
+       0.0071,
+       "",
+       ""
+      ],
+      [
+       "샌딩",
+       1,
+       0.0219,
+       0,
+       -0.0035,
+       "",
+       ""
+      ],
+      [
+       "연말특집",
+       1,
+       0.0155,
+       0,
+       -0.0013,
+       "",
+       ""
+      ],
+      [
+       "부품사",
+       1,
+       0.0233,
+       0,
+       0.0178,
+       "",
+       ""
+      ],
+      [
+       "얼굴",
+       1,
+       0.031,
+       3,
+       0.0196,
+       "",
+       ""
+      ],
+      [
+       "디스플레이",
+       1,
+       0.0068,
+       3,
+       0.0051,
+       "",
+       ""
+      ],
+      [
+       "업체",
+       1,
+       0.0116,
+       1,
+       -0.0047,
+       "",
+       ""
+      ],
+      [
+       "수주전",
+       1,
+       0.0296,
+       1,
+       0.0058,
+       "",
+       ""
+      ],
+      [
+       "법안",
+       1,
+       0.0187,
+       0,
+       0.0027,
+       "",
+       ""
+      ],
+      [
+       "발효",
+       1,
+       0.0171,
+       0,
+       0.002,
+       "",
+       ""
+      ],
+      [
+       "반격",
+       1,
+       0.0184,
+       0,
+       -0.0018,
+       "",
+       ""
+      ],
+      [
+       "카드",
+       1,
+       0.0194,
+       0,
+       0.0063,
+       "",
+       ""
+      ],
+      [
+       "희토",
+       1,
+       0.0137,
+       0,
+       -0.0023,
+       "",
+       ""
+      ],
+      [
+       "법률",
+       1,
+       0.0113,
+       0,
+       -0.005,
+       "",
+       ""
+      ],
+      [
+       "xpeng",
+       1,
+       0.0233,
+       1,
+       -0.0008,
+       "",
+       ""
+      ],
+      [
+       "profitable",
+       1,
+       0.0105,
+       0,
+       -0.0077,
+       "",
+       ""
+      ],
+      [
+       "cars",
+       1,
+       -0.002,
+       0,
+       -0.0069,
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "잡음 수준(판정선)",
+     "value": 0.03
+    },
+    {
+     "type": "value",
+     "name": "과거에 한 번 나온 단어의 점수(약)",
+     "value": 0.0044
+    }
+   ],
+   "check": {
+    "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
+    "count_answer": 494,
+    "hdc_answer": 453,
+    "agree": false
+   },
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 42,
+    "function": "ask"
+   }
+  },
+  {
+   "index": 13,
+   "section": "키워드: 로봇",
+   "name": "최근 7일 문맥과 과거 문맥 전체 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "최근 7일 정수 프로토타입과 과거 정수 프로토타입의 코사인. 낮으면 키워드 옆 단어들이 통째로 바뀌었다는 뜻이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "둘 다 같은 키워드로 묶였으므로, 이 코사인은 최근과 과거의 단어 묶음(BoW) 코사인을 근사한다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "HDC 코사인",
+     "value": 0.7894
+    },
+    {
+     "type": "value",
+     "name": "단어 횟수(BoW) 코사인",
+     "value": 0.7861
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 53,
+    "function": "cosine"
+   }
+  },
+  {
+   "index": 14,
+   "section": "키워드: 휴머노이드",
+   "name": "키워드가 든 제목과 같이 나온 명사",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드는 제목 원문에서 표기 사전으로 찾고, 명사는 kiwipiepy로 뽑는다. 띄어쓰기 없이 붙은 조각은 합치고, 그 키워드의 표기 부분만 뺀다. 같은 제목 안에서 같은 명사는 한 번만 센다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 37
+    },
+    {
+     "type": "value",
+     "name": "과거 제목",
+     "value": 153
+    },
+    {
+     "type": "table",
+     "name": "최근 7일 제목과 명사",
+     "columns": [
+      "매체",
+      "제목",
+      "명사"
+     ],
+     "rows": [
+      [
+       "로봇신문",
+       "中 휴머노이드 로봇 표준 '국제화' 추진 조직 출범",
+       [
+        "로봇",
+        "표준",
+        "국제",
+        "추진",
+        "조직",
+        "출범"
+       ]
+      ],
+      [
+       "로봇신문",
+       "티엑스알로보틱스, 고출력·고내구성 로봇핸드 '티-렉시온' 개발…2028년 상용화 목표로 휴머노이드 로봇 사업 확장",
+       [
+        "로봇",
+        "출력",
+        "내구",
+        "렉시온",
+        "개발",
+        "상용",
+        "목표",
+        "사업",
+        "확장"
+       ]
+      ],
+      [
+       "서울경제",
+       "삼성, 美 휴머노이드 수출길 뚫었다…레인보우로보 ‘안보 심사’ 면제",
+       [
+        "삼성",
+        "수출길",
+        "레인보우로보",
+        "안보",
+        "심사",
+        "면제"
+       ]
+      ],
+      [
+       "IEEE Spectrum",
+       "Humanoid Robots Take a Step Back From Legs",
+       [
+        "로봇",
+        "step",
+        "back",
+        "legs"
+       ]
+      ],
+      [
+       "로봇신문",
+       "제이엔제이테크·루드다이나믹스, 약국용 휴머노이드 로봇 ‘약매니저봇’ 현장 시연",
+       [
+        "로봇",
+        "제이엔제이테크",
+        "루드다이나믹스",
+        "약국",
+        "약매니저봇",
+        "현장",
+        "시연"
+       ]
+      ],
+      [
+       "지디넷코리아",
+       "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다",
+       [
+        "중국",
+        "자동차",
+        "부품",
+        "공장",
+        "취직"
+       ]
+      ],
+      [
+       "서울경제",
+       "레인보우로보틱스, 美 안보 심사 조건부 통과…휴머노이드 수출길 열려",
+       [
+        "로봇",
+        "안보",
+        "심사",
+        "조건",
+        "통과",
+        "수출길"
+       ]
+      ],
+      [
+       "서울경제",
+       "약장 재고 확인하고 의약품 주문까지… 약국에 휴머노이드 뜬 사연 [로보 인사이트]",
+       [
+        "약장",
+        "재고",
+        "확인",
+        "의약품",
+        "주문",
+        "약국",
+        "사연"
+       ]
+      ],
+      [
+       "매일경제",
+       "[단독] 'K팝 특훈' 삼성 휴머노이드, 내달 CES서 댄스 신고식",
+       [
+        "K팝",
+        "특훈",
+        "삼성",
+        "내달",
+        "ces",
+        "댄스",
+        "신고식"
+       ]
+      ],
+      [
+       "로봇신문",
+       "'CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에서 양산·부품 공급망 경쟁으로 확산",
+       [
+        "로봇",
+        "ces",
+        "분야",
+        "참가기업",
+        "증가",
+        "기술",
+        "경쟁",
+        "양산",
+        "부품",
+        "공급망",
+        "확산"
+       ]
+      ],
+      [
+       "로봇신문",
+       "비에이치, 2027년 로봇 사업 본격화…삼성전자·북미 휴머노이드 고객 확보 기대",
+       [
+        "로봇",
+        "비에이치",
+        "사업",
+        "본격",
+        "삼성전자",
+        "북미",
+        "고객",
+        "확보",
+        "기대"
+       ]
+      ],
+      [
+       "지디넷코리아",
+       "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+       [
+        "삼성",
+        "lg",
+        "현대",
+        "ces",
+        "격돌"
+       ]
+      ],
+      [
+       "로봇신문",
+       "서울대, 29일 故 박재흥 교수 기념 휴머노이드 심포지엄 개최",
+       [
+        "서울대",
+        "박재흥",
+        "교수",
+        "기념",
+        "심포지엄",
+        "개최"
+       ]
+      ],
+      [
+       "로봇신문",
+       "中 유비테크, 산업용 휴머노이드 로봇 누적 생산 5000대 돌파",
+       [
+        "로봇",
+        "유비테크",
+        "산업",
+        "누적",
+        "생산",
+        "돌파"
+       ]
+      ],
+      [
+       "로봇신문",
+       "휴머노이드, 바퀴 달고 상용화 속도 낸다…2027년 바퀴형 확산 전망",
+       [
+        "바퀴",
+        "상용",
+        "속도",
+        "확산",
+        "전망"
+       ]
+      ],
+      [
+       "로봇신문",
+       "日 르네사스, 로봇 스타트업 '아톰'과 휴머노이드용 반도체 개발 나선다",
+       [
+        "로봇",
+        "르네사스",
+        "스타트업",
+        "아톰",
+        "반도체",
+        "개발"
+       ]
+      ],
+      [
+       "로봇신문",
+       "加 악시보, 새해 초부터 단일 플랫폼 휴머노이드 5개 모델 출시",
+       [
+        "악시보",
+        "새해",
+        "단일",
+        "플랫폼",
+        "모델",
+        "출시"
+       ]
+      ],
+      [
+       "한국경제",
+       "\"로보티즈, 테슬라 휴머노이드 양산 수혜…기업가치 10조 이상\"-하나",
+       [
+        "로보티즈",
+        "테슬라",
+        "양산",
+        "수혜",
+        "기업가치"
+       ]
+      ],
+      [
+       "로봇신문",
+       "日 가와사키중공업 CEO \"휴머노이드 제조업 혁신, 기대만큼 쉽지 않다\"",
+       [
+        "가와사키 중공업",
+        "ceo",
+        "제조업",
+        "혁신",
+        "기대"
+       ]
+      ],
+      [
+       "로봇신문",
+       "\"CES 2027, 국내 로봇 부품업계의 휴머노이드 공급망 경쟁 주목\"",
+       [
+        "로봇",
+        "ces",
+        "국내",
+        "부품업",
+        "공급망",
+        "경쟁",
+        "주목"
+       ]
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/text.py",
+    "line": 67,
+    "function": "nouns"
+   }
+  },
+  {
+   "index": 15,
+   "section": "키워드: 휴머노이드",
+   "name": "키워드 ⊕ 단어로 묶어 더하기",
+   "op": "묶기",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "같이 나온 명사마다 '키워드 ⊕ 단어'를 최근 7일 또는 과거 정수 프로토타입에 더한다. 둘은 따로 둔다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "같은 키워드로 묶었으므로, 정수 프로토타입을 키워드로 다시 풀면 단어 벡터들의 합이 남는다. 0을 -1, 1을 +1로 볼 때 두 벡터의 XOR은 칸끼리 곱에 -1을 곱한 것이라, 풀 때 -1을 곱해 맞춘다."
+    }
+   ],
+   "inputs": [
+    {
+     "type": "vector",
+     "name": "키워드:humanoid",
+     "dim": 10000,
+     "ones": 5008,
+     "head": "1110110000110110111111100010001010100010010100111011110111011100",
+     "bits_b64": "7Db+IqJTvdyPWnKN8rV5zn8keHOzMftRy++vjEPFBUpRHQP2iLlhT+0R8S9N+3ZVlIYZ79YmtrIUJr39uI2nfvQBLMfLnzIEB+7dix5zF0yJs5cL/IooErEDgcqjtvqC8tJPgWQQnE7g861VCQiAsqg5b6cKqvgbACXo3QaGSWMTVBe9+tqL+MSbs534JWYtcKJLkxRrQ6iFtsRo1uj2ZRld3kTV45XEypo9m21VG8oPDfx76/CMosuIBtrb0HuSCJ/p1MbfjTBs40IRh7yMAzxeA9xx91FrES29nqJ2CepS7YeWgJCchhxbATvBDUQ/kQB8XOqCuYGLi+ZHTJ1NzsXbWc/N7hRWzMfR8hiYN0RH4gdyxwzR5abLFTnXT1zy8N42dgB2nBbU0lw9lEWLRuu1vLWKe73pBN2XVhlO1TOHhZ8Lm9XM2LWBd7a7N+SXFiTMCfrQmm9f/kxRpCw1Stv6m9Bq6Vy5GxTDMv/JqrKuLkXacaKQVgcj+a1EN0/quZS6XkggMnTWCuMxBL/XkKQ/RroEDGTGT58jA4pH61Az0YafHQ8ilAY9GBAQj2FuorFj2LpMPu4n8I/v+sX57P3UwPdZG3eonNErH7Ewc6Henaa8rELyI3Cyh57v7AvUOOcPQ9uHzvR/NNo7YnplLPiGlEO3ZHbqcQM8qjb3RnG02tcaXPRS79+FwWZ8xdBt1n8JFvhsuEtdJxQGOqdzH9WmctNz1Pq2VNEMLhuN2f7O9N59sZSqT9DfM3gCxLYOvyROfCxSRH5SyP5domG5XdBqmc1CA5acsGSxHx52lh7qC2KWgV2+yrVz/SljD8qJm2Okq2YIQfjJUgOivjbwfvBRn148dYAEE8xfKO5zHrQ9zkYzy/5kicO6ccYIRHpEDeN5MeQKA8SB6fDY3W3Ura0yTMdjqAHj5G/67nJJWtJwQ2z1uEyuc14lIOR1EtzOBxuBlQNmpgrcAtx7Mf0SpvkYIGI9Z3A8sRgCAYkT1mMoPHqsDePmhJqSFf3CoQI4UC7B0ey9KQ7f0jUy4hjpktAnXLl2Tg69ditDBl9WBYRcrUtQecJdHD/O2AE37TyTxbo9psCqOXdmSLkW1x9ld8QWZECAi9oQ0tZHYdSyEhwr5zPspS6rodMccPPhqFx3Y8qH1gIF1X8RRH5VXzv0EaG4GrbDRZo9goSMLNRoN5WvUhvWATENY9EuV8WNDxPs5xKay/nrGzr/Pq4uPyNAaB7BF+ZO7MfdSDGDEuYDNljMPaHRBoUpYkRaQl3kvQb+G4v2B27avXZmQLs5RWOE9fGlvybTpr0FxFiiYLqCdAuAxnzRMByJf9b39s4hDbUbv6un+hgvwfC7awN2oRCdFzPH2gYyn7UWBP0mFVZSWmy94A0RGDDHnuWRJj7305e0kN61eJUNf9eihPQpsSwZ1q56S73v2x+yu6GmkJTYcU/clrk6yKc8lHTpWgPhJuoSQVC0PS3px1GiHZmodgqxJtK3fKsiH0cKUbA6o0HFUrMNwDGTPrs0rThqni1Wp8Pppc8+1KWtBjrsep9jrXLa0oTnE5+2Edzp6jXgae6633UmFFkXgvJBfSYPpE+lJRSU+/UKZQlgMeYhTZYN5458KzjeB0fg709WQ4UuaIEuBvSaSUcMc20pCUq8HwBM5sib7Ns="
+    },
+    {
+     "type": "vector",
+     "name": "단어:로봇",
+     "dim": 10000,
+     "ones": 5055,
+     "head": "1100001011011101110100011110100001111101010101110001010010110011",
+     "bits_b64": "wt3R6H1XFLMrBMMAzQjuUphsUCnavKCGYMVn/ydD9F0gSiS+4Kq29XaodL3uFwO4iq+iUeanmD3gGc/gijT/teRuwed2BgbeBsoPH5bwk1sI+rbGJw4hzoEzI3TZeWkGEHr1rHY4Ja81DlAXYiyQO821nonE5VrZ4oVVxGA9RrgEP6Kx9n0eidjDUWyJbL+PgqGJ2F5gcP06jD7bcVH70ct+8Eht+uzFDq4ejBsAb+e33ZqWbRZsrNv/qz6GHuTm/0BMwLDBulxNMMEVfiX+z0SqR7DvSy5Z2/jNdLxrPeramer6nWmBHhDws5djDqErpNgo2F1f7L1zO1nGwLwEjfzwflCHE9XPitANXwo7z4e3cPyaDzIqTeNHz+S2tAMHYUQLVlWNi0kk9tw+m9DpWt+sptvZE95+2lqw5bGDZcmu6nBuvmX1qKr2Yi77byYW9h8bi7v7VWM2EeeO9Mo1UtfQ+NYBnH0Hdsc6H+a2RbsIWOy/OMZd8YhgdrCoO+D4bt3GoduAk5qr4lurF02VXee2RmMM0h30edQNtglLpfYEmYnSqjTOuXXkiF0fTHA7yXEOhWcOKBbDnJGGvB6kHsyHgIClEp2Smc53DH9WN4yqOEr2y+q7bP+n8XQQx2FEoI0L6riBUds+b/ZrNZvfGEglc8PFOJ0nG/MmtCl3njWC6VPEU/2Kcv1jdXj7RUjFgszjBpENY2BcMtpZa5WIPjhNHf/jgN5k4hXKrnNdOa7/Nqx0dsJenDc1y4lsEif+xoczsvINTTcX3ksVvq8MfrJ+fcQ7ITETpVjksvI/4B34SzFzcQRvN3iZNnUXxPBH5BqiHMt8dw94R9ZcXufAFiGQDotDxRUScyn7MwOMTa+81FqwnQq7G/pD2KvqM5upG/zospZFAuLQa3Pj01U/8mvtHjFrMKLCu6Y/YRvyhtqOzp2jSSgf/VK4B7dcKJw15S0SO/i5iWFszfzc0pr2Qz7B1KWlf4s5x9qjCqCk1fQgLOqVxO/tl9qjdArzssb6dpWiUw41uBtj/DLUA4KllqWw1BQaqCoQtmA+R31laxGAgJgs3rvQMbbW04d4AEIpgb1pAGZVL5ADvrjsixhdCfJTnuEkH0JXcsUpr8Ykpu1sHBhiWFrpEGht336w/lgZ5fr03vHFDE4Qj6VvoVpMLopX7b9vbNksM9xYioXt2zL6kPlAcu/gglIyNQqHsDbdm76eftDWhgRg2ZaYiGs3Y9hUn2VzDCTuCJp+swWgqZgMl7OrUallDKfMO207Y5DTWaU+VK6wd6nFfQYp4hAjpGsx3GrR31n189bv2+Ur9YAhoJUE0vAMlegV+jpKX4yKf3/Ovp/JyCjXd5B4/iQFMvDjSRaUzIJPXQuuijpq/lpYcgYtYHQBFNZOlI99e8dUGgah9uNjd2bXVOG8x7pXTVYC++jWb3zyquGDxNLI/1Lx6Ee3HFwXe8SeSa99Ew3FE8B18EAOQIXE35zAX0KwE3cbdClyU8cWbRkVJJbk1h8H2XDT6bd0m0tuIAnupBNwrHAG1rHR7BR8MVbEFwP66D6qbJmWhARSUJiRolDI8xM+JixJOAvBKhGCxkKfL5iyyE0eAtHoVWSSzNac3w73SKhV8RerR/Jm69ZjxVklYrdXj1fsds07l3ETiqTuj3nTUsg="
+    }
+   ],
+   "outputs": [
+    {
+     "type": "vector",
+     "name": "키워드:humanoid ⊕ 단어:로봇",
+     "dim": 10000,
+     "ones": 4893,
+     "head": "0010111011101011001011111100101011011111000001001010100101101111",
+     "bits_b64": "Lusvyt8EqW+kXrGNP72XnOdIKFppjVvXqyrIc2SG8RdxVydIaBPXupu5hZKj7HXtHim7vjCBLo/0P3IdMrlYyxBv7SC9mTTaASTSlIiDhBeBSSHN24QJ3DAwor56z5OE4qi6LRIoueHV/f1CayQQiWWM8S7OT6LC4qC9GWa7D9sXa7UMDKeVcRxY4vFxSdmi8gPCS0oLM1W/Ovqzp7kNtNIjLgy4GXkBxDQjF3ZVdC240GbthubgDhB3reRdzp9099+lFHYeN2wh04ME+ZlyzHj0RGyevH8yytVw6h4dNACIdG1sHfkdmAyrsqyiA+UUNdhUhLfdVTz4sL+BjCFJQzkrJ59K/cGZRhfcrRKj+MPwkvvoyD77qEWM2t1h+1/1kZo9IFX7F1/wJIADD5ViHDQZGm5TaGOX3ocns6jNsPopb+9lJbA5cB93FZhAWMKB4DvXgkErzwxp76vfUOYAGAwqYwZrdSG+bdP5LRl/7wmmdqllSWTNp49Djx3sDK8S10l8/5Ogoe596LiaE/JCzUOJANkI3nkyNksutYMMTqY3SA9NtzvsLXPZkE0PwxFVa8BtXd1CFvjkbB5pRttd8jFTQHf8Ceo6BR9cE85mRC10pexKZ6hJT48Vdur/K2qQmGoEqWMGny9BWyxQV+G6NLCj54ByXOvNavAaHh+A2EQ2M4TeDwnYnSLmtB6HgJioVLPqEGlh2ysBFc5fUTL7Ie3rbyyQVCTStsTGgGjQ4FAxwnIJx1b00+fq+PFu1pHweaN9zt5fCUlFFrVIHM61I2IU5Al5IqePFTxVrexJdgMSQFPl8FnR/c3qy1x0yzrOf3kGt610NvexFdX+4NEwaNHBkdV/sJUWYOWkG+3/UxuBGhyDVvTfkjn5qW3id+HtFh+Rg3JPASZRgoM7DjjrX8bfUvYImKMhX8nFj2m73Aj+jfFW8WSxjgydJ1MpOkD74jaTrvvfL2uwzyCn42fk5cfZ9MeYGPsFdsKhCym3A5cIEJA5yQwLE0AxYfcxE8TCJrtjguKIkRW8Lgfm4ZpMBHWXiK1s5iStwEt9QSIzbpXcLdN8p3mNLYkYC4ZP7X66RAdUpqb/Fudl9gH6XAc4fjZF+qGklJhHoBNuzhKWtPFH+yuO/XRCsbtxr41RVgRuhjBzCPPA2TEBy9s6/mG4Pyvv9wmsKUMRsVjUplGF7KdVwuKWc97t4YMcYs8KvyUxfKwEtSk9nT6f5zi2t0h3C8aViIM94OMzQKv9oeOjn8DAqhJ6VyxMbuOWeTDf3pYtQi7IU8Bqyt+jPb0Qp3OnUZqUY0wCeeTwN45Nu1+pgYuhZunV4uyF6j7iDPRrUjmRwNRpRIfmCdhsHJMOXzSYJcMkkxCmUzdZWfaIn2w4pDblkgs8eETGijPfsrGKqFDgitgUjnZuCLF10BWVdpZOm/h4sFU5tGNAEUAlVEYQjh0tfv6N1Psr77B3E6ycNefXUpDBzW3nh9RmwgVoKUgBNaWsCIJQTIAcPKkvh9chhKwKGUFA1wxANnMEviS4A9CZCb84AhR86i6QS8mnunEgOrpNfwYgldi7uq1xy75yLGYYMnVeuvmAVzeNYg06CowmM7gUZ9iIZIKzgUCROICLY5CL9lBLqL0wqFNNrdgLZEPNxhDgBaASnjuvlaSiabFIvhM="
+    },
+    {
+     "type": "value",
+     "name": "최근 7일 더한 조합 수",
+     "value": 241
+    },
+    {
+     "type": "value",
+     "name": "과거 더한 조합 수",
+     "value": 900
+    }
+   ],
+   "check": {
+    "question": "묶은 벡터 ⊕ 키워드 = 단어 벡터인가",
+    "count_answer": true,
+    "hdc_answer": true,
+    "agree": true
+   },
+   "source": {
+    "file": "hdc/ops.py",
+    "line": 16,
+    "function": "bind"
+   }
+  },
+  {
+   "index": 16,
+   "section": "키워드: 휴머노이드",
+   "name": "과거 프로토타입에 물어보기: 최근 7일 단어가 과거에도 있었나",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "과거 점수 = 과거 정수 프로토타입을 키워드로 풀어 단어 벡터와 잰 코사인. 최근 7일에 2번 이상 나왔고 과거 점수가 잡음 수준(3 × 1/√D = 0.030) 아래면 새 조합이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "과거에 없던 단어의 점수는 0 근처에서 약 1/√D 흔들린다(근사). 과거에 c번 나온 단어의 점수는 대략 c / √(과거 단어별 횟수의 제곱합)이다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거에 한 번 나온 단어의 점수는 약 0.009로, 잡음 수준 0.030보다 작다. 과거가 쌓여 한 번 나온 단어는 잡음에 묻힌다(용량의 한계). 그래서 과거를 최근 며칠로 나눠 둔다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "최근 7일 단어",
+     "columns": [
+      "단어",
+      "최근 횟수",
+      "최근 점수",
+      "과거 횟수",
+      "과거 점수",
+      "HDC 판정",
+      "카운트 판정"
+     ],
+     "rows": [
+      [
+       "로봇",
+       21,
+       0.7221,
+       92,
+       0.8564,
+       "",
+       ""
+      ],
+      [
+       "ces",
+       8,
+       0.2793,
+       23,
+       0.216,
+       "",
+       ""
+      ],
+      [
+       "부품",
+       5,
+       0.1572,
+       4,
+       0.0384,
+       "",
+       ""
+      ],
+      [
+       "추진",
+       4,
+       0.1243,
+       6,
+       0.0432,
+       "",
+       ""
+      ],
+      [
+       "상용",
+       4,
+       0.1437,
+       6,
+       0.0533,
+       "",
+       ""
+      ],
+      [
+       "개발",
+       3,
+       0.1174,
+       11,
+       0.1177,
+       "",
+       ""
+      ],
+      [
+       "삼성",
+       3,
+       0.0916,
+       12,
+       0.1088,
+       "",
+       ""
+      ],
+      [
+       "기술",
+       3,
+       0.1145,
+       9,
+       0.0926,
+       "",
+       ""
+      ],
+      [
+       "산업",
+       3,
+       0.1118,
+       5,
+       0.0573,
+       "",
+       ""
+      ],
+      [
+       "ai",
+       3,
+       0.1004,
+       9,
+       0.0767,
+       "",
+       ""
+      ],
+      [
+       "공개",
+       3,
+       0.0944,
+       24,
+       0.2163,
+       "",
+       ""
+      ],
+      [
+       "사업",
+       2,
+       0.0651,
+       5,
+       0.0453,
+       "",
+       ""
+      ],
+      [
+       "확장",
+       2,
+       0.0853,
+       1,
+       0.0272,
+       "새 조합",
+       ""
+      ],
+      [
+       "수출길",
+       2,
+       0.0583,
+       0,
+       -0.0218,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "안보",
+       2,
+       0.0842,
+       0,
+       0.0086,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "심사",
+       2,
+       0.0541,
+       0,
+       -0.0045,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "약국",
+       2,
+       0.0744,
+       0,
+       0.0056,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "시연",
+       2,
+       0.0587,
+       2,
+       0.0117,
+       "새 조합",
+       ""
+      ],
+      [
+       "경쟁",
+       2,
+       0.0497,
+       5,
+       0.0285,
+       "새 조합",
+       ""
+      ],
+      [
+       "양산",
+       2,
+       0.0704,
+       3,
+       0.0283,
+       "새 조합",
+       ""
+      ],
+      [
+       "공급망",
+       2,
+       0.0584,
+       2,
+       0.0079,
+       "새 조합",
+       ""
+      ],
+      [
+       "확산",
+       2,
+       0.0597,
+       0,
+       -0.0036,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "북미",
+       2,
+       0.0778,
+       1,
+       0.0235,
+       "새 조합",
+       ""
+      ],
+      [
+       "확보",
+       2,
+       0.0562,
+       0,
+       -0.0182,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "기대",
+       2,
+       0.0715,
+       1,
+       0.0092,
+       "새 조합",
+       ""
+      ],
+      [
+       "바퀴",
+       2,
+       0.0806,
+       1,
+       0.0133,
+       "새 조합",
+       ""
+      ],
+      [
+       "반도체",
+       2,
+       0.0841,
+       0,
+       0.0108,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "ceo",
+       2,
+       0.0872,
+       1,
+       0.0331,
+       "",
+       ""
+      ],
+      [
+       "현장서",
+       2,
+       0.0656,
+       0,
+       -0.0075,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "정부",
+       2,
+       0.0593,
+       1,
+       0.0094,
+       "새 조합",
+       ""
+      ],
+      [
+       "피지컬 AI",
+       2,
+       0.0578,
+       7,
+       0.0591,
+       "",
+       ""
+      ],
+      [
+       "기업",
+       2,
+       0.0642,
+       1,
+       0.0136,
+       "새 조합",
+       ""
+      ],
+      [
+       "뉴로메카",
+       2,
+       0.0638,
+       1,
+       -0.009,
+       "새 조합",
+       ""
+      ],
+      [
+       "관절",
+       2,
+       0.0685,
+       2,
+       0.0177,
+       "새 조합",
+       ""
+      ],
+      [
+       "표준",
+       1,
+       0.028,
+       1,
+       0.0116,
+       "",
+       ""
+      ],
+      [
+       "국제",
+       1,
+       0.0373,
+       0,
+       0.0108,
+       "",
+       ""
+      ],
+      [
+       "조직",
+       1,
+       0.0368,
+       0,
+       0.003,
+       "",
+       ""
+      ],
+      [
+       "출범",
+       1,
+       0.024,
+       0,
+       -0.0017,
+       "",
+       ""
+      ],
+      [
+       "출력",
+       1,
+       0.0407,
+       0,
+       0.0027,
+       "",
+       ""
+      ],
+      [
+       "내구",
+       1,
+       0.0232,
+       0,
+       -0.0083,
+       "",
+       ""
+      ],
+      [
+       "렉시온",
+       1,
+       0.0268,
+       0,
+       -0.0001,
+       "",
+       ""
+      ],
+      [
+       "목표",
+       1,
+       0.0402,
+       0,
+       0.0038,
+       "",
+       ""
+      ],
+      [
+       "레인보우로보",
+       1,
+       0.0393,
+       0,
+       -0.0051,
+       "",
+       ""
+      ],
+      [
+       "면제",
+       1,
+       0.0448,
+       0,
+       0.0069,
+       "",
+       ""
+      ],
+      [
+       "step",
+       1,
+       0.0315,
+       0,
+       -0.0054,
+       "",
+       ""
+      ],
+      [
+       "back",
+       1,
+       0.0578,
+       0,
+       0.0268,
+       "",
+       ""
+      ],
+      [
+       "legs",
+       1,
+       0.045,
+       0,
+       0.0106,
+       "",
+       ""
+      ],
+      [
+       "제이엔제이테크",
+       1,
+       0.0321,
+       0,
+       -0.0142,
+       "",
+       ""
+      ],
+      [
+       "루드다이나믹스",
+       1,
+       0.0359,
+       0,
+       0.0035,
+       "",
+       ""
+      ],
+      [
+       "약매니저봇",
+       1,
+       0.0458,
+       0,
+       0.0052,
+       "",
+       ""
+      ],
+      [
+       "현장",
+       1,
+       0.0358,
+       1,
+       0.0071,
+       "",
+       ""
+      ],
+      [
+       "중국",
+       1,
+       0.0339,
+       6,
+       0.0496,
+       "",
+       ""
+      ],
+      [
+       "자동차",
+       1,
+       0.0277,
+       1,
+       0.0055,
+       "",
+       ""
+      ],
+      [
+       "공장",
+       1,
+       0.0417,
+       5,
+       0.0542,
+       "",
+       ""
+      ],
+      [
+       "취직",
+       1,
+       0.0359,
+       0,
+       0.0061,
+       "",
+       ""
+      ],
+      [
+       "조건",
+       1,
+       0.0392,
+       0,
+       0.0009,
+       "",
+       ""
+      ],
+      [
+       "통과",
+       1,
+       0.0328,
+       0,
+       -0.0015,
+       "",
+       ""
+      ],
+      [
+       "약장",
+       1,
+       0.0443,
+       0,
+       0.0028,
+       "",
+       ""
+      ],
+      [
+       "재고",
+       1,
+       0.036,
+       0,
+       -0.001,
+       "",
+       ""
+      ],
+      [
+       "확인",
+       1,
+       0.0254,
+       0,
+       -0.0056,
+       "",
+       ""
+      ],
+      [
+       "의약품",
+       1,
+       0.0479,
+       0,
+       0.0147,
+       "",
+       ""
+      ],
+      [
+       "주문",
+       1,
+       0.0394,
+       0,
+       0.003,
+       "",
+       ""
+      ],
+      [
+       "사연",
+       1,
+       0.0315,
+       0,
+       -0.0086,
+       "",
+       ""
+      ],
+      [
+       "K팝",
+       1,
+       0.0288,
+       0,
+       0.0014,
+       "",
+       ""
+      ],
+      [
+       "특훈",
+       1,
+       0.0378,
+       0,
+       -0.0051,
+       "",
+       ""
+      ],
+      [
+       "내달",
+       1,
+       0.0407,
+       0,
+       0.0016,
+       "",
+       ""
+      ],
+      [
+       "댄스",
+       1,
+       0.0368,
+       0,
+       0.0083,
+       "",
+       ""
+      ],
+      [
+       "신고식",
+       1,
+       0.0447,
+       0,
+       0.016,
+       "",
+       ""
+      ],
+      [
+       "분야",
+       1,
+       0.0308,
+       0,
+       0.0071,
+       "",
+       ""
+      ],
+      [
+       "참가기업",
+       1,
+       0.0137,
+       0,
+       -0.0096,
+       "",
+       ""
+      ],
+      [
+       "증가",
+       1,
+       0.0282,
+       0,
+       -0.0043,
+       "",
+       ""
+      ],
+      [
+       "비에이치",
+       1,
+       0.038,
+       0,
+       0.002,
+       "",
+       ""
+      ],
+      [
+       "본격",
+       1,
+       0.0425,
+       4,
+       0.0443,
+       "",
+       ""
+      ],
+      [
+       "삼성전자",
+       1,
+       0.0349,
+       8,
+       0.0755,
+       "",
+       ""
+      ],
+      [
+       "고객",
+       1,
+       0.0382,
+       1,
+       0.0238,
+       "",
+       ""
+      ],
+      [
+       "lg",
+       1,
+       0.0272,
+       4,
+       0.0238,
+       "",
+       ""
+      ],
+      [
+       "현대",
+       1,
+       0.0278,
+       0,
+       0.0016,
+       "",
+       ""
+      ],
+      [
+       "격돌",
+       1,
+       0.0304,
+       0,
+       -0.006,
+       "",
+       ""
+      ],
+      [
+       "서울대",
+       1,
+       0.0334,
+       2,
+       0.0163,
+       "",
+       ""
+      ],
+      [
+       "박재흥",
+       1,
+       0.0128,
+       0,
+       -0.0126,
+       "",
+       ""
+      ],
+      [
+       "교수",
+       1,
+       0.0217,
+       0,
+       -0.0093,
+       "",
+       ""
+      ],
+      [
+       "기념",
+       1,
+       0.0278,
+       0,
+       -0.0142,
+       "",
+       ""
+      ],
+      [
+       "심포지엄",
+       1,
+       0.0205,
+       0,
+       -0.0245,
+       "",
+       ""
+      ],
+      [
+       "개최",
+       1,
+       0.0261,
+       0,
+       0.0001,
+       "",
+       ""
+      ],
+      [
+       "유비테크",
+       1,
+       0.0251,
+       2,
+       0.014,
+       "",
+       ""
+      ],
+      [
+       "누적",
+       1,
+       0.0219,
+       1,
+       -0.0035,
+       "",
+       ""
+      ],
+      [
+       "생산",
+       1,
+       0.0256,
+       0,
+       -0.0041,
+       "",
+       ""
+      ],
+      [
+       "돌파",
+       1,
+       0.039,
+       2,
+       0.0203,
+       "",
+       ""
+      ],
+      [
+       "속도",
+       1,
+       0.0226,
+       4,
+       0.021,
+       "",
+       ""
+      ],
+      [
+       "전망",
+       1,
+       0.0334,
+       2,
+       0.0102,
+       "",
+       ""
+      ],
+      [
+       "르네사스",
+       1,
+       0.0542,
+       0,
+       0.0171,
+       "",
+       ""
+      ],
+      [
+       "스타트업",
+       1,
+       0.0376,
+       1,
+       0.0184,
+       "",
+       ""
+      ],
+      [
+       "아톰",
+       1,
+       0.0456,
+       1,
+       0.0205,
+       "",
+       ""
+      ],
+      [
+       "악시보",
+       1,
+       0.0436,
+       0,
+       0.0033,
+       "",
+       ""
+      ],
+      [
+       "새해",
+       1,
+       0.0323,
+       0,
+       -0.0023,
+       "",
+       ""
+      ],
+      [
+       "단일",
+       1,
+       0.0346,
+       0,
+       0.0079,
+       "",
+       ""
+      ],
+      [
+       "플랫폼",
+       1,
+       0.0153,
+       5,
+       0.0344,
+       "",
+       ""
+      ],
+      [
+       "모델",
+       1,
+       0.0416,
+       0,
+       0.004,
+       "",
+       ""
+      ],
+      [
+       "출시",
+       1,
+       0.0115,
+       3,
+       0.0018,
+       "",
+       ""
+      ],
+      [
+       "로보티즈",
+       1,
+       0.035,
+       0,
+       0.0028,
+       "",
+       ""
+      ],
+      [
+       "테슬라",
+       1,
+       0.0473,
+       2,
+       0.0248,
+       "",
+       ""
+      ],
+      [
+       "수혜",
+       1,
+       0.0468,
+       0,
+       0.0108,
+       "",
+       ""
+      ],
+      [
+       "기업가치",
+       1,
+       0.0371,
+       0,
+       0.0027,
+       "",
+       ""
+      ],
+      [
+       "가와사키 중공업",
+       1,
+       0.0478,
+       0,
+       0.0143,
+       "",
+       ""
+      ],
+      [
+       "제조업",
+       1,
+       0.041,
+       1,
+       0.003,
+       "",
+       ""
+      ],
+      [
+       "혁신",
+       1,
+       0.0442,
+       0,
+       0.013,
+       "",
+       ""
+      ],
+      [
+       "국내",
+       1,
+       0.0309,
+       0,
+       0.0033,
+       "",
+       ""
+      ],
+      [
+       "부품업",
+       1,
+       0.0372,
+       0,
+       0.0023,
+       "",
+       ""
+      ],
+      [
+       "주목",
+       1,
+       0.0372,
+       2,
+       0.0131,
+       "",
+       ""
+      ],
+      [
+       "즈핑팡",
+       1,
+       0.0173,
+       0,
+       -0.0143,
+       "",
+       ""
+      ],
+      [
+       "제조",
+       1,
+       0.0249,
+       2,
+       0.0146,
+       "",
+       ""
+      ],
+      [
+       "리테일",
+       1,
+       0.0384,
+       0,
+       -0.0016,
+       "",
+       ""
+      ],
+      [
+       "사용",
+       1,
+       0.0196,
+       1,
+       -0.0009,
+       "",
+       ""
+      ],
+      [
+       "안전가이드",
+       1,
+       0.0355,
+       0,
+       -0.0006,
+       "",
+       ""
+      ],
+      [
+       "마련",
+       1,
+       0.0516,
+       0,
+       0.0144,
+       "",
+       ""
+      ],
+      [
+       "울타리",
+       1,
+       0.0331,
+       0,
+       0.0038,
+       "",
+       ""
+      ],
+      [
+       "협업",
+       1,
+       0.0214,
+       0,
+       -0.011,
+       "",
+       ""
+      ],
+      [
+       "안전기준",
+       1,
+       0.0444,
+       0,
+       0.0058,
+       "",
+       ""
+      ],
+      [
+       "제시",
+       1,
+       0.0406,
+       1,
+       0.0167,
+       "",
+       ""
+      ],
+      [
+       "국산",
+       1,
+       0.0263,
+       1,
+       -0.0076,
+       "",
+       ""
+      ],
+      [
+       "기반",
+       1,
+       0.0128,
+       1,
+       -0.0096,
+       "",
+       ""
+      ],
+      [
+       "성과",
+       1,
+       0.0259,
+       0,
+       -0.0085,
+       "",
+       ""
+      ],
+      [
+       "뉴테크",
+       1,
+       0.0284,
+       0,
+       -0.0071,
+       "",
+       ""
+      ],
+      [
+       "다리",
+       1,
+       0.0314,
+       0,
+       -0.0057,
+       "",
+       ""
+      ],
+      [
+       "대신",
+       1,
+       0.0361,
+       1,
+       0.0058,
+       "",
+       ""
+      ],
+      [
+       "승부수",
+       1,
+       0.0291,
+       4,
+       0.0233,
+       "",
+       ""
+      ],
+      [
+       "미중",
+       1,
+       0.0181,
+       0,
+       -0.0195,
+       "",
+       ""
+      ],
+      [
+       "싸움",
+       1,
+       0.046,
+       0,
+       0.0041,
+       "",
+       ""
+      ],
+      [
+       "한국",
+       1,
+       0.0359,
+       1,
+       0.0249,
+       "",
+       ""
+      ],
+      [
+       "기회",
+       1,
+       0.0395,
+       1,
+       0.0226,
+       "",
+       ""
+      ],
+      [
+       "승부",
+       1,
+       0.0308,
+       0,
+       -0.0082,
+       "",
+       ""
+      ],
+      [
+       "김창영",
+       1,
+       0.0233,
+       1,
+       0.0027,
+       "",
+       ""
+      ],
+      [
+       "실리콘밸리",
+       1,
+       0.0408,
+       1,
+       0.0107,
+       "",
+       ""
+      ],
+      [
+       "실물",
+       1,
+       0.035,
+       0,
+       0.0009,
+       "",
+       ""
+      ],
+      [
+       "아이돌",
+       1,
+       0.0307,
+       0,
+       -0.0087,
+       "",
+       ""
+      ],
+      [
+       "무대",
+       1,
+       0.0447,
+       1,
+       0.017,
+       "",
+       ""
+      ],
+      [
+       "산업현장",
+       1,
+       0.0227,
+       0,
+       -0.0019,
+       "",
+       ""
+      ],
+      [
+       "안전",
+       1,
+       0.0486,
+       0,
+       0.0101,
+       "",
+       ""
+      ],
+      [
+       "관건",
+       1,
+       0.0505,
+       0,
+       0.0141,
+       "",
+       ""
+      ],
+      [
+       "양팔",
+       1,
+       0.0429,
+       0,
+       0.007,
+       "",
+       ""
+      ],
+      [
+       "에이르",
+       1,
+       0.0266,
+       1,
+       0.0102,
+       "",
+       ""
+      ],
+      [
+       "모티브",
+       1,
+       0.0357,
+       0,
+       0.0048,
+       "",
+       ""
+      ],
+      [
+       "도넛",
+       1,
+       0.0334,
+       0,
+       0.0021,
+       "",
+       ""
+      ],
+      [
+       "뇌파",
+       1,
+       0.0123,
+       0,
+       -0.0183,
+       "",
+       ""
+      ],
+      [
+       "한국피아이엠",
+       1,
+       0.0449,
+       0,
+       0.0099,
+       "",
+       ""
+      ],
+      [
+       "공급",
+       1,
+       0.0399,
+       4,
+       0.0421,
+       "",
+       ""
+      ],
+      [
+       "mim",
+       1,
+       0.0237,
+       0,
+       -0.0079,
+       "",
+       ""
+      ],
+      [
+       "시장",
+       1,
+       0.0398,
+       4,
+       0.0446,
+       "",
+       ""
+      ],
+      [
+       "공략",
+       1,
+       0.0331,
+       0,
+       -0.0029,
+       "",
+       ""
+      ],
+      [
+       "취급",
+       1,
+       0.0428,
+       0,
+       0.0093,
+       "",
+       ""
+      ],
+      [
+       "섬유산업",
+       1,
+       0.0398,
+       0,
+       -0.0023,
+       "",
+       ""
+      ],
+      [
+       "투입",
+       1,
+       0.0255,
+       7,
+       0.0557,
+       "",
+       ""
+      ],
+      [
+       "세계",
+       1,
+       0.04,
+       1,
+       0.0053,
+       "",
+       ""
+      ],
+      [
+       "출하량",
+       1,
+       0.0487,
+       1,
+       0.0244,
+       "",
+       ""
+      ],
+      [
+       "차지",
+       1,
+       0.0338,
+       0,
+       -0.0058,
+       "",
+       ""
+      ],
+      [
+       "비결",
+       1,
+       0.0361,
+       0,
+       0.0026,
+       "",
+       ""
+      ],
+      [
+       "경쟁력",
+       1,
+       0.0179,
+       1,
+       -0.013,
+       "",
+       ""
+      ],
+      [
+       "스킬",
+       1,
+       0.0304,
+       2,
+       0.0248,
+       "",
+       ""
+      ],
+      [
+       "대전",
+       1,
+       0.0498,
+       2,
+       0.0352,
+       "",
+       ""
+      ],
+      [
+       "실제",
+       1,
+       0.0395,
+       0,
+       0.0046,
+       "",
+       ""
+      ],
+      [
+       "성능",
+       1,
+       0.04,
+       3,
+       0.0293,
+       "",
+       ""
+      ],
+      [
+       "부품사",
+       1,
+       0.0359,
+       0,
+       0.0012,
+       "",
+       ""
+      ],
+      [
+       "얼굴",
+       1,
+       0.0354,
+       3,
+       0.0223,
+       "",
+       ""
+      ],
+      [
+       "디스플레이",
+       1,
+       0.0343,
+       1,
+       0.0055,
+       "",
+       ""
+      ],
+      [
+       "업체",
+       1,
+       0.0333,
+       0,
+       -0.0083,
+       "",
+       ""
+      ],
+      [
+       "수주전",
+       1,
+       0.037,
+       0,
+       -0.0051,
+       "",
+       ""
+      ],
+      [
+       "xpeng",
+       1,
+       0.0298,
+       1,
+       -0.004,
+       "",
+       ""
+      ],
+      [
+       "profitable",
+       1,
+       0.0242,
+       0,
+       -0.0048,
+       "",
+       ""
+      ],
+      [
+       "cars",
+       1,
+       0.0207,
+       0,
+       -0.015,
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "잡음 수준(판정선)",
+     "value": 0.03
+    },
+    {
+     "type": "value",
+     "name": "과거에 한 번 나온 단어의 점수(약)",
+     "value": 0.0093
+    }
+   ],
+   "check": {
+    "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
+    "count_answer": 169,
+    "hdc_answer": 157,
+    "agree": false
+   },
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 42,
+    "function": "ask"
+   }
+  },
+  {
+   "index": 17,
+   "section": "키워드: 휴머노이드",
+   "name": "최근 7일 문맥과 과거 문맥 전체 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "최근 7일 정수 프로토타입과 과거 정수 프로토타입의 코사인. 낮으면 키워드 옆 단어들이 통째로 바뀌었다는 뜻이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "둘 다 같은 키워드로 묶였으므로, 이 코사인은 최근과 과거의 단어 묶음(BoW) 코사인을 근사한다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "HDC 코사인",
+     "value": 0.824
+    },
+    {
+     "type": "value",
+     "name": "단어 횟수(BoW) 코사인",
+     "value": 0.8236
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 53,
+    "function": "cosine"
+   }
+  },
+  {
+   "index": 18,
+   "section": "키워드: 사족보행 로봇",
+   "name": "키워드가 든 제목과 같이 나온 명사",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드는 제목 원문에서 표기 사전으로 찾고, 명사는 kiwipiepy로 뽑는다. 띄어쓰기 없이 붙은 조각은 합치고, 그 키워드의 표기 부분만 뺀다. 같은 제목 안에서 같은 명사는 한 번만 센다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 3
+    },
+    {
+     "type": "value",
+     "name": "과거 제목",
+     "value": 26
+    },
+    {
+     "type": "table",
+     "name": "최근 7일 제목과 명사",
+     "columns": [
+      "매체",
+      "제목",
+      "명사"
+     ],
+     "rows": [
+      [
+       "조선비즈",
+       "누리호에 환호하고, 로봇개 마라톤 완주에 감탄",
+       [
+        "로봇",
+        "누리호",
+        "환호",
+        "마라톤",
+        "완주",
+        "감탄"
+       ]
+      ],
+      [
+       "뉴시스",
+       "상륙훈련서 로켓 쏜 中 로봇개…시진핑, 대만 침공 결심 더 쉬워질까",
+       [
+        "로봇",
+        "상륙훈련",
+        "로켓",
+        "시진핑",
+        "대만",
+        "침공",
+        "결심"
+       ]
+      ],
+      [
+       "로봇신문",
+       "중국, 4족 보행 로봇·바퀴-다리형 로봇 수출 통제 29일부터 시행",
+       [
+        "로봇",
+        "중국",
+        "바퀴",
+        "다리",
+        "수출",
+        "통제",
+        "시행"
+       ]
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/text.py",
+    "line": 67,
+    "function": "nouns"
+   }
+  },
+  {
+   "index": 19,
+   "section": "키워드: 사족보행 로봇",
+   "name": "키워드 ⊕ 단어로 묶어 더하기",
+   "op": "묶기",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "같이 나온 명사마다 '키워드 ⊕ 단어'를 최근 7일 또는 과거 정수 프로토타입에 더한다. 둘은 따로 둔다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "같은 키워드로 묶었으므로, 정수 프로토타입을 키워드로 다시 풀면 단어 벡터들의 합이 남는다. 0을 -1, 1을 +1로 볼 때 두 벡터의 XOR은 칸끼리 곱에 -1을 곱한 것이라, 풀 때 -1을 곱해 맞춘다."
+    }
+   ],
+   "inputs": [
+    {
+     "type": "vector",
+     "name": "키워드:quadruped",
+     "dim": 10000,
+     "ones": 4978,
+     "head": "0110011010001001001101000100110011010111110101111010010001010111",
+     "bits_b64": "Zok0TNfXpFex0eaRtvv/0kaN3yV8U3v1xAlzFTuNv8DrFKvRxuVLRxMkFbk7rPSqzeljVL/aASHXeHXIbl7TDjEW5Nucrwz1zNYujPGa03l5A6wIQZQ6LzcHp3Ug4G+XxiEAmeNrBPdu1nC+E7QMQOxerXjVG2iH8HyqabPituJiAYuxUQfd+BxXE72PK3Pq2mSLL49AqKBUW/TOcGegWtqs40HbzyBff1IasUvCaSrfVa+1AL/Fnj3ocjENEYvtjKbKX1a8XCsVhEpTogtTOoDqq/4fDENkh8t9NLtmSOQ/KO800yepuBihM/yZpYVsgS/gJeKMDVsk/qaOpjZ6if4LFOgpodDrO4MxLaINW4YWSEXJboZng6VktSty2LkCnBQr1nuLPB6vXl1oZI3fMRHgqtfC1AwNwHNt9djf4t9mBey2pYYR+5XA28ZLuqJF/Yv3/EOI/AhTBKUF3FS95AV3iBIyqzPOKhwqmZAhoOITkysv8F4IbVIOdZnMr2l8++MJX9/+3hkb4g+uajloalpZOcKOWO2LSoyDo5zGM50Q+JFAzHVd0u/gq62/P/wZMYk9eMJW5q6R31X9Z19BaZGBOGn9pCWdZvZCIthq4X1Sr0eNpVdUJZqUB+LzqKi1ee9HPVwJfWeXO3q8BZDiyJ/wdqOcb4FWBEHvnsl9nWjm4YYV3x4XEcnTnkURU+gpAh/pLr+G11mpvSN0D5nSSKCkJlBjSXtw3aGsaeO7kX6WAU2mejvCNMaBUEiy9L1AAP6QB92F55CMAds+aIB8I772aHoAAUwyHTPp213+NkMfo03fJNCznEsArvcYhJuZ26WQYWHT1szbV1jEnFq95TKmJQsR2XfiNGvRDP4gsMolUESXHWwqHHlJm3WR5FLwpYse8ZdTJov1497GO6X70+TA8xx7YkOzM3CfG+ZQ3XfvkqnoR5pCp5NsHAUZyJEOP8Rqa5ojN6kM7C8DXUBhansOq7vNXezn5IDBVR9BEEWS1SUKudS6Rs41ZJVxcS5N5LKtYErnCojAv7KciHuX/mQL5kphwV3wLahyBI3tRdrDylWGrkonbxj7kjfKodopkbLzahQMrRxdvf5pwQ+MzQ4QBSH/uwR0hJEGoKZhDSP6MC/nGP5RXo3mXATHzY12TF6EyXZR/CpmoMUURSow0oH4qtnfbHCtqiKXl1bpp1oOjLQXl8tB5XiuuNkIekQhWcUhJ27wiuuksQTQMG6q4+xpTSaVpaYctrpNJrSQUNYJtwuRZ9+ng3J+CHPbkWnqJYJi/irwZW92NIYFg/liyK4z98QCJFsP5V5W+QxHeXAWVojvdDNpgkm7fAUr6/Fpbxic3bELIBUhz+RYhDJBmciHiuNZgHzySleZ8C+Z9bCcuaJl29K12CRF5CkQwSZWWV8pE0qAm1cLEBd4U7/SdGN53Dc5cE9l03RaiG+hn4QZJdi485ZtXs797cmOLW6kbLKhB5VNi2O49W+3UL6ewafudzthsHgTx2xBj6bLZxw8T5QFwWGon8iGnD6rSVF5G6jLdinG2vHjW61DWflVwtlLfzB9oup+hBJYB1eDwj3eQZbOPTo502YvnH5LR5FyN4gjQjabcQmaOsP6KFInfXnyOZUgN4RzVgVl+SJOjH40sEFtORHjxYthsNI0icYa/MY="
+    },
+    {
+     "type": "vector",
+     "name": "단어:로봇",
+     "dim": 10000,
+     "ones": 5055,
+     "head": "1100001011011101110100011110100001111101010101110001010010110011",
+     "bits_b64": "wt3R6H1XFLMrBMMAzQjuUphsUCnavKCGYMVn/ydD9F0gSiS+4Kq29XaodL3uFwO4iq+iUeanmD3gGc/gijT/teRuwed2BgbeBsoPH5bwk1sI+rbGJw4hzoEzI3TZeWkGEHr1rHY4Ja81DlAXYiyQO821nonE5VrZ4oVVxGA9RrgEP6Kx9n0eidjDUWyJbL+PgqGJ2F5gcP06jD7bcVH70ct+8Eht+uzFDq4ejBsAb+e33ZqWbRZsrNv/qz6GHuTm/0BMwLDBulxNMMEVfiX+z0SqR7DvSy5Z2/jNdLxrPeramer6nWmBHhDws5djDqErpNgo2F1f7L1zO1nGwLwEjfzwflCHE9XPitANXwo7z4e3cPyaDzIqTeNHz+S2tAMHYUQLVlWNi0kk9tw+m9DpWt+sptvZE95+2lqw5bGDZcmu6nBuvmX1qKr2Yi77byYW9h8bi7v7VWM2EeeO9Mo1UtfQ+NYBnH0Hdsc6H+a2RbsIWOy/OMZd8YhgdrCoO+D4bt3GoduAk5qr4lurF02VXee2RmMM0h30edQNtglLpfYEmYnSqjTOuXXkiF0fTHA7yXEOhWcOKBbDnJGGvB6kHsyHgIClEp2Smc53DH9WN4yqOEr2y+q7bP+n8XQQx2FEoI0L6riBUds+b/ZrNZvfGEglc8PFOJ0nG/MmtCl3njWC6VPEU/2Kcv1jdXj7RUjFgszjBpENY2BcMtpZa5WIPjhNHf/jgN5k4hXKrnNdOa7/Nqx0dsJenDc1y4lsEif+xoczsvINTTcX3ksVvq8MfrJ+fcQ7ITETpVjksvI/4B34SzFzcQRvN3iZNnUXxPBH5BqiHMt8dw94R9ZcXufAFiGQDotDxRUScyn7MwOMTa+81FqwnQq7G/pD2KvqM5upG/zospZFAuLQa3Pj01U/8mvtHjFrMKLCu6Y/YRvyhtqOzp2jSSgf/VK4B7dcKJw15S0SO/i5iWFszfzc0pr2Qz7B1KWlf4s5x9qjCqCk1fQgLOqVxO/tl9qjdArzssb6dpWiUw41uBtj/DLUA4KllqWw1BQaqCoQtmA+R31laxGAgJgs3rvQMbbW04d4AEIpgb1pAGZVL5ADvrjsixhdCfJTnuEkH0JXcsUpr8Ykpu1sHBhiWFrpEGht336w/lgZ5fr03vHFDE4Qj6VvoVpMLopX7b9vbNksM9xYioXt2zL6kPlAcu/gglIyNQqHsDbdm76eftDWhgRg2ZaYiGs3Y9hUn2VzDCTuCJp+swWgqZgMl7OrUallDKfMO207Y5DTWaU+VK6wd6nFfQYp4hAjpGsx3GrR31n189bv2+Ur9YAhoJUE0vAMlegV+jpKX4yKf3/Ovp/JyCjXd5B4/iQFMvDjSRaUzIJPXQuuijpq/lpYcgYtYHQBFNZOlI99e8dUGgah9uNjd2bXVOG8x7pXTVYC++jWb3zyquGDxNLI/1Lx6Ee3HFwXe8SeSa99Ew3FE8B18EAOQIXE35zAX0KwE3cbdClyU8cWbRkVJJbk1h8H2XDT6bd0m0tuIAnupBNwrHAG1rHR7BR8MVbEFwP66D6qbJmWhARSUJiRolDI8xM+JixJOAvBKhGCxkKfL5iyyE0eAtHoVWSSzNac3w73SKhV8RerR/Jm69ZjxVklYrdXj1fsds07l3ETiqTuj3nTUsg="
+    }
+   ],
+   "outputs": [
+    {
+     "type": "vector",
+     "name": "키워드:quadruped ⊕ 단어:로봇",
+     "dim": 10000,
+     "ones": 4993,
+     "head": "1010010001010100111001011010010010101010100000001011000011100100",
+     "bits_b64": "pFTlpKqAsOSa1SWRe/MRgN7hjwym79tzpMwU6hzOS53LXo9vJk/9smWMYQTVu/cSR0bBBVl9mRw3Yboo5Gosu9V4JTzqqQoryhwhk2dqQCJx+RrOZpob4bY0hAH5mQaR1lv1NZVTIVhb2CCpcZiceyHrM/ER/jJeEvn/rdPf8FpmPikAp3rDccSUQtEGR8xlWMUC99Eg2F1u18oVATZbixHSEwm2NcyacfwEPVDCBs1oiDUjbampMuYX2Q+LD28Lc+aGn+Z95ndYtItG3C6t9cRA7E7wR209XDOwQAcNdQ7lsQXOTk4opghRgGv6qyRHJffI/b/T4eZXxf9IZop+BAL7ariusgUksVM8cqg2lAGhOLlTYbRNzkYjes/EbLoF/VAggC4Gt1eLqIFW/102a85MDAwbx9JzGindEGlchxbI75zYG+PkUz82ueiw1YRTC5Tsd/hzqWtlFUKLKJ6IttKncMQzN07JXNsQhnaX5Vkby8eQyJhVnNpuAylklImElT7P/gR+TYOwAFQFfXT9N73vf6GCivB/M1iOFZWNlmsUYRiSZkGTa5oEI/Cgc4wi+Pgz/aVYzrhSQ8R720Hld10GuOlYtrgP/zg1Lqc81vH4lw17br3vSWUz9pbjb8nx2WJM1+SILLypVIzXMAs90NfVBWBZVxxxH7LJKuAKA11kCNXRjOOdYzSw6z3qFqDsgNMKKC6LtDn1j/ktZAxadpjpO6+AyaUUP7Rmx5DmqNBpN+HSDPmcqPG0m8He5pq+xnmjtS+Iqqeb35Ar1i9wXQyIFb47IH0huGsNaa/B1l7n6HysVdTcqzOZmIIPQGveP78yfaqvocOjEI6Ywr198xM2K4BSHGLwR0IqP/2s/WWZhB4ngGaRB4MKQ95718lZvnf2QwEWJGkliK0l6PDEIY8t7S0QUuFxiNagev2iW61hXDRLDrJdWsHUG7JF4A072ul4UGKavshgIdPfj9qXKUXPfx5oImfeI1piX7/lxbGy+c+ffTtX0RSWEJ+Cw+i3kicPM0TSspOjQ4BIi/kyaMG7Ml57aXfgm8hMQ/CILstDSs2qcPH3Xq4tQbCyoZgAEA+aanJZgoxeA0aFShfRxPxDm8DbpEYj9lQvD2BFq86WLDeFQKS4TuWLg3p3M9VvqaRwF4eU8GR2L2B75HB8/AuvR2awAKmBmf7PHdMEfGj0HE1X5SShZyqcjdOPynL8wnu/Wb4mDO/EaJJIuAWdgDQ90kPmqYLyviAzlbEw+U4FILg6NnbCj9WyMx7g8vk5fCdcqoRAEsazSYAsYelBbMUCK67T+wL6Foi5IulsjPA39h3rpsNlF6Guhj9htH3jEGdSYy7C6D32uHQgehZEqzhkw/XNTP69F1w3ehXzC+rEy6RIu6a0zPILcKZtuuECQ1mI5anj7DHcRPbElAWFOTV7J9/vHzOXeZXZTL1pYNbozZ8P78p6JQpjpGbzPmNhf3LU99VDy+Z8KvN3D/wu0tD1AxIT478FqnVUqzAvsQM7luTWKNbcBIPovDdF7UIJt9jNoJgXNuWfavuHTvqvKufhE6nrJu4s1IrJpQdLMS7gZ7qHBTH4+XetWjzUaAnA/8U9QOdzJG0I9hVm91zQNdGnyIKLcHYVvdMGPHtr7sljPxaBT9zYUvpyOnbaBr/Jrg4="
+    },
+    {
+     "type": "value",
+     "name": "최근 7일 더한 조합 수",
+     "value": 20
+    },
+    {
+     "type": "value",
+     "name": "과거 더한 조합 수",
+     "value": 169
+    }
+   ],
+   "check": {
+    "question": "묶은 벡터 ⊕ 키워드 = 단어 벡터인가",
+    "count_answer": true,
+    "hdc_answer": true,
+    "agree": true
+   },
+   "source": {
+    "file": "hdc/ops.py",
+    "line": 16,
+    "function": "bind"
+   }
+  },
+  {
+   "index": 20,
+   "section": "키워드: 사족보행 로봇",
+   "name": "과거 프로토타입에 물어보기: 최근 7일 단어가 과거에도 있었나",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "과거 점수 = 과거 정수 프로토타입을 키워드로 풀어 단어 벡터와 잰 코사인. 최근 7일에 2번 이상 나왔고 과거 점수가 잡음 수준(3 × 1/√D = 0.030) 아래면 새 조합이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "과거에 없던 단어의 점수는 0 근처에서 약 1/√D 흔들린다(근사). 과거에 c번 나온 단어의 점수는 대략 c / √(과거 단어별 횟수의 제곱합)이다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거에 한 번 나온 단어의 점수는 약 0.035로, 잡음 수준 0.030보다 크다. 한 번 나온 것도 구별된다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "최근 7일 단어",
+     "columns": [
+      "단어",
+      "최근 횟수",
+      "최근 점수",
+      "과거 횟수",
+      "과거 점수",
+      "HDC 판정",
+      "카운트 판정"
+     ],
+     "rows": [
+      [
+       "로봇",
+       3,
+       0.5931,
+       25,
+       0.8668,
+       "",
+       ""
+      ],
+      [
+       "누리호",
+       1,
+       0.1951,
+       1,
+       0.0396,
+       "",
+       ""
+      ],
+      [
+       "환호",
+       1,
+       0.1991,
+       0,
+       0.0027,
+       "",
+       ""
+      ],
+      [
+       "마라톤",
+       1,
+       0.2107,
+       1,
+       0.0503,
+       "",
+       ""
+      ],
+      [
+       "완주",
+       1,
+       0.1874,
+       0,
+       0.0117,
+       "",
+       ""
+      ],
+      [
+       "감탄",
+       1,
+       0.1792,
+       0,
+       -0.0044,
+       "",
+       ""
+      ],
+      [
+       "상륙훈련",
+       1,
+       0.1815,
+       0,
+       0.0007,
+       "",
+       ""
+      ],
+      [
+       "로켓",
+       1,
+       0.2002,
+       0,
+       0.0042,
+       "",
+       ""
+      ],
+      [
+       "시진핑",
+       1,
+       0.1882,
+       0,
+       -0.0075,
+       "",
+       ""
+      ],
+      [
+       "대만",
+       1,
+       0.196,
+       0,
+       -0.002,
+       "",
+       ""
+      ],
+      [
+       "침공",
+       1,
+       0.1917,
+       0,
+       -0.0025,
+       "",
+       ""
+      ],
+      [
+       "결심",
+       1,
+       0.1924,
+       0,
+       -0.0063,
+       "",
+       ""
+      ],
+      [
+       "중국",
+       1,
+       0.2119,
+       3,
+       0.1015,
+       "",
+       ""
+      ],
+      [
+       "바퀴",
+       1,
+       0.208,
+       1,
+       0.0405,
+       "",
+       ""
+      ],
+      [
+       "다리",
+       1,
+       0.1922,
+       0,
+       0.0047,
+       "",
+       ""
+      ],
+      [
+       "수출",
+       1,
+       0.205,
+       2,
+       0.0652,
+       "",
+       ""
+      ],
+      [
+       "통제",
+       1,
+       0.1768,
+       2,
+       0.0582,
+       "",
+       ""
+      ],
+      [
+       "시행",
+       1,
+       0.1909,
+       0,
+       -0.0095,
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "잡음 수준(판정선)",
+     "value": 0.03
+    },
+    {
+     "type": "value",
+     "name": "과거에 한 번 나온 단어의 점수(약)",
+     "value": 0.0346
+    }
+   ],
+   "check": {
+    "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
+    "count_answer": 18,
+    "hdc_answer": 18,
+    "agree": true
+   },
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 42,
+    "function": "ask"
+   }
+  },
+  {
+   "index": 21,
+   "section": "키워드: 사족보행 로봇",
+   "name": "최근 7일 문맥과 과거 문맥 전체 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "최근 7일 정수 프로토타입과 과거 정수 프로토타입의 코사인. 낮으면 키워드 옆 단어들이 통째로 바뀌었다는 뜻이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "둘 다 같은 키워드로 묶였으므로, 이 코사인은 최근과 과거의 단어 묶음(BoW) 코사인을 근사한다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "HDC 코사인",
+     "value": 0.5796
+    },
+    {
+     "type": "value",
+     "name": "단어 횟수(BoW) 코사인",
+     "value": 0.5776
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 53,
+    "function": "cosine"
+   }
+  },
+  {
+   "index": 22,
+   "section": "키워드: AMR",
+   "name": "키워드가 든 제목과 같이 나온 명사",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드는 제목 원문에서 표기 사전으로 찾고, 명사는 kiwipiepy로 뽑는다. 띄어쓰기 없이 붙은 조각은 합치고, 그 키워드의 표기 부분만 뺀다. 같은 제목 안에서 같은 명사는 한 번만 센다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 0
+    },
+    {
+     "type": "value",
+     "name": "과거 제목",
+     "value": 3
+    },
+    {
+     "type": "table",
+     "name": "최근 7일 제목과 명사",
+     "columns": [
+      "매체",
+      "제목",
+      "명사"
+     ],
+     "rows": []
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/text.py",
+    "line": 67,
+    "function": "nouns"
+   }
+  },
+  {
+   "index": 23,
+   "section": "키워드: AMR",
+   "name": "과거 프로토타입에 물어보기: 최근 7일 단어가 과거에도 있었나",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "과거 점수 = 과거 정수 프로토타입을 키워드로 풀어 단어 벡터와 잰 코사인. 최근 7일에 2번 이상 나왔고 과거 점수가 잡음 수준(3 × 1/√D = 0.030) 아래면 새 조합이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "과거에 없던 단어의 점수는 0 근처에서 약 1/√D 흔들린다(근사). 과거에 c번 나온 단어의 점수는 대략 c / √(과거 단어별 횟수의 제곱합)이다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거에 한 번 나온 단어의 점수는 약 0.196로, 잡음 수준 0.030보다 크다. 한 번 나온 것도 구별된다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거 4주 중 이 키워드 제목이 있었던 날이 2일로 14일보다 적다. 아직 과거가 얕아(예열 중) 새 조합이 많이 나오기 쉽다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "최근 7일 단어",
+     "columns": [
+      "단어",
+      "최근 횟수",
+      "최근 점수",
+      "과거 횟수",
+      "과거 점수",
+      "HDC 판정",
+      "카운트 판정"
+     ],
+     "rows": []
+    },
+    {
+     "type": "value",
+     "name": "잡음 수준(판정선)",
+     "value": 0.03
+    },
+    {
+     "type": "value",
+     "name": "과거에 한 번 나온 단어의 점수(약)",
+     "value": 0.1961
+    }
+   ],
+   "check": {
+    "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
+    "count_answer": 0,
+    "hdc_answer": 0,
+    "agree": true
+   },
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 42,
+    "function": "ask"
+   }
+  },
+  {
+   "index": 24,
+   "section": "키워드: AMR",
+   "name": "최근 7일 문맥과 과거 문맥 전체 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "최근 7일 정수 프로토타입과 과거 정수 프로토타입의 코사인. 낮으면 키워드 옆 단어들이 통째로 바뀌었다는 뜻이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "둘 다 같은 키워드로 묶였으므로, 이 코사인은 최근과 과거의 단어 묶음(BoW) 코사인을 근사한다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "HDC 코사인",
+     "value": null
+    },
+    {
+     "type": "value",
+     "name": "단어 횟수(BoW) 코사인",
+     "value": null
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 53,
+    "function": "cosine"
+   }
+  },
+  {
+   "index": 25,
+   "section": "키워드: 배터리",
+   "name": "키워드가 든 제목과 같이 나온 명사",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드는 제목 원문에서 표기 사전으로 찾고, 명사는 kiwipiepy로 뽑는다. 띄어쓰기 없이 붙은 조각은 합치고, 그 키워드의 표기 부분만 뺀다. 같은 제목 안에서 같은 명사는 한 번만 센다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 25
+    },
+    {
+     "type": "value",
+     "name": "과거 제목",
+     "value": 179
+    },
+    {
+     "type": "table",
+     "name": "최근 7일 제목과 명사",
+     "columns": [
+      "매체",
+      "제목",
+      "명사"
+     ],
+     "rows": [
+      [
+       "조선비즈",
+       "테슬라 '건식 생산 전략’ 바뀌나… 수혜 기대하는 K-배터리",
+       [
+        "테슬라",
+        "건식",
+        "생산",
+        "전략",
+        "수혜",
+        "기대"
+       ]
+      ],
+      [
+       "블로터",
+       "LG엔솔, SK와 배터리 악연도 옛말…동박 거래 4.6배 '급증'",
+       [
+        "lg",
+        "sk",
+        "악연",
+        "옛말",
+        "동박",
+        "거래",
+        "급증"
+       ]
+      ],
+      [
+       "디일렉",
+       "제이알배터리시스템, 전기차 긴급출동용 이동식 충전기 개발",
+       [
+        "전기차",
+        "긴급출동",
+        "이동식",
+        "충전기",
+        "개발"
+       ]
+      ],
+      [
+       "Energy-Storage.news",
+       "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+       [
+        "BESS",
+        "review",
+        "twaice",
+        "industry",
+        "shifting",
+        "approach",
+        "analytics"
+       ]
+      ],
+      [
+       "디일렉",
+       "LG-LS 배터리 핵심소재 협력…美 생산 제품서 첫 결실",
+       [
+        "lg",
+        "ls",
+        "핵심소재",
+        "협력",
+        "생산",
+        "제품",
+        "결실"
+       ]
+      ],
+      [
+       "이데일리",
+       "중국산 보조배터리가 10만원? 품질기준 강화에 가격 ‘들썩’",
+       [
+        "중국",
+        "품질기준",
+        "강화",
+        "가격"
+       ]
+      ],
+      [
+       "뉴시스",
+       "'정승일號' SK이노베이션, 정유·배터리 사업 재편…성장축은 'AI 전력'",
+       [
+        "정승일",
+        "SK이노베이션",
+        "정유",
+        "사업",
+        "재편",
+        "성장축",
+        "ai",
+        "전력"
+       ]
+      ],
+      [
+       "뉴시스",
+       "가게 홍보 인형에 꽂힌 보조배터리 훔쳐 간 노인…\"이번엔 못 참아\"",
+       [
+        "가게",
+        "홍보",
+        "인형",
+        "노인"
+       ]
+      ],
+      [
+       "지디넷코리아",
+       "국수처럼 생긴 ‘먹는’ 배터리 나왔다",
+       [
+        "국수",
+        "먹는"
+       ]
+      ],
+      [
+       "뉴시스",
+       "\"하나만 산다면 2차전지\"…2027년 주목할 투자처로 꼽힌 이유",
+       [
+        "주목",
+        "투자처"
+       ]
+      ],
+      [
+       "한국경제",
+       "中, 내년 배터리·태양광 증설에 제동…K배터리 숨통 트이나",
+       [
+        "태양광",
+        "증설",
+        "제동",
+        "숨통"
+       ]
+      ],
+      [
+       "지디넷코리아",
+       "중국, 새해 '태양광·배터리' 공급과잉 손본다",
+       [
+        "중국",
+        "새해",
+        "태양광",
+        "공급과잉"
+       ]
+      ],
+      [
+       "뉴시스",
+       "2027년 산업기상도…반도체·헬스케어·배터리 '맑음' 자동차·석화 '흐림'",
+       [
+        "산업기상도",
+        "반도체",
+        "헬스케어",
+        "맑음",
+        "자동차",
+        "석화"
+       ]
+      ],
+      [
+       "뉴시스",
+       "폐배터리 음극재·텅스텐 재생분말, 국가 품질인증 길 열린다",
+       [
+        "음극재",
+        "텅스텐",
+        "재생분말",
+        "국가",
+        "품질인증"
+       ]
+      ],
+      [
+       "에너지신문",
+       "[2026 결산·전기차·배터리] 전기차 100만대 시대 열렸지만…산업 경쟁력은 시험대",
+       [
+        "결산",
+        "전기차",
+        "시대",
+        "산업",
+        "경쟁력",
+        "시험대"
+       ]
+      ],
+      [
+       "조선비즈",
+       "[MM] 이차전지 열풍 올라탔다 발 묶인 투자자들… CB 재발행·풋옵션·고발 ‘각자도생’",
+       [
+        "mm",
+        "열풍",
+        "투자자",
+        "cb",
+        "발행",
+        "풋옵션",
+        "고발",
+        "각자도생"
+       ]
+      ],
+      [
+       "에너지신문",
+       "[Pick 사이언스] '꿈의 배터리' 핵심 소재 개발",
+       [
+        "pick",
+        "사이언스",
+        "핵심",
+        "소재",
+        "개발"
+       ]
+      ],
+      [
+       "이데일리",
+       "불소 뺀 배터리 접착제 개발…경북대·숙명여대, 500회 충·방전 성능 확인",
+       [
+        "불소",
+        "접착제",
+        "개발",
+        "경북대",
+        "숙명여대",
+        "방전",
+        "성능",
+        "확인"
+       ]
+      ],
+      [
+       "Electrek",
+       "Powerful plugboat: new electric tug packs over 7,000 hp and a 6 MWh battery",
+       [
+        "powerful",
+        "plugboat",
+        "electric",
+        "tug",
+        "packs",
+        "hp",
+        "mwh"
+       ]
+      ],
+      [
+       "조선비즈",
+       "이차전지 열풍 올라탔다 발 묶인 투자자들… CB 재발행·풋옵션·고발 ‘각자도생’",
+       [
+        "열풍",
+        "투자자",
+        "cb",
+        "발행",
+        "풋옵션",
+        "고발",
+        "각자도생"
+       ]
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/text.py",
+    "line": 67,
+    "function": "nouns"
+   }
+  },
+  {
+   "index": 26,
+   "section": "키워드: 배터리",
+   "name": "키워드 ⊕ 단어로 묶어 더하기",
+   "op": "묶기",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "같이 나온 명사마다 '키워드 ⊕ 단어'를 최근 7일 또는 과거 정수 프로토타입에 더한다. 둘은 따로 둔다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "같은 키워드로 묶었으므로, 정수 프로토타입을 키워드로 다시 풀면 단어 벡터들의 합이 남는다. 0을 -1, 1을 +1로 볼 때 두 벡터의 XOR은 칸끼리 곱에 -1을 곱한 것이라, 풀 때 -1을 곱해 맞춘다."
+    }
+   ],
+   "inputs": [
+    {
+     "type": "vector",
+     "name": "키워드:battery",
+     "dim": 10000,
+     "ones": 5111,
+     "head": "1101001100111111001100000000110010110000011010000100101110010011",
+     "bits_b64": "0z8wDLBoS5Opmx5EVbgnu1x9p+MVe3wCszNQp2qOZpo4+/xCRtWAqNs72dDBHddGTLwZAZyltqSK/wDY09mJDHkIdwNtets8DYH0tRHuwhWeuB6c3cgAzLZiPm/OcNs+lOOuY/BOBQe2f2iIIJeMQNggikyu2aKECX/TaJuRrG/Zn5Fv72/R05mVitL+zr8wSv2D2840xvSUUpb46I23Zy/aCw0I/foLNnMWF8AdMcxo/WzzXoqVUvsjJhzPRZb54meugXsY2VYGKCLB9E+XfugmMr5Id2S1girVpn+icoLtQgI8ufJCJIQFL6KF369RRTac6o689ohGC1fw+UHAEbKnPLhCpC0yHzrlrk+dehbAhHnpOeKg2MYy9itwD1F/AZ1iyniDv+ADztY3vVr3sX3rAzPAC0vpJo0sMvtIN9HrA5mDp6t3xGuJeKv5HrANg4/hmkf5NCgxoEEaHECkCheE1gMYwxZ6ux4Xp9FU3SsXfE8E5wQoTTu3bBuYDTc6tGx83dCzF9fGdd8bXbIlaL7gfZl31HrabHL/B35DpOHBXxHEtP6yqpVmt5Kf3W+GH/WXugSZD7vsBElNbqw/1PsAlQOwsBNMt4LvyyN/P7hkgAzCEwDSZ2XHvx4d9iGeXP0H2xuyvpv+K7hvnpohuz4TZEQU4OYUfhXOGgIlgqEvT9TTCjcsnVl2Dt46SkyOTYNU7qZs7QlofgLABe4elnT/PvrMKtfzNKzRGujW/r+6e1j2WrRNsbEET2Zukv/dz5fsTMEKkNg1G403lNVG/zN3UQ5wd7WmA3nyuywvIVTcvxFUVtSv+Up7ExIHM/0eip/B+2sQXleHTjxGV/i+1W+VBYtDmnueNm7Qxvy+RU67Arl5UEJdHdbDuGUcSe9ghu+JC9qkYuOkT++qjLTZ9kdr/SFwPGCH7jWhPdEUlvtqxUcRyfby5sG3qnNZ7SDmkAFYEvNCCkVAOZLYSDupV2+FTqWHj4nBuJw3Bkgrj89+8b25GlRD1I0aIHz9hXpUIHK0cswec+vSsrErnmJGhyHBfCh2zmy2ZGbGGv0rXiX7O2GbGvulqij0NFsWEhmA89walhOjCtS9vyM6AAFOe0nR0RI8a0+7adtyg8mWMKPes/UDqRxzQrME/vu/8rYVhnNt0m45mEN7JQYqHpfdNfcIlS9HwQkVam8kVfh71xV+A9QxRjdCnNlz4lKi1QwnZ27/MlKE7XBqh3jt2+wtkxywB1CoZsYDPF4940067SCQJOl2UM23Po+eQpRNZqb0oHm19xB9IboiO7s0Z39893HNBFqROzLzTdW0Hfw0MgeLTeMPhLgPF4uMBsOLod3B+3oJR0VlIVW4r+Y3awCXyyzn4ak9v/WjhYWqt8zXHC86lp24Mmmy4ziVEv9nfWP4bEuW94i3JtfrhGG+uDTUh09TZsqsK/6gIcWKSoBjNJvGyfv1KbTM2m7nKO+JFTm7ddGTTamzZfKEa1xxHmPzEJmimHgKy96zUsrUmTSLfizhlbUbWRRY4vtaBeWhHUGUfylmpyb5/XrccV0gNVGMPW+jG7YTgcVejEPaZ8Rsf3twzpmLftktPRMjmb1YtrjXk09D5rWtWzoG74fwzbzMm7AgUelax/JQe3zDoEDVn73k0n4427X4hcnfGCWNpiKvfH8="
+    },
+    {
+     "type": "vector",
+     "name": "단어:개발",
+     "dim": 10000,
+     "ones": 5023,
+     "head": "0001100011100001000011011010000111101101100101010000101101111000",
+     "bits_b64": "GOENoe2VC3iPtZAEx6Pgflcd8a3rmGPCI4XlHrELviJNsS1HSlGX64q9DEqQ3CgSr7QPt0JImmPExBslRbc7lgjzjMiGCmoia3ag7Idb0VFkDDKYKXonaI5XYYxSHoF24E5D5SP5UHxCt4LzcPmERe2SJabWTJYj/5xm9GwT89jy7bLTxLuFWfwnLdMB4xagQIBvBMcdczCdeK+N8D8zF7dFpeNTa4r5GO30YZPcgdgs5Qd3InnzhXnqTfhC6PYKUsRO2yL4qjvEAflLIx7rGwAH+16eJ0L/HBUa+bm1+FTIL/TeOqT7MAbmPjWfJx9SqlYsL1M8lYQtTJS/Yrq4ObSozHdAnASIC7nZ51NceAdwq+cwrpeAlpxH69ff44uBjJlCHniBBfq01QPVQ810ZG+ughdnvQb+zad3dzvBRL9kHLylhrBXxixwbjj65Mzo9NWHm9HrWTkSJw/9ul3FLSr5SI2rP5ctZjzKVObG4bsp6os2HQH88FH9M9DN1zQbcYvYJCKUVHLenOMY++LmcWJlOgOYLDJ5shWjlIwPGuoQiZNmnuEOgL5uzDqDWGVyx/fzQnQEaaVaPtpB8z+89gBbbSyhivfOpk7w78/4ZeO9z/Xhnx+GGP4URI3XyX1ecxnYEMzsu/b4qu3iVMmLxDJ1C3b0TbhrIL4waoH88yfvQpXUF82YIs2y9gn4iVKeBJOnxexbMngejW51aLfyK26dLffgs63f4OZoJUMPmD4Hp1H3i3qXmFyK4atK4+qsdgJLqY2oR/pMfAOqozJyyxaDsREsn6jzFI52JNJPQt9Y/zu43l9NXqSqbjr5ghj12ULAPgUInZ6d/pi749p0GHBnbGojLCrGQ1N9F0IGc3cYIEGYBpY1IV1o5kdzuBbDE+CqIJDzi9dLC8aePMzCEaj58SnjoJqyJOnKsiO1hH5Hzoxr6e8eSsaiJrewaxu6czpII0voV8UFW5j4Z42V6VlY44ugXv5yQEi7MwQjmkizYYKuQqr1tQzxu3MhD1rJL2vo/c5kAQbYgHo5H9xBAKnONoz+7y3TDFc7wizFpwyB2SpYMW1oeeOKwcLmSN8KKakMZx8HLGC3ofo5EPYl2tysfqsHh7pZt3u49IXTL2ZI3hvFtj4yWoIBImHlLVUc3d+D+fcocNDKqJ9A0Qhft8axowcUx5ouAkkgkN5c2IdKy8FP1N+GYN7Y0fOMt5Wu7x+TeFxAlSSELGeSYwdQpesOh1lnV/TEBlRhJGAyVhLjVQ8vLhHrRNuTzDzy+jf1b7beFd2LP+Vp8mIlxiyOFBsKM0iHtXM7RYMmoXz9ljLJjJvyT22mLEUrwxAWaIcTnmMn6Ad5FXSljXrcG9ZTtLBYYavRHG7f9WtB9ZGLTnu7MCnXkO6xQZ0mo0uiQMarxp/RPbt/7gPpUutbNHZAwvaoISuvabA7piNEWQZ6vwObb/Mbm3KWOeDefXWNgQxCmdjLzKj9OOTZl7S18So5PjylJmfrJP1sqKadOkMCztoikPMktH6euJJshfkCOFaktDFxXZXr+eOAiTn2FpUjnOCZjavQfoIbOXMvNLNN8pBVEbz6wNOr0ttNdLNb7H7Xz8Te4MI+deNvTqUEr5sEU5eFSMgzDcsKUFHf+aqdmm6M0gZW5F78IHfzhceloxYZ7gY="
+    }
+   ],
+   "outputs": [
+    {
+     "type": "vector",
+     "name": "키워드:battery ⊕ 단어:개발",
+     "dim": 10000,
+     "ones": 4994,
+     "head": "1100101111011110001111011010110101011101111111010100000011101011",
+     "bits_b64": "y949rV39QOsmLo5AkhvHxQtgVk7+4x/AkLa1uduF2Lh1StEFDIQXQ1GG1ZpRwf9U4wgWtt7tLMdOOxv9lm6ymnH7+8vrcLEeZvdUWZa1E0T6tCwE9LInpDg1X+OcblpIdK3thtO3VXv0yOp7UG4IBTWyr+p4lTSn9uO1nPeCX7crciO8K9RUimWypwH/LamQCn3s3wkptcQJKjl1GLKEcJifru5blnDyLp7idlPBsBREGGuEfPNm14LJa+SNrWDzsKPgWlngc23CKduK11F8ZeghyeDWUCZKnj/PX8YXitYlbfbig1a5FILjEZca+LAD72Cwxd2AYwxrR8NPm/t4KAYP8M8COCm6FIM8SRzBAhGwL57Zl3UgTlp1Hfyv7Nr+jQQg1AACuhq3G9Xi/peD1RJFgSSntk0X6ypbRcCJc26PHyUmIRsgAkf5FpMD+nzld1pmAZYSbREjh07nph1hJz19no6z/IFX3SLd8zeSPJA+lsQy+gXUvWpKX8tV2gMhxeek+fInQ6UY6TwDplDDGdyFR5rv+Eij3mdck/JMvgvR1oKiKh+8KisIe6gchQr02AJk+HCdZh62OpMMnZODIvtb+C8ROuSCEcwfJOyHWlvZT/kjjB9Uf5vT+5PKP1zAL+Tfy9deBW0GgVWNylOqfwxmbzLgrV5/Xqv+cIPZcYbADUEHHfq0v5TE+NfCwx4QSRDzK0o333F282y1bVnsvRpiEw0smXos1Eq5P6vZZoG93AkB0c7aKe2Ors0kcRVxuZWn5Uyi1yJ5Z46dN+c0NCX04B9c6B1VF/eEn/5gY4uEQCrsiIvip+7RfSj+seXrU90BxW4Yw8kasKT9tCLKzR/yaeFgtlFYdT2t0b64NjmjIvjhVtRoPIurXiJv8fmjlQ8jK0pX6TTvRCk0sHgb5++SDAiTnPo1ytxrj/KhEoUtC8t6IBnsrAcVjMTphjtc4zsQMbiqXYBFYgogL7Y8vjbdrS4n0Xez+NSMNUwIFYfNkD8XWP62YYHrmw/ciiCdDxlcjwJ6cu0KMssSgb4Hh4gPSqSIIUFlaDH92NHu+Sl64kvDK5bN08t+9ZnwWsaK2nUW8QykJrQKHtkDEPdroZV9r7k77PXi3qDKd0xFH8WWbe7GHyJBGDEF3Jpa3+MJW6zuK5kR6JOxjZlqz5+CgjG5NihTBpM7aCYExSYnD5I0yBV+kujE/AerM6EuYpmJiHFsSg7EeFTuqx9/uOt9Nve+gAnPMTLHOgpcxy0IuzJzceZZftxcelQNjqi/nJEBz89r4s32Hl9LydkRoVPy42rHNxIWjkHICFaSvIDJpDVCwXj9y9WpO86nxdOdyVrSZRkur0IcNCEdIpzrcNbEf5y/gALso5t8cO7rQl1cUlSBprRvoocDoqWzsbTFPaVTqtRHyjPIyNQC1orljEKURbn7R+EDQk6bh+bOE4YZi5hdpgjussZa4445VZoElDX57AlYgQFOXRZd/OjE70nKLqUHvh/h7yPf+mxJo3eJsPbDBUY/7WrGWmk2gByjJRcwyxgX+rMSBJlc+GTWI8SvoY86lh3D/0dFtTD1U3chjesl3yVxvgqG78hu7Q4DWsYAXIudBneTLtlpoSL0YifIyCelGSFpyjlaKy0cWepIBdNoAHhuP+sEpb4sneIoBTS2knk="
+    },
+    {
+     "type": "value",
+     "name": "최근 7일 더한 조합 수",
+     "value": 144
+    },
+    {
+     "type": "value",
+     "name": "과거 더한 조합 수",
+     "value": 1131
+    }
+   ],
+   "check": {
+    "question": "묶은 벡터 ⊕ 키워드 = 단어 벡터인가",
+    "count_answer": true,
+    "hdc_answer": true,
+    "agree": true
+   },
+   "source": {
+    "file": "hdc/ops.py",
+    "line": 16,
+    "function": "bind"
+   }
+  },
+  {
+   "index": 27,
+   "section": "키워드: 배터리",
+   "name": "과거 프로토타입에 물어보기: 최근 7일 단어가 과거에도 있었나",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "과거 점수 = 과거 정수 프로토타입을 키워드로 풀어 단어 벡터와 잰 코사인. 최근 7일에 2번 이상 나왔고 과거 점수가 잡음 수준(3 × 1/√D = 0.030) 아래면 새 조합이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "과거에 없던 단어의 점수는 0 근처에서 약 1/√D 흔들린다(근사). 과거에 c번 나온 단어의 점수는 대략 c / √(과거 단어별 횟수의 제곱합)이다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거에 한 번 나온 단어의 점수는 약 0.018로, 잡음 수준 0.030보다 작다. 과거가 쌓여 한 번 나온 단어는 잡음에 묻힌다(용량의 한계). 그래서 과거를 최근 며칠로 나눠 둔다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "최근 7일 단어",
+     "columns": [
+      "단어",
+      "최근 횟수",
+      "최근 점수",
+      "과거 횟수",
+      "과거 점수",
+      "HDC 판정",
+      "카운트 판정"
+     ],
+     "rows": [
+      [
+       "개발",
+       5,
+       0.3352,
+       8,
+       0.1405,
+       "",
+       ""
+      ],
+      [
+       "산업",
+       3,
+       0.2018,
+       3,
+       0.0462,
+       "",
+       ""
+      ],
+      [
+       "고려아연",
+       3,
+       0.197,
+       0,
+       0.006,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "복합동박",
+       3,
+       0.1976,
+       0,
+       -0.0038,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "드론",
+       3,
+       0.2192,
+       4,
+       0.0841,
+       "",
+       ""
+      ],
+      [
+       "생산",
+       2,
+       0.1312,
+       1,
+       0.0114,
+       "새 조합",
+       ""
+      ],
+      [
+       "lg",
+       2,
+       0.1333,
+       6,
+       0.1037,
+       "",
+       ""
+      ],
+      [
+       "전기차",
+       2,
+       0.1437,
+       14,
+       0.2554,
+       "",
+       ""
+      ],
+      [
+       "중국",
+       2,
+       0.1369,
+       6,
+       0.1154,
+       "",
+       ""
+      ],
+      [
+       "태양광",
+       2,
+       0.1346,
+       0,
+       -0.0113,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "새해",
+       2,
+       0.1311,
+       0,
+       -0.0251,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "반도체",
+       2,
+       0.1346,
+       5,
+       0.095,
+       "",
+       ""
+      ],
+      [
+       "열풍",
+       2,
+       0.1183,
+       0,
+       -0.0014,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "투자자",
+       2,
+       0.1377,
+       0,
+       0.0108,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "cb",
+       2,
+       0.1365,
+       0,
+       0.0253,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "발행",
+       2,
+       0.1447,
+       0,
+       0.0024,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "풋옵션",
+       2,
+       0.1328,
+       0,
+       -0.0075,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "고발",
+       2,
+       0.1315,
+       0,
+       -0.0096,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "각자도생",
+       2,
+       0.1186,
+       0,
+       -0.0086,
+       "새 조합",
+       "새 조합"
+      ],
+      [
+       "소재",
+       2,
+       0.1608,
+       8,
+       0.152,
+       "",
+       ""
+      ],
+      [
+       "적용",
+       2,
+       0.1285,
+       2,
+       0.0364,
+       "",
+       ""
+      ],
+      [
+       "테슬라",
+       1,
+       0.0802,
+       1,
+       0.016,
+       "",
+       ""
+      ],
+      [
+       "건식",
+       1,
+       0.07,
+       0,
+       0.0046,
+       "",
+       ""
+      ],
+      [
+       "전략",
+       1,
+       0.0572,
+       2,
+       0.0444,
+       "",
+       ""
+      ],
+      [
+       "수혜",
+       1,
+       0.0466,
+       0,
+       -0.0089,
+       "",
+       ""
+      ],
+      [
+       "기대",
+       1,
+       0.0859,
+       3,
+       0.0712,
+       "",
+       ""
+      ],
+      [
+       "sk",
+       1,
+       0.0731,
+       1,
+       0.0184,
+       "",
+       ""
+      ],
+      [
+       "악연",
+       1,
+       0.0578,
+       0,
+       -0.0023,
+       "",
+       ""
+      ],
+      [
+       "옛말",
+       1,
+       0.0702,
+       0,
+       0.0001,
+       "",
+       ""
+      ],
+      [
+       "동박",
+       1,
+       0.0705,
+       0,
+       -0.0076,
+       "",
+       ""
+      ],
+      [
+       "거래",
+       1,
+       0.0782,
+       0,
+       0.0238,
+       "",
+       ""
+      ],
+      [
+       "급증",
+       1,
+       0.0607,
+       0,
+       -0.0029,
+       "",
+       ""
+      ],
+      [
+       "긴급출동",
+       1,
+       0.0471,
+       0,
+       -0.016,
+       "",
+       ""
+      ],
+      [
+       "이동식",
+       1,
+       0.0645,
+       0,
+       -0.0183,
+       "",
+       ""
+      ],
+      [
+       "충전기",
+       1,
+       0.0678,
+       0,
+       -0.0083,
+       "",
+       ""
+      ],
+      [
+       "BESS",
+       1,
+       0.0576,
+       14,
+       0.2579,
+       "",
+       ""
+      ],
+      [
+       "review",
+       1,
+       0.067,
+       1,
+       0.0209,
+       "",
+       ""
+      ],
+      [
+       "twaice",
+       1,
+       0.0689,
+       0,
+       0.0014,
+       "",
+       ""
+      ],
+      [
+       "industry",
+       1,
+       0.0702,
+       2,
+       0.0612,
+       "",
+       ""
+      ],
+      [
+       "shifting",
+       1,
+       0.0738,
+       0,
+       0.003,
+       "",
+       ""
+      ],
+      [
+       "approach",
+       1,
+       0.0698,
+       0,
+       -0.0013,
+       "",
+       ""
+      ],
+      [
+       "analytics",
+       1,
+       0.0532,
+       0,
+       0.0043,
+       "",
+       ""
+      ],
+      [
+       "ls",
+       1,
+       0.0838,
+       0,
+       0.0083,
+       "",
+       ""
+      ],
+      [
+       "핵심소재",
+       1,
+       0.0703,
+       0,
+       0.0101,
+       "",
+       ""
+      ],
+      [
+       "협력",
+       1,
+       0.0582,
+       2,
+       0.0271,
+       "",
+       ""
+      ],
+      [
+       "제품",
+       1,
+       0.0749,
+       1,
+       0.0039,
+       "",
+       ""
+      ],
+      [
+       "결실",
+       1,
+       0.0724,
+       0,
+       0.0017,
+       "",
+       ""
+      ],
+      [
+       "품질기준",
+       1,
+       0.0708,
+       0,
+       0.0043,
+       "",
+       ""
+      ],
+      [
+       "강화",
+       1,
+       0.0622,
+       6,
+       0.0942,
+       "",
+       ""
+      ],
+      [
+       "가격",
+       1,
+       0.0766,
+       1,
+       0.0271,
+       "",
+       ""
+      ],
+      [
+       "정승일",
+       1,
+       0.0645,
+       0,
+       -0.0053,
+       "",
+       ""
+      ],
+      [
+       "SK이노베이션",
+       1,
+       0.0571,
+       0,
+       -0.0124,
+       "",
+       ""
+      ],
+      [
+       "정유",
+       1,
+       0.0739,
+       0,
+       0.0057,
+       "",
+       ""
+      ],
+      [
+       "사업",
+       1,
+       0.0702,
+       7,
+       0.1113,
+       "",
+       ""
+      ],
+      [
+       "재편",
+       1,
+       0.0758,
+       0,
+       0.0034,
+       "",
+       ""
+      ],
+      [
+       "성장축",
+       1,
+       0.069,
+       0,
+       0.0131,
+       "",
+       ""
+      ],
+      [
+       "ai",
+       1,
+       0.072,
+       12,
+       0.2173,
+       "",
+       ""
+      ],
+      [
+       "전력",
+       1,
+       0.0703,
+       0,
+       0.0118,
+       "",
+       ""
+      ],
+      [
+       "가게",
+       1,
+       0.07,
+       0,
+       -0.0091,
+       "",
+       ""
+      ],
+      [
+       "홍보",
+       1,
+       0.0856,
+       0,
+       -0.0008,
+       "",
+       ""
+      ],
+      [
+       "인형",
+       1,
+       0.06,
+       0,
+       -0.0055,
+       "",
+       ""
+      ],
+      [
+       "노인",
+       1,
+       0.0593,
+       0,
+       -0.0148,
+       "",
+       ""
+      ],
+      [
+       "국수",
+       1,
+       0.0639,
+       0,
+       -0.0162,
+       "",
+       ""
+      ],
+      [
+       "먹는",
+       1,
+       0.0706,
+       0,
+       0.0045,
+       "",
+       ""
+      ],
+      [
+       "주목",
+       1,
+       0.0599,
+       1,
+       0.0075,
+       "",
+       ""
+      ],
+      [
+       "투자처",
+       1,
+       0.0677,
+       0,
+       -0.0048,
+       "",
+       ""
+      ],
+      [
+       "증설",
+       1,
+       0.0602,
+       4,
+       0.0813,
+       "",
+       ""
+      ],
+      [
+       "제동",
+       1,
+       0.0663,
+       0,
+       0.0128,
+       "",
+       ""
+      ],
+      [
+       "숨통",
+       1,
+       0.0739,
+       1,
+       0.0222,
+       "",
+       ""
+      ],
+      [
+       "공급과잉",
+       1,
+       0.0598,
+       0,
+       0.0032,
+       "",
+       ""
+      ],
+      [
+       "산업기상도",
+       1,
+       0.0514,
+       0,
+       -0.0094,
+       "",
+       ""
+      ],
+      [
+       "헬스케어",
+       1,
+       0.0717,
+       0,
+       -0.0022,
+       "",
+       ""
+      ],
+      [
+       "맑음",
+       1,
+       0.0536,
+       0,
+       -0.0185,
+       "",
+       ""
+      ],
+      [
+       "자동차",
+       1,
+       0.0665,
+       1,
+       0.0175,
+       "",
+       ""
+      ],
+      [
+       "석화",
+       1,
+       0.0507,
+       0,
+       -0.0137,
+       "",
+       ""
+      ],
+      [
+       "음극재",
+       1,
+       0.0642,
+       2,
+       0.0492,
+       "",
+       ""
+      ],
+      [
+       "텅스텐",
+       1,
+       0.0646,
+       0,
+       -0.0016,
+       "",
+       ""
+      ],
+      [
+       "재생분말",
+       1,
+       0.0572,
+       0,
+       -0.0195,
+       "",
+       ""
+      ],
+      [
+       "국가",
+       1,
+       0.0648,
+       0,
+       -0.0118,
+       "",
+       ""
+      ],
+      [
+       "품질인증",
+       1,
+       0.0663,
+       0,
+       0.0029,
+       "",
+       ""
+      ],
+      [
+       "결산",
+       1,
+       0.0766,
+       0,
+       0.0034,
+       "",
+       ""
+      ],
+      [
+       "시대",
+       1,
+       0.0615,
+       0,
+       -0.0053,
+       "",
+       ""
+      ],
+      [
+       "경쟁력",
+       1,
+       0.064,
+       1,
+       0.0103,
+       "",
+       ""
+      ],
+      [
+       "시험대",
+       1,
+       0.0577,
+       0,
+       -0.0226,
+       "",
+       ""
+      ],
+      [
+       "mm",
+       1,
+       0.0833,
+       0,
+       0.0084,
+       "",
+       ""
+      ],
+      [
+       "pick",
+       1,
+       0.0547,
+       0,
+       0.0008,
+       "",
+       ""
+      ],
+      [
+       "사이언스",
+       1,
+       0.0573,
+       0,
+       -0.0073,
+       "",
+       ""
+      ],
+      [
+       "핵심",
+       1,
+       0.0617,
+       1,
+       -0.0028,
+       "",
+       ""
+      ],
+      [
+       "불소",
+       1,
+       0.0548,
+       0,
+       0.004,
+       "",
+       ""
+      ],
+      [
+       "접착제",
+       1,
+       0.0649,
+       0,
+       0.001,
+       "",
+       ""
+      ],
+      [
+       "경북대",
+       1,
+       0.0619,
+       0,
+       -0.0033,
+       "",
+       ""
+      ],
+      [
+       "숙명여대",
+       1,
+       0.0555,
+       0,
+       -0.004,
+       "",
+       ""
+      ],
+      [
+       "방전",
+       1,
+       0.0844,
+       0,
+       0.0085,
+       "",
+       ""
+      ],
+      [
+       "성능",
+       1,
+       0.0651,
+       2,
+       0.032,
+       "",
+       ""
+      ],
+      [
+       "확인",
+       1,
+       0.0637,
+       0,
+       0.0018,
+       "",
+       ""
+      ],
+      [
+       "powerful",
+       1,
+       0.0598,
+       0,
+       0.0069,
+       "",
+       ""
+      ],
+      [
+       "plugboat",
+       1,
+       0.079,
+       0,
+       0.0074,
+       "",
+       ""
+      ],
+      [
+       "electric",
+       1,
+       0.0707,
+       5,
+       0.087,
+       "",
+       ""
+      ],
+      [
+       "tug",
+       1,
+       0.0702,
+       0,
+       0.0132,
+       "",
+       ""
+      ],
+      [
+       "packs",
+       1,
+       0.0822,
+       1,
+       0.0406,
+       "",
+       ""
+      ],
+      [
+       "hp",
+       1,
+       0.0802,
+       0,
+       0.0013,
+       "",
+       ""
+      ],
+      [
+       "mwh",
+       1,
+       0.0557,
+       5,
+       0.101,
+       "",
+       ""
+      ],
+      [
+       "차세대",
+       1,
+       0.061,
+       4,
+       0.0768,
+       "",
+       ""
+      ],
+      [
+       "탑재",
+       1,
+       0.056,
+       1,
+       0.0181,
+       "",
+       ""
+      ],
+      [
+       "로봇",
+       1,
+       0.0787,
+       8,
+       0.1451,
+       "",
+       ""
+      ],
+      [
+       "장비",
+       1,
+       0.0742,
+       4,
+       0.0807,
+       "",
+       ""
+      ],
+      [
+       "엠플러스",
+       1,
+       0.0635,
+       4,
+       0.0695,
+       "",
+       ""
+      ],
+      [
+       "공급",
+       1,
+       0.0593,
+       8,
+       0.1432,
+       "",
+       ""
+      ],
+      [
+       "wh",
+       1,
+       0.0777,
+       0,
+       -0.0072,
+       "",
+       ""
+      ],
+      [
+       "초과",
+       1,
+       0.0833,
+       0,
+       -0.01,
+       "",
+       ""
+      ],
+      [
+       "기내",
+       1,
+       0.0696,
+       0,
+       0.0059,
+       "",
+       ""
+      ],
+      [
+       "반입",
+       1,
+       0.0603,
+       0,
+       0.0134,
+       "",
+       ""
+      ],
+      [
+       "불가",
+       1,
+       0.0663,
+       0,
+       0.0097,
+       "",
+       ""
+      ],
+      [
+       "출국객",
+       1,
+       0.0414,
+       0,
+       -0.0058,
+       "",
+       ""
+      ],
+      [
+       "귀국",
+       1,
+       0.0791,
+       0,
+       -0.0197,
+       "",
+       ""
+      ],
+      [
+       "주의",
+       1,
+       0.054,
+       0,
+       -0.0063,
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "잡음 수준(판정선)",
+     "value": 0.03
+    },
+    {
+     "type": "value",
+     "name": "과거에 한 번 나온 단어의 점수(약)",
+     "value": 0.0182
+    }
+   ],
+   "check": {
+    "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
+    "count_answer": 116,
+    "hdc_answer": 115,
+    "agree": false
+   },
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 42,
+    "function": "ask"
+   }
+  },
+  {
+   "index": 28,
+   "section": "키워드: 배터리",
+   "name": "최근 7일 문맥과 과거 문맥 전체 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "최근 7일 정수 프로토타입과 과거 정수 프로토타입의 코사인. 낮으면 키워드 옆 단어들이 통째로 바뀌었다는 뜻이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "둘 다 같은 키워드로 묶였으므로, 이 코사인은 최근과 과거의 단어 묶음(BoW) 코사인을 근사한다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "HDC 코사인",
+     "value": 0.3012
+    },
+    {
+     "type": "value",
+     "name": "단어 횟수(BoW) 코사인",
+     "value": 0.3085
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 53,
+    "function": "cosine"
+   }
+  },
+  {
+   "index": 29,
+   "section": "키워드: BESS",
+   "name": "키워드가 든 제목과 같이 나온 명사",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드는 제목 원문에서 표기 사전으로 찾고, 명사는 kiwipiepy로 뽑는다. 띄어쓰기 없이 붙은 조각은 합치고, 그 키워드의 표기 부분만 뺀다. 같은 제목 안에서 같은 명사는 한 번만 센다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "최근 7일 제목",
+     "value": 2
+    },
+    {
+     "type": "value",
+     "name": "과거 제목",
+     "value": 69
+    },
+    {
+     "type": "table",
+     "name": "최근 7일 제목과 명사",
+     "columns": [
+      "매체",
+      "제목",
+      "명사"
+     ],
+     "rows": [
+      [
+       "Energy-Storage.news",
+       "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+       [
+        "배터리",
+        "review",
+        "twaice",
+        "industry",
+        "shifting",
+        "approach",
+        "analytics"
+       ]
+      ],
+      [
+       "Energy-Storage.news",
+       "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+       [
+        "hithium",
+        "rept",
+        "battero",
+        "deals",
+        "thailand",
+        "japan"
+       ]
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/text.py",
+    "line": 67,
+    "function": "nouns"
+   }
+  },
+  {
+   "index": 30,
+   "section": "키워드: BESS",
+   "name": "키워드 ⊕ 단어로 묶어 더하기",
+   "op": "묶기",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "같이 나온 명사마다 '키워드 ⊕ 단어'를 최근 7일 또는 과거 정수 프로토타입에 더한다. 둘은 따로 둔다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "같은 키워드로 묶었으므로, 정수 프로토타입을 키워드로 다시 풀면 단어 벡터들의 합이 남는다. 0을 -1, 1을 +1로 볼 때 두 벡터의 XOR은 칸끼리 곱에 -1을 곱한 것이라, 풀 때 -1을 곱해 맞춘다."
+    }
+   ],
+   "inputs": [
+    {
+     "type": "vector",
+     "name": "키워드:bess",
+     "dim": 10000,
+     "ones": 4899,
+     "head": "0100010000101001011110001001001101110110011110010000010001110111",
+     "bits_b64": "RCl4k3Z5BHcqXN0mUqfA2B3QJqFGSyvmgF3AG9TQ+YYLFwYnXnfk2XjnTxd0I3I1D1RGQMhPv2Rbx2B9TLlusHZ0GFUE62peDEvxhMNBPvz9Bk6sESDQkC0TWuArLIBezX0Gd9PLWQt8Of+E5+HSXZKEfBoml9cgdSreTrzrmw1b/CNhOHtk04bB7IKuhMFjDYvJK2kzVML18PERT08IJoQMek6gdj65Uofuv22MMEbarXco3lQypECSbFutHLLuMOzQZGldSPP/sbdw6ti8naMQ/W0Zg6TbA8owfwxcDwX4GBCn4kM6Bs/dbj3lwY/1hyLcVaEXguHCDWyR+Uk0V8Mhy2EKvlCQA8neF61TKPA+Ix5ZLY/LghnCHdtQiyb7sWjQ5664pPq1FyOHEyu6KRO9Jf8uxwXjerPcDScMDg0BvyYMLl3glO8KzsWlgDSqrBVIN9bJKh4hPiOs8g74px45ycdyuosjjFzbjNAr8k4viDl4a72ffkl3LmOkROaMqk3+IZfSaBQOSO/Ld7DneVuMTx8P4uCuXNZbbordYGflMfAAzIPVr/dJcRKT19uyjP6862Ki6YiA54k0WB+uwCH5cKorPQlDPtuDmBryHd1Xl4DfargVDYDdhIhwKx0Nfb3cltxb6HMRFMKQt1n2NakZWdjwnupFo+1y9ESWsbRTeGJgqP6AXVybjymqSrIM4bumAYo60HqKuWHIR56ARNnUT/uCnZlRv37x+G74bVdMYS4ok3NbtwhIgSNY2twNlbeeGKEZxZh36thKaMi+4M5Ur7hhNz9JXlmR7iCzgtubCpUiyV182z1hhS/Rwt+5jXlpBPOT3LjEXUJmkH1tOrjxO2uMXoYboNBR9kZkkIuBA4Sl0MEMG5mpa2QONmEHBQyN5Ebyyi4+Y+Ij3mrRYfZT6afF7tw0gSUl1zRTT26MCeIsTrPscj+EeiDCXosLlxLgfhcvyt1iILcxMCmCZcPyouRbgJaG56pBIOdps7hV+3l607wijaS4H8+S3QWRUpGCzN7mPFj3l3nQZHbMJDocl3swc7GLmymmr1uySeXgZyUjeC21wGggH3k6K7Ilm3CZA6da721H9V4iPt0sEgQpsYanDVomuKalLszbWfHBHypXNUj7eauwMFQ+U2hJqyKQNNpmEvgXPXNRz+EuGj38c6ETLApY0FlkDjNMHXGu5Db58BKYojLTlNQWTJhV4pVxSpVFn9uMq2FJVowpTlpRh4B66i4sgIGQvSAzqxQKTBqXeJtfJyROeMhzYkqYGq4CxWW8KoZyRVoKmXLF1t4WVxJlM0M2zairNDgMBlAaKtv+6IziYAP6W+D50O3cdM7X4EtobW3hDTlqIXFrmNJOS+HrW6QnSmgZXp0o7lv7BGo4bF+JMGrYLpPobEilX2Dk9DjeotT5hLeOQNmaQR3WOwZJBXy8lu3Hnu48AHMmpkZN2p4XrVpI5NnUAA28XUVroq+yC2onzVzSWngtCf3U64GnX/TwIGtGXer4VMelcCrbK5p8E6TICypm6hQipZdQ7W6b11xmuUBuh0OJeNbb6tTg9satjoCG38rcIKAqTjCBaMR6CsRx/g8LTWnzUA8qv5MJpJu0ekcTZtBZhZ2y38+EnPuGM2YNVQ1TQcrTHUd51VjOeBYQq/xJsKDmrNQ="
+    },
+    {
+     "type": "vector",
+     "name": "단어:배터리",
+     "dim": 10000,
+     "ones": 5055,
+     "head": "0000000000101000111010010000110110101111000011100000111101110000",
+     "bits_b64": "ACjpDa8OD3Dy3efUaPUhy28w2G/f0CTS/OuvZL3jRnUs1I2JhEt8GGgW6a+3zMET3vOf1tpVVzjeMsLonc40bf1quTforM6k1l+Bu25m+atBnMwip7TuHeKYdAFLnKqB1yMyKEgun/GCt3oWkIRyxiPHDLGeWdKze7lZgEFyBYvggJ0NtwxXD4D7DrkWso6AkGBibws5/SWs1mDP9BQGhMHZ9a64oV9nioy9gJocQ+6CcKgEO2S10JV1Mg8YApEXgDlLdT5s2ldX/PLHKBksPbWssJJ0RurMTATXkupwlMUkeL9kW25PD+FeTrNAjRENgWJpj2QS6uXJxCZN4Gcxz6CtLxz5fsqm5LX2SnIEAi2Het1XWRqs0rxoHpS9qBcVXUoBl3te4dDIfg7OV1Lfp4Ar27/76Xvas5eokEPVzUkcwKTTiEcTKlwLQQQSG+TzzowrF9XZ6iDxAyaipdLZNtTMkXbKStAKH7z7o++f/ykVHEbqcL0rePZgBTg4gRfaLuTb4e3z1hL+jp53/qye8CuBG3AXg6hBmNp6ZPBPiBsQ2szIUuVYYuuxX8TVLvrAAxeckxdyALqGNTc3UIQx9yvjX10YuCVyAjXVuzi7oUiJboRu94/a+LsU/gqokV0KQ2NqCpKdgkLQyeFX9zgcUobHc5qdsAzllxYYwcX3U2Gm1n5RixqY0iIynTpbIYpauKQ5q4boR+PuPF28yHfmjIs8I05ABj9uKlgaBNbtfC4ax/Vjdd86xLvAxzr2S86ZNfA4w7jYrnj9raQ/F+MVTqbxwxvM5pxz8P+ZQSqo+/7u3bfzs+ShBOyXh+m03leP7v6W4SXHIOud8dM7D8S4z59XWkCItBZKwbEjFOlXtSqgQhFWf0sPzIL0GQSoWWC61GF1Vj2gKwZlqnlfypE6ecFX3U06wcOcMnWAUGaqxorhSsLp67HCuI1TTBbJIsLVCOlGEujm6T12MUdTTAndrTYXK2Cap6xyri6ZIiGNP0a+/eb8qt5+ZS4azIx89XBanfghi22Ahpuml8NnZATtAfCnwFQQ/lCENNO81WRGcdKcS9lrT/JTR/jFaBe8IXbNn80TUB9wuRL68OsakVvyAfVuet5fsvYmG/XccECSfsuyYovsmVy58pqOK+eiGpc20ve0i1JNO6gBprPb9ph30p+6pcWVb6ia3chVdb/P2fPyRKTyQKmkPUL6vbeLM/qt1wiWvzwVyBlAF2G0tZU4ORqNAJtn3avz3s+yvtvDqbn7CnEJLtyKYGhgHSCdSHW9Wui3isVkasFIU7oCZDiuO2oKFWUtl2KOR+0LwPU4BxDCttsTj27EvtGezuHWBZsevLr24wQ/F4d3/EMqSgs/d3e0ov+nSY3uhkjBlc5VXyUxF6w7CiXEogvtHogwWcdbi5VYQAEukrr95jJYfx/YRXgtrb8xwidgbXBcLdPMkcE7diM+i3MvoS/NfRerhOce4vxVTcO0TaCPUdqtjn29kzqlag/ovs+e0UT1HcedyemZaPFzNM7HyRI4wGT/h4js/40K5NsX2lsz2XpoJbI29B1LoIIxm59JTMFAp6SBspUMoumc93g6oHWL51WgN+cv7wHwVFnpfvyhDkoWnOrdlShq6svTX7eEoh9yp0DKm/HOdFhkb3g0mWjVfpvou9iVaBY="
+    }
+   ],
+   "outputs": [
+    {
+     "type": "vector",
+     "name": "키워드:bess ⊕ 단어:배터리",
+     "dim": 10000,
+     "ones": 5030,
+     "head": "0100010000000001100100011001111011011001011101110000101100000111",
+     "bits_b64": "RAGRntl3CwfYgTryOlLhE3Lg/s6Zmw80fLZvf2kzv/Mnw4uu2jyYwRDxprjD77Mm0afZlhIa6FyF9aKV0Xda3YseoWLsR6T62hRwP60nx1e8moKOtpQ+jc+LLuFgsCrfGl40X5vlxvr+joWSd2Wgm7FDcKu4zgWTDpOHzv2Znoa7fL5sj3cz3AY64ju4Nk/jneurRGIKqedZJpHeu1sOokXVj+AY12He2AtTP/eQc6hY3d8s5TCHdNXnXlS1HiP5sNWbEVcxkqSoTUW3wsGQoBa8Tf9txU4XT87n7eYsm8DcYK/DuS11CS6DII6lTJ74BkC12sUFaAQLyUrcGS4FmGOM5H3zwJo253woXd9XKt25WcMOdJVnUKWqA0/tIzHu7CLRcNXmRSp9aS1JRHlljpOW/kDVLn45ySR0nWTZw0Qdf4LfphrzvrMBj8G3m9BZYpljIAMQwD7QPQUOV9whkcr1WLG48Fspk+AgLz+0DWc6lH+SGwC0Br8XK1ucxfFWhKklwHohvgbwxnG8iRx5iXANVG8YYUjvxAwhCnqS6Hz16zzInmaNzRz4LtZG+SFyj+kgeHXQ6TIG0r4DCJufNwoaL/czhSwxPO5WIyJJvJXe+QSxnTfP9TvJeoLYukAHPt62nE7GajHB3SPHQGHqZy/eKkJtLuagNPtqNYFh4tX1rhwxI+QYj36pEhPxazhWWR+fqgzSl5lkhTx0j+lmyFLobLXCm6Y/lSbr/LgVEXlWpttL5qxhc7OIRhmukRKUoEem2xnBa+CKR3x1fyurrmilbKOt0aM6rqYIrwobeSV11yLRernd39H2AsZlHIg2Y4f/5dZU/FNZrJFdn7nV9SemYSsE6pBRYWFy4q8zJaEhQZXzr4oD1xtdcmCmbwG90W34sntS4ShbyZt8FPvrGDcENOr/Lx+os1Clh1L5ieRtQyDFpQIuyrLXNjYLfEnen/umbP/JI+AUEfBifCBfyPXliYTBJzr0SYTYAsbkjP7rBp+GeWJc6Iqi00PuKHXLz2mjR7NmusNRALq3AHIhJcq7Vy8gjeEPr/oaej/0ODd8LPxIN9/mh5Dld26GCsToBL2KU7gqVn+9BbU4r4beE/FHy1j4v6wAo1N5XoxJJzpzfaG7rBRCizE+G7OcSf9/edUkv4grKVAWm8CKOXlZyKJG1mSGQ6LCDZExe4yDxIJcoJILsLs8n3ApKWOdf2L4NZ3n9alQV8LMvAD94xkRd0DchxsdN4XfXk4iA/vwAq3xRmueVkfVR0wuZejuKj8lQEa1T6DYQEc6FuAI/Upr7bQcQndIpCG4ikWg9M00AUDYnADtZ+Im3tJklQEv1XbCyHQhA09XeuqW8XpAa3pU76X66R5MEinJzCDYy1N9sX7KE8YDZnpNkmE1MBvYNY/+1PW8tDnwMG4EYoXWP8ZCBGX7lrl4x1vc+52bsz3wkbId0GVzUe04DHWFmc5/hOqiv7k+72wGRsqonIZ/1AWQmsdxgY5P4Ttu8S+zQC1lnS48GNuoH1S72rbwy06ZbZzOWhpaCbWMDQdVYDoGovG/jMuQSlbRbVnkwkHGeG5dkjUm7Nkdn7xAqrH6GVqreo7cvw7a68rg2mcVdA0F+jqEELXYNQRXw0wCkXl/8k2Z2jsdaR8duiD64X7F1WehC3hzxMI="
+    },
+    {
+     "type": "value",
+     "name": "최근 7일 더한 조합 수",
+     "value": 13
+    },
+    {
+     "type": "value",
+     "name": "과거 더한 조합 수",
+     "value": 601
+    }
+   ],
+   "check": {
+    "question": "묶은 벡터 ⊕ 키워드 = 단어 벡터인가",
+    "count_answer": true,
+    "hdc_answer": true,
+    "agree": true
+   },
+   "source": {
+    "file": "hdc/ops.py",
+    "line": 16,
+    "function": "bind"
+   }
+  },
+  {
+   "index": 31,
+   "section": "키워드: BESS",
+   "name": "과거 프로토타입에 물어보기: 최근 7일 단어가 과거에도 있었나",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "과거 점수 = 과거 정수 프로토타입을 키워드로 풀어 단어 벡터와 잰 코사인. 최근 7일에 2번 이상 나왔고 과거 점수가 잡음 수준(3 × 1/√D = 0.030) 아래면 새 조합이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "과거에 없던 단어의 점수는 0 근처에서 약 1/√D 흔들린다(근사). 과거에 c번 나온 단어의 점수는 대략 c / √(과거 단어별 횟수의 제곱합)이다."
+    },
+    {
+     "kind": "이 데이터에서 관찰",
+     "text": "과거에 한 번 나온 단어의 점수는 약 0.024로, 잡음 수준 0.030보다 작다. 과거가 쌓여 한 번 나온 단어는 잡음에 묻힌다(용량의 한계). 그래서 과거를 최근 며칠로 나눠 둔다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "최근 7일 단어",
+     "columns": [
+      "단어",
+      "최근 횟수",
+      "최근 점수",
+      "과거 횟수",
+      "과거 점수",
+      "HDC 판정",
+      "카운트 판정"
+     ],
+     "rows": [
+      [
+       "배터리",
+       1,
+       0.2877,
+       14,
+       0.316,
+       "",
+       ""
+      ],
+      [
+       "review",
+       1,
+       0.2803,
+       0,
+       -0.0112,
+       "",
+       ""
+      ],
+      [
+       "twaice",
+       1,
+       0.2811,
+       0,
+       0.0046,
+       "",
+       ""
+      ],
+      [
+       "industry",
+       1,
+       0.2671,
+       5,
+       0.12,
+       "",
+       ""
+      ],
+      [
+       "shifting",
+       1,
+       0.2954,
+       0,
+       0.0113,
+       "",
+       ""
+      ],
+      [
+       "approach",
+       1,
+       0.2739,
+       0,
+       -0.0002,
+       "",
+       ""
+      ],
+      [
+       "analytics",
+       1,
+       0.2762,
+       0,
+       -0.0112,
+       "",
+       ""
+      ],
+      [
+       "hithium",
+       1,
+       0.2742,
+       1,
+       0.0412,
+       "",
+       ""
+      ],
+      [
+       "rept",
+       1,
+       0.2816,
+       0,
+       0.0062,
+       "",
+       ""
+      ],
+      [
+       "battero",
+       1,
+       0.2803,
+       0,
+       -0.0,
+       "",
+       ""
+      ],
+      [
+       "deals",
+       1,
+       0.2742,
+       0,
+       -0.0038,
+       "",
+       ""
+      ],
+      [
+       "thailand",
+       1,
+       0.276,
+       0,
+       0.0124,
+       "",
+       ""
+      ],
+      [
+       "japan",
+       1,
+       0.2784,
+       2,
+       0.0575,
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "value",
+     "name": "잡음 수준(판정선)",
+     "value": 0.03
+    },
+    {
+     "type": "value",
+     "name": "과거에 한 번 나온 단어의 점수(약)",
+     "value": 0.0236
+    }
+   ],
+   "check": {
+    "question": "HDC 판정과 카운트 판정(과거 횟수 0)이 같은 단어 수",
+    "count_answer": 13,
+    "hdc_answer": 13,
+    "agree": true
+   },
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 42,
+    "function": "ask"
+   }
+  },
+  {
+   "index": 32,
+   "section": "키워드: BESS",
+   "name": "최근 7일 문맥과 과거 문맥 전체 비교",
+   "op": "비교",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "최근 7일 정수 프로토타입과 과거 정수 프로토타입의 코사인. 낮으면 키워드 옆 단어들이 통째로 바뀌었다는 뜻이다."
+    },
+    {
+     "kind": "수학적 사실",
+     "text": "둘 다 같은 키워드로 묶였으므로, 이 코사인은 최근과 과거의 단어 묶음(BoW) 코사인을 근사한다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "value",
+     "name": "HDC 코사인",
+     "value": 0.1497
+    },
+    {
+     "type": "value",
+     "name": "단어 횟수(BoW) 코사인",
+     "value": 0.144
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 53,
+    "function": "cosine"
+   }
+  },
+  {
+   "index": 33,
+   "section": "요약",
+   "name": "키워드별 최근 7일 새 조합",
+   "op": "일반 계산",
+   "why": [
+    {
+     "kind": "설계 선택",
+     "text": "키워드마다 새 조합 수와 문맥 코사인을 모은다."
+    }
+   ],
+   "inputs": [],
+   "outputs": [
+    {
+     "type": "table",
+     "name": "요약",
+     "columns": [
+      "키워드",
+      "최근 제목",
+      "과거 제목",
+      "새 조합",
+      "문맥 코사인",
+      "상태"
+     ],
+     "rows": [
+      [
+       "피지컬 AI",
+       24,
+       187,
+       6,
+       0.651,
+       ""
+      ],
+      [
+       "AI 인프라",
+       6,
+       62,
+       0,
+       0.286,
+       ""
+      ],
+      [
+       "로봇",
+       135,
+       736,
+       65,
+       0.789,
+       ""
+      ],
+      [
+       "휴머노이드",
+       37,
+       153,
+       20,
+       0.824,
+       ""
+      ],
+      [
+       "사족보행 로봇",
+       3,
+       26,
+       0,
+       0.58,
+       ""
+      ],
+      [
+       "AMR",
+       0,
+       3,
+       0,
+       null,
+       "예열 중"
+      ],
+      [
+       "배터리",
+       25,
+       179,
+       12,
+       0.301,
+       ""
+      ],
+      [
+       "BESS",
+       2,
+       69,
+       0,
+       0.15,
+       ""
+      ]
+     ]
+    }
+   ],
+   "check": null,
+   "source": {
+    "file": "trend/analyze.py",
+    "line": 92,
+    "function": "run"
+   }
+  }
+ ],
+ "log": {
+  "fetched": {
+   "한국경제": 100,
+   "매일경제": 50,
+   "이데일리": 50,
+   "지디넷코리아": 30,
+   "블로터": 50,
+   "전자신문": 30,
+   "뉴시스": 200,
+   "로봇신문": 50,
+   "디일렉": 50,
+   "에너지신문": 50,
+   "아이뉴스24": 100,
+   "테크엠": 50,
+   "조선비즈": 100,
+   "서울경제": 50,
+   "The Robot Report": 15,
+   "IEEE Spectrum": 30,
+   "TechCrunch": 20,
+   "Energy-Storage.news": 300,
+   "Electrek": 150,
+   "DCD": 20
+  },
+  "failures": [
+   {
+    "at": "2026-12-30T06:38:07+09:00",
+    "what": "RSS 수집",
+    "detail": "Mobile Robot Guide https://www.mobilerobotguide.com/feed/: HTTPError: HTTP Error 403: Forbidden"
+   }
+  ],
+  "notes": []
+ }
+}
